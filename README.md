@@ -30,3 +30,12 @@ Projeto independente, sem afiliação oficial com XMage Nexus ou Wizards of the 
 
 Adeline - Aggro (Humanos), Ezuri - Aggro (Elfos), Yuriko - Tempo (Ninjas), Urza - Artifacts (Midrange) e Meren - Aristocrats (Midrange). Os guias correspondentes acompanham as listas.
 
+
+## ChatGPT connection and usage
+
+HTTP is the default. WebSocket keeps a connection open and may consume more of your allowance depending on the conversation context. Usage depends on the selected model, reasoning effort and tokens processed. Check your account's usage settings and limits before playing.
+
+## Conexão e consumo do ChatGPT
+
+HTTP é o padrão. O WebSocket mantém uma conexão aberta e pode consumir mais franquia conforme o contexto da conversa. O consumo depende do modelo selecionado, do esforço de raciocínio e dos tokens processados. Confira as configurações de uso e os limites da sua conta antes de jogar.
+

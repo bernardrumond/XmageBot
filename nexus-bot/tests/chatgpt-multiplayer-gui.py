@@ -177,6 +177,7 @@ class Window:
         self.catalog_label = ttk.Label(bar, textvariable=self.catalog_status, foreground=MUTED)
         self.catalog_label.pack(side='left', fill='x', expand=True, padx=10)
         self.catalog_label.bind('<Configure>', self.wrap_label)
+        ttk.Label(frame, text=self.tr('WebSocket pode consumir mais franquia conforme o contexto. O consumo varia com o modelo, o esforço e os tokens usados.'), foreground=MUTED, wraplength=900).pack(anchor='w', pady=(0, 5))
 
         self.log_path = tk.StringVar()
         log_row = ttk.Frame(frame)

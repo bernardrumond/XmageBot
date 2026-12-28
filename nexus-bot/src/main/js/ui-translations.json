@@ -23,6 +23,7 @@
   "Antigravity · Autorizo o uso da franquia e dos créditos da minha conta pessoal": "Antigravity · Allow use of my personal account's allowance and credits",
   "APIs · Autorizo as consultas pela minha conta, sujeitas à cobrança do provedor": "APIs · Allow requests through my account. Provider charges may apply.",
   "Conexão ChatGPT": "ChatGPT connection",
+  "WebSocket pode consumir mais franquia conforme o contexto. O consumo varia com o modelo, o esforço e os tokens usados.": "WebSocket may use more of your allowance depending on context. Usage varies by model, reasoning effort and tokens used.",
   "Atualizar modelos": "Refresh models",
   "Log da partida": "Match log",
   "Provedor do bot": "Bot provider",
