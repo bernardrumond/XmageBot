@@ -1,0 +1,196 @@
+{
+  "record": {
+    "format": 2,
+    "id": "0122078b4a4124799f9d0960d9fa1adb36ab069f3a54f25238603fb47ecf0efc",
+    "model": "gpt-6.2-sol",
+    "version": "0.10.2",
+    "date": "2026-12-27T17:02:54.462Z",
+    "amostras": [
+      {
+        "mao": [
+          "Plains",
+          "Intangible Virtue",
+          "Sol Ring",
+          "Plains",
+          "Plains",
+          "Plains",
+          "Myrel, Shield of Argive"
+        ],
+        "compras": [
+          "Plains",
+          "Tocasia's Welcome",
+          "Disenchant"
+        ]
+      },
+      {
+        "mao": [
+          "Hanweir Militia Captain",
+          "Plains",
+          "Arcane Signet",
+          "Swords to Plowshares",
+          "Plains",
+          "Angel of Invention",
+          "Plains"
+        ],
+        "compras": [
+          "Sword of the Animist",
+          "Recruiter of the Guard",
+          "Elesh Norn, Grand Cenobite"
+        ]
+      },
+      {
+        "mao": [
+          "Loyal Warhound",
+          "Tocasia's Welcome",
+          "Plains",
+          "Plains",
+          "Plains",
+          "Giver of Runes",
+          "Esper Sentinel"
+        ],
+        "compras": [
+          "Elspeth, Sun's Champion",
+          "Plains",
+          "Cathar Commando"
+        ]
+      }
+    ],
+    "guide": {
+      "plano": "Vence fazendo fichas com ataques de Adeline e convertendo a mesa larga em dano com bônus, evasão ou controle de bloqueios; precisa de duas fontes brancas cedo, criaturas aptas a atacar e um motor ou proteção para manter a pressão; perde quando consome a mão numa limpeza, fica sem branco ou acumula fichas sem conseguir atravessar bloqueadores. É midrange de fichas com abertura agressiva, aceleração para lançamentos grandes e interação de controle. Sem Adeline, Myrel, as Elspeth e geradores instantâneos sustentam o plano. Se atacar já não rende fichas a um custo aceitável e um rival ameaça vencer na próxima volta, pare de disputar dano: guarde interação, compre cartas e reconstrua no fim do turno anterior ao seu.",
+      "prioridades": "O núcleo é funcional: branco cedo, um atacante, geração de fichas e alguma forma de converter a mesa em cartas ou dano. Adeline é a fonte mais acessível, mas os demais geradores e bônus têm redundância. Com Recruiter of the Guard, busque Selfless Spirit contra destruição, Mother of Runes ou Giver of Runes contra remoção pontual adequada, Cathar Commando contra artefato ou encantamento, ou Esper Sentinel e Mentor of the Meek por cartas. Confira a resistência no grimório. Proteja primeiro a peça que muda o próximo combate ou que você não consegue repor. É aceitável trocar uma ficha por tempo ou duas cartas com Skullclamp; só sacrifique Selfless Spirit se a proteção resolver o problema. Não gaste Teferi's Protection numa troca pequena se você pode precisar dela contra exílio em massa ou letal.",
+      "mulligan": "Prefira 2–4 Plains, acesso confiável a {W}{W} até o terceiro turno, uma ação cedo e uma linha que funcione sem comprar carta específica: por exemplo, Plains, Plains, Plains, Esper Sentinel, Arcane Signet e duas cartas úteis. Uma mão funcional com terrenos e ações vale mais que perseguir a ideal com motor, proteção e finalizador. Sol Ring não substitui o segundo branco; Land Tax não garante a próxima land drop por si só. Contra pressão, valorize corpo e remoção baratos; contra limpeza, motor ou reposição. No multiplayer, o primeiro mulligan é grátis pelas regras fornecidas; em duelo, não conte com gratuidade salvo se a configuração efetivamente a oferecer. Ao manter, devolva primeiro um topo de curva redundante ou interação pouco útil no confronto. Aceite seis ou cinco com sequência robusta; não vá a quatro em busca da mão perfeita.",
+      "desenvolvimento": "Antes do turno, pergunte: quem vence se nada mudar, quem pode vencer antes de eu voltar a jogar e o que preciso fazer agora? Em duelo, concentre a corrida; em multiplayer, pressione o líder ou preserve defesa conforme a projeção de cada rival, sem presumir acordos. Compare vida, tempo, cartas, fontes por cor, informação e posição na ordem de turnos. Compre primeiro se a carta nova puder mudar o terreno, a busca ou a ameaça escolhida. Compare jogar Plains já com lançar Knight of the White Orchid ou Loyal Warhound antes da land drop, quando houver mana e um rival à frente; confira a condição na entrada e na resolução. Land Tax põe terrenos na mão, não no campo; Map pode pôr terrenos da mão no campo sob sua condição. Desenvolva pós-combate por padrão; antecipe motor que verá fichas, bônus, equipamento com gatilho de ataque ou remoção que realmente abrirá caminho. Conte {2} a mais por lançamento prévio de Adeline da zona de comando.",
+      "combate": "Antes dos atacantes, conte dano e contra-ataque rival por rival, inclusive o que muda se perder um motor ou um bloqueador. Adeline dispara sempre que você ataca, mesmo sem atacar pessoalmente; as fichas entram viradas e atacando, não são declaradas atacantes. Vigilância não desvira fichas que entram viradas. Para Odric, declare-o com três outros atacantes legais: fichas posteriores não completam o requisito. Recalcule após gatilhos e bloqueios: poder atual de Adeline, bloqueios múltiplos, iniciativa e golpe duplo, toque mortífero, atropelar, vínculo com a vida, evasão e truques compatíveis com mana aberta. Se aceitar dano preservar o motor e não expuser você a letal, pode ser melhor que bloquear. Sem atropelar, remover o bloqueador não faz um atacante já bloqueado atingir o defensor. Registre os 21 de dano de combate do mesmo comandante separadamente por comandante e por jogador; as fichas não contam.",
+      "interacao": "Priorize letal, vitória iminente, motor que vai disparar antes da sua próxima janela e ameaça que muda a corrida. Se esperar não piorar o resultado, mantenha fontes abertas; se a ameaça depende de atacar ou entrar e disparar, intervenha antes da declaração ou impeça a mágica de resolver se houver uma opção legal. Remover a fonte não apaga uma habilidade já na pilha. Antes de passar, identifique a última janela útil, o que as cores e fontes públicas permitem e quanto seu gasto beneficia os outros assentos. Swords to Plowshares costuma poupar tempo em comparação a Path to Exile cedo, mas compare vida e terreno; Generous Gift também atinge terrenos, ao custo de um bloqueador 3/3. Get Lost não atinge qualquer permanente. Em cada decisão confira prioridade, zona, controlador, modos, X, alvo e custo total; após cada resposta, resolução ou mudança de zona, reavalie.",
+      "recuperacao": "Contra destruição, reserve Selfless Spirit, Flawless Maneuver ou Grand Crescendo; contra exílio ou redução letal de resistência, prefira fasear com Clever Concealment ou Teferi's Protection se puder. Indestrutível não vence redução de resistência, exílio ou sacrifício. Clever Concealment salva apenas permanentes não terreno escolhidos; Teferi's Protection também faseia seus terrenos. Fichas faseadas voltam na sua etapa de desvirar. Se não puder salvar a mesa, guarde um gerador instantâneo, uma Elspeth ou um motor e compare reconstruir sem Adeline com pagar seu imposto. Lance fichas no fim do turno anterior ao seu quando for seguro. Exponha tudo só se isso abrir uma janela real de vitória ou se a alternativa já perder para uma ameaça pública.",
+      "piloto": "Faça fichas com o primeiro ataque seguro, mesmo sem declarar Adeline, e transforme-as em cartas ou dano. Preserve {W}{W} cedo e planeje o imposto de comando. Use Skullclamp ou Tocasia's Welcome para sustentar a mão; converta uma mesa larga com Akroma's Will, Odric ou Winds of Abandon. Se bloqueadores travam o ataque e outro assento ameaça vencer, pare de investir em bônus: abra interação e prepare fichas instantâneas. Sem Adeline, Myrel e as Elspeth retomam a pressão.",
+      "abertura": "Se a mão tem branco suficiente, ação até o turno 2 e linha de turno 3 sem compra específica, mantenha; senão faça mulligan, usando o primeiro grátis no multiplayer. Sol Ring não paga o segundo {W} de Adeline.",
+      "mana": "Se em GAME_PLAY_MANA falta {W}, use reserva branca ou Plains disponível; senão pague o genérico restante com a reserva ou fonte adequada. Confira o saldo a cada pedido; se não puder completar, cancele quando permitido.",
+      "turno": "Se jogar Tocasia's Welcome antes do combate rende compra pelas fichas de Adeline, faça isso se couber no plano de interação; senão ataque primeiro e desenvolva depois. Antes de escolher, veja quem pode vencer até sua próxima vez.",
+      "resposta": "Se uma remoção ainda impede o gatilho ou o letal, use Swords to Plowshares na última janela útil; senão preserve mana e passe quando puder. Exilar a fonte não apaga um gatilho já na pilha.",
+      "batalha": "Se Odric e três outros atacantes legais abrem dano suficiente sem deixar contra-ataque letal, declare-os; senão preserve bloqueadores. Recalcule após fichas, bloqueios e truques.",
+      "retomada": "Se a limpeza exila e você pode salvar a mesa com Clever Concealment, faseie as peças-chave; senão guarde Secure the Wastes para o fim do turno anterior ao seu e reconstrua sem pagar imposto às cegas.",
+      "revisao": "Mesmo numa vitória, avalie a decisão com o que se sabia na hora: ação perdida por branco mal contado; prioridade passada antes da última janela; remoção que ajudou mais outro rival; ataque que ofereceu contra-ataque letal; e segunda ameaça exposta sem melhorar a corrida. Registre custo, benefício esperado e alternativa legal, não só o resultado. Hipótese a testar em cenários equivalentes: segurar um gerador instantâneo quando a mesa já ameaça letal aumenta a chance de retomar a pressão na volta seguinte sem perder uma vitória que já estava disponível.",
+      "papeis": {
+        "c1": "Motor e ameaça de comando: use qualquer atacante apto para gerar uma ficha por oponente, inclusive no turno em que Adeline entra. Myrel e Elspeth substituem a produção; só o dano de combate da própria Adeline conta como dano de comandante.",
+        "c2": "Finalizador ou proteção: voe sobre bloqueadores antes da declaração ou use golpe duplo quando o dano já passa. Escolha ambos os modos só se controlar um comandante ao lançar; proteção de cores não cobre fontes incolores.",
+        "c3": "Desenvolvimento e bônus: faça Servos para ampliar mesa e gatilhos, ou coloque os dois marcadores no Anjo se precisar de corpo evasivo com vínculo. Procession só dobra a opção de fichas; o bônus não afeta o próprio Anjo.",
+        "c4": "Multiplicador redundante: baixe quando houver produção imediata ou bem protegida. Dobra tanto fichas de Adeline quanto Tesouros de Tithe; sozinho não cria nada.",
+        "c5": "Aceleração e branco: lance cedo para adiantar Myrel ou manter interação pós-desenvolvimento. Substitui Diamond na função de mana branca e pode virar no turno em que entra, mas produz só um mana.",
+        "c6": "Abastecimento e aceleração condicional: busque até duas Plains básicas para a mão e mantenha terrenos para o gatilho. Land Tax também abastece; Map não acelera se o oponente cujo terreno entrou não estiver à frente quando exigido.",
+        "c7": "Limpeza seletiva: escolha dois modos que resolvam a ameaça preservando seu melhor eixo. Sem cópia, fichas de criatura têm valor de mana zero; destruir artefatos também pega pedras e Soldados artefato de Myrel.",
+        "c8": "Compra com convocar: use fichas ou criaturas recém-chegadas para pagar e crie ficha no turno rival com Secure. Compra uma carta por etapa final elegível, não uma por ficha; precisa estar presente quando a etapa começa.",
+        "c9": "Reposição de seis manas: põe três Soldados e fortalece os outros Soldados, inclusive os de Myrel. Não fortalece as fichas de Adeline, que são Humanos, nem a si mesma.",
+        "c10": "Interação em corpo com lampejo: use como atacante ou reserve {1} para sacrificar e destruir artefato ou encantamento. Disenchant preserva seu corpo se estiver na mão; sacrificar é custo e não exige virar.",
+        "c11": "Finalização cumulativa: jogue antes de uma leva de fichas; cada criatura que entra gera um gatilho para toda a mesa que você controla na resolução. Procession aumenta o número de gatilhos; registre marcadores separadamente.",
+        "c12": "Proteção seletiva por faseamento: responda a remoção em massa com mana e convocar, podendo virar criaturas recém-chegadas desviradas. Escolha só permanentes não terreno seus; proteções ou outras restrições de alvo ainda se aplicam.",
+        "c13": "Reposição a partir de dano ao jogador: use quando puder absorver dano sem morrer; Captain fortalece os Soldados resultantes. Perda de vida sem dano não dispara e fichas do gatilho não salvam de dano letal.",
+        "c14": "Gerador flexível: lance como feitiço para Anjos pagando X duas vezes, ou recicle por {2}{W} e pague X no gatilho para Soldados. Na reciclagem, o gatilho de fichas fica acima da compra; não conte com a carta comprada para decidir X.",
+        "c15": "Remoção direta de artefato ou encantamento: guarde para motor ou peça que muda a corrida. Commando oferece corpo; Return to Dust exila. Não destrói permanente indestrutível.",
+        "c16": "Conversão em ameaça aérea: instale antes de gerar fichas de criatura. Com Adeline, os Anjos ainda entram virados e atacando; deixam de ser Humanos ou Soldados. Não altera Tesouros e pode desligar compras por poder baixo.",
+        "c17": "Topo de curva que estabiliza e finaliza: reduz as criaturas rivais e fortalece as demais suas. Pode eliminar fichas por resistência zero mesmo se indestrutíveis; seu bônus também pode tirar suas entradas do alcance de Mentor ou Vampire.",
+        "c18": "Planinauta de reposição e quebra de paridade: use −2 para três Soldados ou +2 para ganhar tempo. O −5 poupa terrenos, fichas e a própria Tirel, mas destrói também seus outros permanentes não ficha e não terreno, salvo proteção aplicável.",
+        "c19": "Pressão contínua ou evasão: faça Soldado para atacar depois ou dê +3/+3 e voo a Adeline antes dos bloqueios. O bônus exige alvo; o emblema não protege de exílio.",
+        "c20": "Motor independente e limpeza por poder: faça três Soldados por +1 ou use −3 contra criaturas grandes. Conte bônus e poder variável de Adeline antes de ativar; suas criaturas elegíveis também são destruídas.",
+        "c21": "Atacante de turno 1 e compra condicional: pressione o primeiro feitiço não criatura de cada oponente em cada turno. Bônus elevam o pagamento exigido; se o rival pagar, não há compra.",
+        "c22": "Reinício por exílio: escolha apenas os modos necessários. Resolve recursão com o modo de cemitérios e contorna indestrutível; os modos também atingem suas peças das categorias escolhidas.",
+        "c23": "Proteção contra destruição ou dano letal em criaturas: com comandante sob seu controle, pode dispensar o custo de mana, não aumentos como Thalia. Sem comandante custa {2}{W}; não salva de exílio.",
+        "c24": "Resposta ampla a permanente, inclusive terreno: use se o alvo importa mais que o 3/3 oferecido. Compare com Get Lost ou Disenchant; se o alvo continuar legal mas não for destruído, seu controlador ainda recebe a ficha.",
+        "c25": "Remoção barata de criatura, encantamento ou planinauta: elimine o que muda o relógio e conte o valor dos dois Maps concedidos. Não acerta terreno nem artefato que não tenha um dos tipos permitidos.",
+        "c26": "Proteção pontual ou passagem: preserve outra criatura contra cor escolhida ou incolor, inclusive para evitar bloqueios correspondentes se agir a tempo. Diferente de Mother, não protege a si mesma; habilidade com {T} exige aptidão.",
+        "c27": "Proteção e reposição instantâneas: deixe {W}{W} para X=0 se só precisar de indestrutível, ou aumente X para povoar a mesa. Com Welcome, fichas podem render compra; indestrutível não impede exílio.",
+        "c28": "Atacante cedo e motor tardio: Hanweir Militia Captain precisa de quatro criaturas no início da manutenção e na resolução do gatilho. Westvale Cult Leader escala com sua mesa e faz um Humano Clérigo branco e preto no seu fim de turno; sinergia com Lieutenant, não com bônus de Soldado.",
+        "c29": "Pressão por ataque: ordene o gatilho que cria Soldados acima de battle cry para que os novos atacantes recebam o bônus. Adeline também pode pôr suas fichas antes de battle cry; as fichas não disparam habilidades de declarar ataque.",
+        "c30": "Compra repetível: ative no turno em que criou ficha, inclusive no turno rival, se estiver desvirado. Welcome é alternativa automática; a opção de {8} sacrifica o Idol e disputa seu uso de {T} com a compra.",
+        "c31": "Bônus barato e defesa futura: use quando tiver fichas para aproveitar +1/+1 e vigilância. Não desvira as fichas de Adeline ao entrarem viradas; pode impedir que Skullclamp mate uma ficha originalmente 1/1.",
+        "c32": "Recuperação assíncrona: nos fins de turno rivais, compare criaturas e terrenos separadamente com aquele oponente. Cada condição precisa continuar válida na resolução. Map complementa os terrenos; a Plains buscada por Keeper entra virada.",
+        "c33": "Rampa em corpo e atacante com iniciativa: se já tiver {W}{W}, teste lançar antes de baixar seu terreno. Busca Plains que entra desvirada se nada alterar a entrada; o rival precisa continuar à frente de você na resolução.",
+        "c34": "Consistência de land drops: use cedo quando alguém deve ter mais terrenos na sua manutenção. Busca até três básicos para a mão, não acelera diretamente; não pule terreno automaticamente se perder desenvolvimento.",
+        "c35": "Rampa condicional em corpo vigilante: use antes de sua land drop se puder pagar e já houver rival à frente. Alternativa a Knight com só um branco, mas a Plains básica entra virada.",
+        "c36": "Motor alternativo de Anjos: invista quando puder passar turnos rivais sem perder vida. Precisa de quatro marcadores para ativar; ganhar vida depois de perder não restaura a elegibilidade naquele turno.",
+        "c37": "Aceleração branca redundante: jogue cedo quando não precisar do mana agora. Entra virado; Signet é preferível quando a fonte precisa ficar disponível no mesmo turno.",
+        "c38": "Limpeza com reposição ou produção simples: escolha X≥5 quando quiser destruir as demais criaturas e preservar as fichas criadas por Coup. X=4 dobrado por Procession não limpa; indestrutíveis sobrevivem à destruição.",
+        "c39": "Compra por entrada individual: deixe {1} para cada gatilho que pretende pagar. Fichas pequenas são combustível, mas bônus estáticos e Visitation podem elevar o poder acima de 2 já na entrada.",
+        "c40": "Aceleração genérica ou carta futura: use para a parte genérica do custo; troque por compra quando sobrar mana. O {C} não paga branco e o Stone não pode virar para mana e para a compra no mesmo uso.",
+        "c41": "Proteção reutilizável e atacante inicial: pode proteger a si mesma ou outra criatura de uma cor escolhida; não cobre incolor. Virar para proteger compete com atacar, bloquear futuramente ou convocar.",
+        "c42": "Motor de Soldados e janela ofensiva: ataque depois de povoar a mesa; conta Soldados na resolução, inclusive Myrel se presente. Durante seu turno, restringe mágicas e ativações rivais dos tipos descritos, mas não impede gatilhos nem ativações de terrenos por si só.",
+        "c43": "Finalizador por bloqueios: declare Odric com ao menos três outros atacantes; se o gatilho resolver, decida bloqueios legais, podendo deixar o caminho livre se não houver exigência. Fichas geradas depois não contam para dispará-lo.",
+        "c44": "Exílio pontual com {W}: use contra criatura cuja morte não basta ou para impedir letal. Compare Swords; o controlador pode ganhar uma land drop adicional, especialmente relevante cedo.",
+        "c45": "Base de 37 Plains: garanta {W}{W} para Adeline e {W}{W}{W} para Zenith. Planeje a land drop em torno de Knight e Warhound; uma Plains virada não pode pagar um segundo custo.",
+        "c46": "Seleção por resistência: busque proteção, interação ou compra conforme a ameaça, como Selfless Spirit, Cathar Commando ou Mentor. Busca criatura de resistência até 2 no grimório, revela e põe na mão; não alcança Welcoming Vampire.",
+        "c47": "Exílio de artefato ou encantamento: use na sua fase principal se um segundo alvo legal justificar a espera. Em resposta ou fora da própria fase principal, conte com apenas um; nunca aponte os dois alvos para o mesmo permanente.",
+        "c48": "Reposição ou pressão instantânea: faça Guerreiros no fim do turno rival ou durante um turno para ativar motores de compra. Precisa de X positivo para gerar fichas sem outro efeito; não gera Soldados para Myrel.",
+        "c49": "Seguro de destruição e atacante evasivo: sacrifique em resposta à limpeza certa; pode fazê-lo mesmo recém-chegado. Não ajuda contra exílio ou resistência zero e não permanece para receber indestrutível.",
+        "c50": "Compra eficiente com fichas: equipe uma 1/1 de resistência efetiva 1 em sua fase principal com pilha vazia. A resistência zero causa morte mesmo com indestrutível; bônus de resistência podem impedir a morte imediata.",
+        "c51": "Rampa para mágicas X e para pagar interação: converta compras rivais em Tesouros se eles não pagarem {2} por gatilho. Procession dobra as fichas; não trate Tesouros futuros como recursos garantidos.",
+        "c52": "Aceleração explosiva: adianta pedras e a parte genérica de Myrel ou do imposto. Produz {C}{C}, não resolve {W}{W}; considere custo de Thalia antes de anunciar mágicas não criatura.",
+        "c53": "Rampa por combate: equipe em corpo que já pode atacar; acerte ou não o defensor, o gatilho busca uma básica virada. Fazer ficha já atacando não dispara a espada; equipe só no timing permitido.",
+        "c54": "Exílio eficiente de criatura: priorize letal, motor ou bloqueador determinante e compare a vida dada com o relógio. Path é alternativa quando a vida importa mais que o terreno; o ganho usa o poder conforme a resolução.",
+        "c55": "Seguro amplo: reserve {2}{W} para fasear toda a mesa e proteger seu total de vida até seu próximo turno. Pode retirar seus atacantes do combate; não confunda proteção com imunidade a toda condição de derrota. A mágica se exila ao resolver.",
+        "c56": "Peça de tempo ou atacante com iniciativa: baixe quando o atraso rival superar a taxa nas suas próprias mágicas não criatura. Afeta também proteções e mágicas X, mas não ativações nem as mágicas de criatura.",
+        "c57": "Crescimento tribal: depois de acumular Humanos, fortaleça os demais ao entrar; antes deles, faça o Lieutenant crescer com entradas futuras. Humanos de Adeline contam, mas Soldados não Humanos e Anjos de Visitation não.",
+        "c58": "Rampa genérica e retenção de mão: útil com Skullclamp quando a compra é abundante. Não gera branco; perder o Vessel pode voltar a impor descarte na etapa de limpeza.",
+        "c59": "Compra persistente: baixe antes de entradas de valor de mana até 3 e distribua as fichas entre turnos. Só compra uma vez por turno; poder alto de uma ficha não a impede de disparar.",
+        "c60": "Proteção ou investimento ofensivo: use em resposta à destruição ou na sua fase principal para também pôr marcadores e dar vigilância. Não salva de exílio; lançar após declarar atacantes não os desvira.",
+        "c61": "Rampa independente de ataque e da contagem rival: jogue cedo e reserve {2} para buscar uma básica virada. A ativação sacrifica o artefato como custo; não conte a Plains como mana imediata.",
+        "c62": "Compra evasiva por entradas pequenas: faça ao menos uma outra criatura de poder até 2 entrar em turnos distintos. Só dispara uma vez por turno; bônus estáticos podem impedir o gatilho, ao contrário de Welcome.",
+        "c63": "Gerador instantâneo de corpos 2/2: guarde três brancos para reconstruir ou comprar com Bennie. Os Gatos não são Soldados; o Zenith só volta ao grimório se resolver.",
+        "c64": "Remoção ou corredor de vitória: pague sobrecarga para exilar todas as criaturas que você não controla, sem alvos. Use quando puder aproveitar o combate, pois os rivais podem ganhar básicos virados; não resolve artefatos não criatura ou outros tipos."
+      },
+      "linhas": [
+        {
+          "pecas": [
+            "Knight of the White Orchid",
+            "Plains",
+            "Adeline, Resplendent Cathar"
+          ],
+          "preparo": "Na sua fase principal, com pilha vazia e prioridade, tenha Knight na mão, Adeline na zona de comando, uma Plains na mão e duas fontes brancas desviradas. Ainda não faça a land drop; um rival deve ter mais terrenos.",
+          "execucao": "Pague {W}{W} por Knight antes de baixar terreno. Se entrar e a condição estiver satisfeita, ponha o gatilho na pilha; confira a diferença de terrenos de novo ao resolver. Busque Plains, depois jogue a Plains da mão se ainda for útil.",
+          "resultado": "Sem efeitos adicionais, ganha duas Plains desviradas naquele turno: uma buscada e uma da land drop. Isso não paga Adeline sozinho; com mais uma fonte genérica disponível e sem imposto, já pode lançá-la. Caso contrário, prepara o turno seguinte.",
+          "interrupcao": "Anular Knight impede a entrada. Remover Knight depois do gatilho não o apaga, mas mudar a contagem de terrenos pode invalidar a condição. Se a busca falhar, reavalie se deve baixar Plains agora para garantir o turno seguinte."
+        },
+        {
+          "pecas": [
+            "Tocasia's Welcome",
+            "Bennie Bracks, Zoologist",
+            "Secure the Wastes",
+            "Adeline, Resplendent Cathar"
+          ],
+          "preparo": "Tenha Welcome e Bennie em campo, Secure na mão e pelo menos {1}{W} disponível no turno imediatamente anterior ao seu. Para repetir Welcome no seu turno, tenha Adeline em campo e um atacante apto; confirme que o motor ainda não disparou no turno rival.",
+          "execucao": "Com prioridade no fim do turno rival, lance Secure com X≥1 antes de começar a etapa final se quiser a compra de Bennie. Resolva fichas e o gatilho de Welcome; ao começar a etapa final, Bennie dispara se estiver em campo. No seu combate, declare atacante para acionar Adeline e voltar a disparar Welcome.",
+          "resultado": "Gasta X genéricos e um branco para X Guerreiros, uma compra de cada motor no turno rival e, nas condições dadas, outra compra de Welcome no seu. As fichas sobreviventes estarão aptas a atacar no seu turno; não há repetição infinita.",
+          "interrupcao": "Se Secure for anulado, não conte com fichas nem compras dessa jogada. Se Bennie sair antes da etapa final, resta Welcome. Se a janela anterior à etapa final já passou, ainda pode criar fichas para atacar e disparar Welcome, mas não obterá a compra de Bennie nessa etapa."
+        },
+        {
+          "pecas": [
+            "Adeline, Resplendent Cathar",
+            "Hero of Bladehold",
+            "Cathars' Crusade",
+            "Akroma's Will"
+          ],
+          "preparo": "Adeline, Hero apto a atacar e Crusade em campo; Will na mão e {3}{W} disponível, ajustado por taxas. Conte bloqueadores aéreos, vida, dano de comandante e respostas visíveis. Adeline já em campo permite os dois modos de Will se continuar sob seu controle ao lançar.",
+          "execucao": "Declare Hero e os demais atacantes seguros. Ponha battle cry abaixo dos gatilhos de fichas de Hero e Adeline. Deixe que as entradas acionem Crusade e resolva os gatilhos; recalcule o dano em cada defensor. Se voo for necessário, lance Will antes dos bloqueios; escolha os dois modos se permitido e vantajoso.",
+          "resultado": "Sem multiplicadores ou interrupção, Hero cria dois Soldados, Adeline cria um Humano por oponente e cada entrada rende um gatilho de Crusade. As fichas atacantes recebem battle cry e as que estiverem presentes quando Will resolver recebem seus bônus. Confirme letal por defensor; não conte o dano das fichas como dano de comandante. Sobram apenas as fontes não usadas e não há loop.",
+          "interrupcao": "Remover Hero após o ataque não apaga seus gatilhos, mas tira seu dano. Remover Crusade impede novos gatilhos, não os já na pilha. Se perder Adeline antes de lançar Will, escolha um modo só, salvo se controlar outro comandante; se perder a janela de letal, preserve Will se o combate ainda for aceitável."
+        },
+        {
+          "pecas": [
+            "Selfless Spirit",
+            "Clever Concealment",
+            "Secure the Wastes"
+          ],
+          "preparo": "Tenha Spirit no campo, Concealment e Secure na mão e prioridade com uma limpeza na pilha. Conte {2}{W}{W} para Concealment entre mana e convocar: só criaturas brancas desviradas pagam a parte branca por convocar. Para Secure, reserve separadamente {X}{W}.",
+          "execucao": "Contra destruição, sacrifique Spirit como custo se indestrutível bastar. Se a limpeza exila ou reduz resistência, lance Concealment escolhendo seus permanentes não terreno legais mais valiosos; pague com fontes e criaturas distintas. Passe prioridade e, se a proteção não resolver, reavalie antes de gastar outra carta.",
+          "resultado": "A primeira opção troca Spirit pela sobrevivência das demais criaturas contra destruição. A segunda tira os alvos salvos do alcance da limpeza enquanto estiverem faseados; voltam no seu desvirar, inclusive fichas. Secure é a linha de retomada se restarem mana e janela; não foi pago junto com a proteção.",
+          "interrupcao": "Uma anulação pode impedir Concealment. Se o rival responder ao gatilho ou à mágica de proteção com remoção pontual, confira os alvos restantes antes de investir mais. Se não puder salvar valor suficiente, deixe a limpeza resolver e faça Secure no fim do turno anterior ao seu."
+        }
+      ],
+      "testes": [
+        "Amostra 1 — Mantenha antes de olhar as compras: quatro Plains, Sol Ring e duas ações relevantes dão curva sem depender do topo. Linha A: T1 Plains e Ring; T2 Plains e Myrel com as duas Plains e Ring; T3 Adeline pré-combate se o ataque de Myrel for seguro. Resolva as fichas de Myrel antes do gatilho de Adeline se quiser garantir que os Soldados de Myrel entrem primeiro; os Humanos de Adeline não aumentam a contagem de Soldados. Linha B: T1 Ring, T2 Virtue, T3 Adeline, guardando Myrel; melhor apenas se expor Myrel cedo for ruim e não houver ataque rentável. Com as compras fornecidas, Tocasia's Welcome pode ser alternativa pré-combate no T3 para tirar uma carta das fichas de Myrel, e Disenchant só entra no plano com alvo público relevante. Decisão-chave: Myrel no T2 permite o primeiro ataque no T3; Ring não substitui branco para antecipar Adeline.",
+        "Amostra 2 — Mantenha antes de olhar as compras: três Plains, Signet, corpo de turno 2 e remoção barata sustentam a curva; Angel é destino, não exigência. Linha A: T2 Captain, T3 Adeline antes do combate e ataque com Captain se seguro para já produzir fichas. Linha B: T2 Signet, T3 Adeline com um branco disponível para Swords, mas sem atacante apto nessa sequência. Sword comprado oferece rampa depois, Recruiter é seleção se faltar proteção e Elesh Norn é plano tardio, não motivo para atrasar a curva. Decisão-chave: Captain no T2 se a mesa permite atacar no T3; Signet se preservar uma resposta e acelerar o topo pesa mais. Escolha com a mesa pública, não com as compras futuras.",
+        "Amostra 3 — Mantenha antes de olhar as compras: três Plains, dois bons turnos 1 e plano de turno 3 com Adeline ou Welcome. Linha A: T1 Sentinel, T2 Giver deixando um branco disponível ou Warhound se a aceleração estiver ativa; T3 Adeline antes de atacar com Sentinel se o combate compensar. Linha B: T1 Giver, T2 Sentinel e deixe Giver desvirada para proteger o motor; T3 Welcome antes de atacar se isso servir ao plano ou Adeline se precisar gerar pressão imediatamente. Calcule a condição de Warhound ao efetivamente lançá-lo, não suponha que outro assento estará à frente. Nas compras dadas, a quarta Plains melhora a curva e Cathar Commando adiciona interação; Elspeth permanece para depois. Decisão-chave: Sentinel cedo maximiza janelas de compra; Giver cedo vale mais quando a proteção utilizável no T2 muda a sobrevivência do motor."
+      ]
+    }
+  },
+  "checksum": "0338e6aa7b0e38ee13ce5112da4afce8ed7987012e1e343c852696f893a27b46"
+}

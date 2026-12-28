@@ -1,0 +1,196 @@
+{
+  "record": {
+    "format": 2,
+    "id": "0a043113af06869d6731270b8dd224e03622f3f44587a1e8c76b2a840d8f8235",
+    "model": "gpt-6.2-sol",
+    "version": "0.10.2",
+    "date": "2026-12-27T17:16:15.835Z",
+    "amostras": [
+      {
+        "mao": [
+          "Priest of Titania",
+          "Fyndhorn Elves",
+          "Elvish Harbinger",
+          "Lys Alana Huntmaster",
+          "Forest",
+          "Return of the Wildspeaker",
+          "Overrun"
+        ],
+        "compras": [
+          "Forest",
+          "Three Visits",
+          "Forest"
+        ]
+      },
+      {
+        "mao": [
+          "Forest",
+          "Return to Nature",
+          "Shamanic Revelation",
+          "Wirewood Channeler",
+          "Kamahl, Fist of Krosa",
+          "End-Raze Forerunners",
+          "Leaf Gilder"
+        ],
+        "compras": [
+          "Lys Alana Huntmaster",
+          "Forest",
+          "Forest"
+        ]
+      },
+      {
+        "mao": [
+          "Forest",
+          "Forest",
+          "End-Raze Forerunners",
+          "Forest",
+          "Forest",
+          "Forest",
+          "Imperious Perfect"
+        ],
+        "compras": [
+          "Growing Rites of Itlimoc",
+          "Forest",
+          "Elvish Mystic"
+        ]
+      }
+    ],
+    "guide": {
+      "plano": "Vence fazendo muitos Elfos, multiplicando mana verde e convertendo a mesa em dano de combate com Ezuri, Craterhoof Behemoth ou Triumph of the Hordes; precisa de fontes verdes, corpos que possam atacar e uma saída para a mana; perde quando investe tudo em criaturas sem reposição ou deixa passar a janela de letal. É aggro tribal com ramp explosivo e motores de valor: pressione quando a corrida favorecer você e assuma postura de midrange quando precisar trocar recursos. Heritage Druid e Nettle Sentinel dão aceleração finita, não um combo infinito. Sem Ezuri, use Craterhoof, Triumph ou Overrun; com poucos corpos e sem letal, troque o plano de ataque por terrenos e compra. Se o imposto de Ezuri consumir a mana que financiaria a amplificação, prefira um finalizador da mão.",
+      "prioridades": "Garanta verde e ações iniciais; depois combine um multiplicador de mana, um motor de compra e uma forma de fechar. Elvish Harbinger põe no topo, não na mão: busque Priest of Titania para mana, Beast Whisperer com criaturas para conjurar, ou Elvish Promenade com mesa larga. Ele não busca Craterhoof. Faça buscas que embaralham antes de fixar o topo, ou compre a carta buscada antes de embaralhar. Proteja o motor que realmente financia o próximo turno, não Ezuri por reflexo. Aceite perder fichas ou um acelerador redundante em trocas úteis; não entregue a única fonte de verde, o multiplicador ou atacantes necessários para um letal calculado.",
+      "mulligan": "Prefira duas ou três fontes de mana, verde no turno 1 e uma sequência que funcione até o turno 3 sem uma compra específica. Duas Forest, um Elfo de um mana e desenvolvimento de dois ou três já formam uma mão funcional; compra ou proteção extra tornam a mão ideal, não obrigatória. Wirewood Lodge e Sol Ring não substituem verde; Boreal Druid também não gera verde. Pelo trecho fornecido, o primeiro mulligan em multiplayer é grátis; não presuma esse desconto em duelo. Ao manter depois de mulligans pagos, ponha no fundo primeiro o finalizador caro redundante ou a interação sem alvo provável, depois terrenos excedentes sem cortar as primeiras jogadas. Contra remoção, valorize ramp de terreno; contra rivais rápidos, valorize curva e resposta pertinente. A seis ou cinco, aceite mana e duas ações úteis em vez de perseguir a mão perfeita até quatro.",
+      "desenvolvimento": "Compare as sequências antes de baixar o terreno: Forest antes de Castle Garenbrig quando precisar dele desvirado; preserve fontes verdes e uma Forest básica na mão se Elvish Pioneer for render uma jogada extra. Compre com Elvish Visionary antes de decisões que dependam da mão, salvo se instalar primeiro Beast Whisperer ou Guardian Project gerar mais valor sem perder a janela. Nature's Lore e Three Visits acham Forest desvirada; Rampant Growth não devolve mana no mesmo turno. Desenvolva pós-combate por padrão. Antecipe amplificação, ímpeto, remoção de bloqueador ou gatilhos que mudem o ataque. Não baixe Ezuri só porque pode: compare com preparar um motor ou esperar até manter {G} ou {2}{G}{G}{G}.",
+      "combate": "Conte atacantes elegíveis depois de pagar o finalizador e calcule letal, bloqueios e contra-ataque de cada rival. Em duelo, compare encurtar a corrida com preservar defesa; em multiplayer, não distribua dano sem objetivo nem abra a guarda para o jogador que ficou intacto. Ataques e bloqueios são declarações, não objetos na pilha. Reavalie depois de cada declaração e de cada truque. Com atropelar, atribua dano letal a todos os bloqueadores antes de passar o excedente; toque mortífero torna um ponto letal para atribuição, e iniciativa pode impedir que uma criatura chegue à etapa normal. Conte vínculo com a vida, infectar, evasão, dano já marcado e bloqueios múltiplos. Use Timberwatch Elf após bloqueios quando a linha permitir; se a amplificação de Ezuri for necessária para sobreviver à iniciativa, use-a antes desse dano. Na defesa, compare aceitar dano com perder um motor. Registre os 21 de dano de combate por comandante e por jogador, separadamente da vida e dos marcadores de veneno.",
+      "interacao": "Priorize impedir letal ou combo, depois motores que mudam a corrida. Reserve fontes desviradas para a resposta relevante: {G} para Nature's Claim, {1}{G} para Return to Nature ou Heroic Intervention, {2}{G} para Beast Within. Use a remoção mais estreita que resolva o problema; contabilize a Besta 3/3 ou os 4 de vida que você dá. Se esperar permitir ao rival ativar o motor ou atacar, aja na última prioridade anterior a esse ponto; se a habilidade já estiver na pilha, remover a fonte normalmente não a apaga. Contra limpeza por destruição, Heroic Intervention pode salvar sua mesa; regenerar protege outro Elfo de Ezuri, não o próprio Ezuri, e não detém exílio, sacrifício nem redução letal de resistência. Avalie respostas plausíveis pelas cores e recursos públicos, sem tratá-las como cartas confirmadas.",
+      "recuperacao": "Contra limpeza provável, reserve um Elfo barato e uma fonte de compra ou geração de corpos. Diversifique a mana em terrenos e artefatos; não conte com Itlimoc cheio depois de perder a mesa. Depois de uma limpeza, Harmonize funciona sem criaturas; Shamanic Revelation só volta a render com mesa. Refaça mana e compra antes de pagar o imposto de Ezuri, salvo se o comandante decidir imediatamente a corrida. Se possível, reconstrua com Guardian Project seguido de criaturas ou com Dwynen's Elite depois do primeiro Elfo. Exponha tudo quando o ataque calculado tiver boa margem e impedir uma derrota iminente, não apenas para aumentar dano sem eliminar ninguém.",
+      "piloto": "Converta Forest e Elfos baratos em mana verde, depois em cartas e atacantes. Priest of Titania, Elvish Archdruid e Marwyn aceleram; preserve o que paga a próxima jogada. Conte atacantes depois dos pagamentos. Feche com Ezuri, Craterhoof ou Triumph. Se Ezuri ficar caro, use um finalizador da mão; se a mesa encolher e não houver letal, reconstrua com ramp de terreno e compra. Antes de agir, identifique quem pode vencer antes de você.",
+      "abertura": "Se a mão tiver verde cedo e ações até o turno 3, faça a manutenção da mão (Forest, Fyndhorn Elves e Priest já dão um plano); senão, faça mulligan, usando o grátis só se o formato oferecer.",
+      "mana": "Se GAME_PLAY_MANA pedir mana, faça o pagamento pelo custo restante, preferindo Forest a um atacante; senão, cancele se permitido e mude a linha. Boreal Druid não paga {G}; não tente a mesma fonte sem mudança.",
+      "turno": "Se jogar antes do combate mudar o ataque, faça a jogada agora, como dar ímpeto com Lightning Greaves; senão, desenvolva depois de atacar ou passe. Em GAME_SELECT, escolha a ação antes de virar fontes.",
+      "resposta": "Se a pilha ameaçar sua mesa com destruição, faça Heroic Intervention antes de resolver; senão, preserve mana ou responda ao objeto certo. Beast Within na fonte normalmente não apaga a habilidade já na pilha.",
+      "batalha": "Se houver letal após pagar mana e descontar bloqueios, faça o ataque com Ezuri ou Triumph; senão, preserve motores e defesa. Recalcule após os bloqueios e antes de passar para o dano.",
+      "retomada": "Se a mesa cair e a mão estiver curta, faça Harmonize para repor cartas; senão, recupere presença com um Elfo barato e Dwynen's Elite. Não pague imposto de Ezuri sem destino para a mana.",
+      "revisao": "A cada pergunta, separe informação pública (mesa, pilha, zonas visíveis, mana, vida e dano de comandante), informação do assento (sua mão e cartas conhecidas por efeitos) e hipóteses (compras, respostas ocultas e intenções). Pergunte antes de cada turno: quem vence se nada mudar, quem pode vencer antes do meu próximo turno e qual é meu objetivo imediato? Compare vida, tempo, cartas, mana por cor e posição; em multiplayer, conte também quem se beneficia da sua resposta. Regra: confira zona, controlador, prioridade, timing, alvos, modos, X e custos adicionais ou alternativos antes de pagar; reavalie a cada resposta, resolução ou mudança de zona. Interface: em GAME_TARGET, identifique se a escolha é de ataque, defesa, bloqueio, alvo ou carta para o fundo; use só os IDs oferecidos, faça a única escolha se ela cumprir o objetivo e encerre a seleção quando completa. Não repita ações concluídas nem force escolhas opcionais. Em GAME_PLAY_MANA, confira o restante a cada pergunta e não conte uma fonte duas vezes; reservar mana é deixar fontes livres, pois a reserva normalmente esvazia ao fim de cada etapa ou fase. Em revisão, mesmo quando vencer, procure mana mal paga, letal perdido, ameaças mal priorizadas e exposição desnecessária. Hipótese a testar: contra remoção frequente, priorizar Nature's Lore ou Three Visits no turno 2 aumenta a frequência de um turno 4 funcional em comparação com baixar o segundo acelerador de criatura.",
+      "papeis": {
+        "c1": "Finalização repetível e proteção pontual na zona de comando. Use com atacantes prontos ou verde aberto; é central, não indispensável: Overrun supre um ataque. Regenera só outro Elfo; o bônus só alcança suas criaturas Elfo. Custa {2} a mais por conjuração anterior da zona de comando.",
+        "c2": "Aceleração de turno 1; desvire uma Forest, idealmente com Elvish Guidance. Diferente de Llanowar Elves, não produz mana sozinho: tem alvo, usa a pilha e não desvira Castle Garenbrig nem Wirewood Lodge.",
+        "c3": "Fonte verde que sobrevive a limpezas de criaturas. Use cedo para garantir a curva, especialmente com Sol Ring; não é Elfo, não rende gatilhos tribais e não substitui a Forest necessária para um Elfo no turno 1.",
+        "c4": "Motor de compra. Baixe antes da sequência de criaturas quando puder aproveitar a janela; Guardian Project é a alternativa de encantamento. Compra ao conjurar, mesmo se a criatura for anulada; fichas e Elvish Promenade não disparam.",
+        "c5": "Resposta instantânea a qualquer permanente alvo. Guarde para letal, motor decisivo ou tipo que Nature's Claim não pega. Dá uma Besta 3/3 ao controlador e não apaga habilidades na pilha.",
+        "c6": "Amplificação para mesa larga. Baixe antes de declarar atacantes; sete gatilhos aceitos no mesmo ataque podem ligar o bônus antes do dano. Fortalece todas as suas criaturas, mas não concede atropelar; combine com Ezuri.",
+        "c7": "Aceleração coletiva para dois Elfos desvirados, inclusive recém-chegados; serve mesmo com os Rangers virados. Heritage Druid gera mais com três, mas só verde. Não vire atacantes necessários nem conte a mesma criatura duas vezes; a face para baixo não é Elfo.",
+        "c8": "Acelerador e corpo tribal de turno 1. Use {C} para custos genéricos; prefira Elvish Mystic se o gargalo for {G}{G} ou {G}{G}{G}.",
+        "c9": "Terreno verde e aumento de mana para criaturas. Jogue depois de controlar Forest se precisar dele desvirado. A produção de seis verdes exige pagar {2}{G}{G} e virar o Castle; só paga mágicas de criatura ou habilidades de criaturas, como Ezuri, não Triumph nem equipar.",
+        "c10": "Finalizador de mesa larga com atacante de ímpeto. Conte criaturas na resolução do gatilho, inclusive o próprio Behemoth se ainda estiver presente; as sem ataque também aumentam X. End-Raze é alternativa de bônus fixo e vigilância.",
+        "c11": "Ramp e garantia da próxima baixa, especialmente contra limpeza. Uma básica entra virada e a outra vai à mão; não conte mana imediata. Kodama's Reach é redundância funcional.",
+        "c12": "Dois corpos por {1}{G} se houver outro Elfo na entrada e na resolução do gatilho. Priorize depois de um Elfo barato; as duas entradas alimentam Marwyn e fornecem corpos para Heritage Druid.",
+        "c13": "Multiplicador de mana e bônus tribal. Proteja quando sustentar a curva ou o letal; Wirewood Lodge permite nova ativação. Conta só seus Elfos para mana e não dá +1/+1 a si mesmo.",
+        "c14": "Ameaça auxiliar: transforme uma Forest desvirada, sob seu controle desde o começo do turno, em atacante quando a contagem compensar. É uma criatura Treefolk, não Elfo por esse efeito, e a animação expõe o terreno à remoção; Timberwatch é a alternativa sem expor uma Forest.",
+        "c15": "Bônus e evasão contra defensores que controlam Forest. Beneficia também os outros Elfos dos rivais, inclusive com forestwalk; evite ajudar o contra-ataque deles. Clancaller é o bônus unilateral alternativo.",
+        "c16": "Bônus tribal barato se houver {G}{G}; use antes do dano quando mudar a corrida. Imperious Perfect oferece bônus mais produção de fichas. Na lista singleton não há outra cópia para a busca em condições normais.",
+        "c17": "Multiplicador de terreno com mesa de Elfos, inclusive dos rivais. Encante uma Forest para reutilizar com Arbor Elf. A Aura depende do terreno e da contagem de Elfos; só desvirar não a dispara, é preciso virar o terreno para mana.",
+        "c18": "Seleção para o topo e corpo que depois produz mana. Busque Priest para acelerar ou Promenade para ampliar a mesa; combine com Elvish Visionary para comprar já. Revela a escolha, não põe na mão, e embaralhar depois pode perdê-la.",
+        "c19": "Acelerador verde de turno 1, redundante com Llanowar Elves e Fyndhorn Elves. Também é corpo para custos coletivos; o próprio {T} precisa esperar ou receber ímpeto.",
+        "c20": "Aceleração condicional e Elfo barato. Use quando sobrar uma Forest básica na mão além da baixa normal; ela entra virada. Sem básica disponível, é só corpo e não busca terreno.",
+        "c21": "Produção em massa depois de estabelecer Elfos; Harbinger encontra a mágica por ela ser Elfo. Se Lys Alana Huntmaster estiver em jogo, o gatilho de conjuração pode criar mais um Elfo antes da contagem. Em mesa vazia não é reconstrução por si só.",
+        "c22": "Seleção de terreno e corpo para sinergias. Use quando precisar de baixa extra; pode achar Castle Garenbrig ou Wirewood Lodge, mas o terreno entra virado e os cinco do topo podem não conter terreno.",
+        "c23": "Ameaça que cresce com cada outro Elfo que entra, inclusive dos adversários. Baixe antes de fichas; pode aumentar a compra de Return of the Wildspeaker. Não acelera e não cresce consigo mesmo.",
+        "c24": "Corpo que repõe carta se entrar. Use para obter informação ou após Harbinger para comprar o topo conhecido. Diferente de Beast Whisperer, é compra única e precisa efetivamente entrar.",
+        "c25": "Motor de fichas com gatilho limitado a uma vez por turno. Faça outra entrada de Elfo no turno rival com Imperious Perfect para aproveitar novo gatilho. A habilidade de sete dá toque mortífero, não atropelar; combine com Ezuri.",
+        "c26": "Finalizador de oito manas com ímpeto; fortalece as outras criaturas e dá vigilância e atropelar a elas. Prefira quando precisar atacar e manter defesa; o bônus de entrada é fixo e não aumenta o próprio Forerunners.",
+        "c27": "Base de mana: 37 Forest fornecem verde e alvos para Arbor Elf, Nature's Lore e Three Visits. Priorize a primeira Forest sobre o Lodge quando precisar de verde no turno 1; guarde uma extra para Pioneer só se isso não custar a baixa normal.",
+        "c28": "Acelerador tribal de dois verdes por ativação quando pode virar. É alternativa de produção fixa a Priest em mesa pequena, mas custa três e rende menos que Llanowar Tribe.",
+        "c29": "Acelerador verde de turno 1, intercambiável com Elvish Mystic. Use para antecipar os custos de três; se o combate decidir a partida, compare o valor de virar com o de atacar.",
+        "c30": "Growing Rites seleciona uma criatura entre quatro e pede quatro criaturas tanto no início da sua etapa final quanto na resolução do gatilho. Itlimoc, a face terreno, dá um verde ou um por criatura sua; fichas contam, mas limpeza corta a produção escalável. Não é baixa de terreno pela face da frente.",
+        "c31": "Compra persistente para reconstruir. Instale antes dos não fichas se a curva permitir; não compra por fichas nem por criatura cujo nome coincida com outra sua ou com uma carta de criatura no seu cemitério.",
+        "c32": "Compra independente da mesa, ideal após limpeza. Harmonize dá três cartas sem exigir corpos, mas usa a fase principal e quatro manas; Shamanic Revelation supera em mesa larga.",
+        "c33": "Três Elfos desvirados viram {G}{G}{G}, inclusive recém-chegados ou o próprio Druid. Funciona com a fonte virada se houver outros três. Combine com Nettle Sentinel, mas conte corpos desvirados e mágicas restantes a cada ativação.",
+        "c34": "Proteção contra alvos adversários e destruição. Deixe {1}{G} disponível quando houver ameaça plausível; protege também artefatos e terrenos. Não detém anulação, exílio sem alvo, sacrifício nem redução de resistência.",
+        "c35": "Bônus unilateral e produção repetível de corpos. Quando apto a virar, use na etapa final rival para preservar opções; alimente Warmaster em outro turno. Exige {G} e não pode criar ficha no turno em que entra sem ímpeto.",
+        "c36": "Ramp escalonado. Em geral basta subir ao nível 1 na principal com pilha vazia para produzir {G}{G} quando puder virar. Nível 5 dá a habilidade a todos os seus Elfos, mas não contorna enjoo; não pague níveis extras sem retorno.",
+        "c37": "Finalizador repetível sem Ezuri, com bônus também para não Elfos. Pode animar terreno para ganhar corpo, mas o expõe e não concede ímpeto; Kamahl é Humano e não recebe o bônus de Return of the Wildspeaker.",
+        "c38": "Ramp e próxima baixa com uma básica virada em campo e outra na mão. Redundante com Cultivate; faça antes da busca de topo de Harbinger se quiser preservar a seleção.",
+        "c39": "Acelerador de dois manas e atacante 2/1. Alternativa quando não há Elfo de um mana; como outras habilidades próprias de {T}, precisa esperar ou receber ímpeto.",
+        "c40": "Ímpeto e proteção por equipar {0}; habilita Archdruid ou Priest imediatamente após equipar. Manto bloqueia também seus alvos, como Lodge, Timberwatch e a regeneração de Ezuri. Equipar exige timing de feitiço e pode receber resposta.",
+        "c41": "Verde de turno 1 e corpo tribal. Redundante com Fyndhorn Elves e Mystic; não use seu {T} na chegada sem ímpeto, mas pode virá-lo para Heritage Druid.",
+        "c42": "Produção fixa de {G}{G}{G}, forte após limpeza parcial e com Greaves. Exige três verdes para conjurar: incolor de Sol Ring não ajuda nesse custo. Pode ser atacante quando já houver outras fontes para o letal.",
+        "c43": "Motor de corpos ao conjurar Elfos, inclusive a mágica não criatura Elvish Promenade. Instale antes de encadear Elfos; o gatilho é independente da mágica que o disparou, mas entradas de fichas por si só não o disparam.",
+        "c44": "Mana proporcional ao poder e ameaça crescente. Baixe antes de outros Elfos; fichas e bônus tribais aumentam a produção. O próprio {T} exige estar apta; um bônus de Ezuri só aumenta a mana depois de resolver.",
+        "c45": "Remoção eficiente de artefato ou encantamento. Use para abrir o letal ou impedir um motor, não por conveniência; inclua os 4 de vida dados ao controlador no cálculo da corrida.",
+        "c46": "Ramp de dois manas que põe Forest desvirada nesta lista. Permite uma ação adicional no mesmo turno se sobrar mana. Não encontra Castle nem Lodge; Three Visits é equivalente aqui.",
+        "c47": "Corpo barato e fonte de reuso para Heritage Druid ou Birchlore Rangers. Desvira pelo gatilho opcional de conjurar mágica verde, mesmo se a mágica for anulada; não desvira na etapa normal e, sozinho, não produz mana.",
+        "c48": "Fechamento de cinco manas sem comandante; afeta também não Elfos. Use na principal pré-combate, com três verdes e atacantes prontos. Não pode esperar bloqueios como a habilidade de Ezuri.",
+        "c49": "Multiplicador de dois manas que conta todos os Elfos da mesa. Use Lodge para repetir a ativação quando o ganho compensar; é frágil, e Greaves dá ímpeto mas impede Lodge de alvejá-la enquanto equipada.",
+        "c50": "Ramp de dois que preserva a base de mana contra limpeza. A básica entra virada; se precisar do mana da Forest já, prefira Nature's Lore ou Three Visits.",
+        "c51": "Interação tribal com artefatos e encantamentos. Baixe quando houver alvo relevante e timing de principal; pode gerar valor com Beast Whisperer ou Guardian Project. O gatilho é opcional, mas alvejante; não substitui resposta instantânea.",
+        "c52": "Compra pelo maior poder não Humano ou amplificação instantânea dos não Humanos. Escolha o modo ao conjurar; espere bloqueios se quiser surpreender, ou compre após um bônus resolvido. Não dá atropelar e ignora Kamahl no modo de bônus.",
+        "c53": "Resposta instantânea flexível: artefato, encantamento ou carta em cemitério. Escolha modo e alvo antes de pagar; exile a peça antes de ela sair do cemitério. Não remove uma criatura em campo por ser criatura.",
+        "c54": "Compra escalável pelo maior poder e conjuração opcional da mão de valor de mana até cinco, inclusive carta recém-comprada. Pode conjurar Overrun durante a resolução; não ignora restrições expressas nem custos adicionais obrigatórios. Sem mesa, não conte com cartas compradas.",
+        "c55": "Compra por largura de mesa e vida pelas criaturas de poder quatro ou mais. Use antes de perder a mesa, ou após amplificação se a vida extra importar; com pouca mesa, Harmonize é mais confiável.",
+        "c56": "Aceleração incolor eficiente para Signet, equipamentos e parcelas genéricas. Não paga {G}, e gastar a primeira Forest para baixá-lo pode adiar o Elfo de turno 1; compare pelo que a mão realmente consegue conjurar.",
+        "c57": "Ímpeto e resistência a alvos adversários. Custa {1} para equipar, mas Lodge, Timberwatch e Ezuri ainda podem alvejar a criatura equipada; prefira a Greaves quando os próprios alvos forem essenciais. Não protege de limpeza sem alvo.",
+        "c58": "Ramp de Forest desvirada, redundante com Nature's Lore. Use para estabilizar verde ou encadear um Elfo de um mana; não busca Castle Garenbrig nem Lodge.",
+        "c59": "Truque repetível que conta todos os Elfos, inclusive rivais, na resolução. Use depois de bloqueios com atropelar ou infectar para converter poder em dano. Precisa estar apto a virar e não pode alvejar criatura com manto.",
+        "c60": "Finalizador por veneno: calcule até dez marcadores por rival, não pela vida. Dê prioridade a ataque que elimine um jogador; bônus de Ezuri ou Timberwatch aumenta a margem. É feitiço pré-combate, e o dano aos jogadores vira veneno, não perda convencional de vida.",
+        "c61": "Bônus e compra tribal persistentes. Escolha Elfo ao entrar; fichas Elfo recebem bônus, mas a compra só vem ao conjurar criatura Elfo, não Promenade. Guardian Project é alternativa para maior variedade de criaturas.",
+        "c62": "Estabilização de vida quando o combate convencional é a ameaça. Ative com Elfos ainda em campo, contando também os rivais. Não impede veneno nem 21 de dano de comandante e pode ser apenas corpo para Heritage Druid fora dessas corridas.",
+        "c63": "Multiplicador que conta todos os Elfos e produz uma única cor por ativação; escolha verde para a curva e Ezuri. Custa quatro e precisa estar apto a virar; Priest é a alternativa mais barata, Lodge permite a segunda ativação.",
+        "c64": "Terreno incolor ou desvirador de Elfo: pague {G} de outra fonte e vire Lodge para alvejar Priest, Archdruid ou Marwyn. A habilidade usa a pilha, não desvira criatura com manto e não pode usar o próprio Lodge para pagar e desvirar na mesma linha."
+      },
+      "linhas": [
+        {
+          "pecas": [
+            "Heritage Druid",
+            "Nettle Sentinel",
+            "Llanowar Elves",
+            "Dwynen's Elite"
+          ],
+          "preparo": "Heritage Druid, Nettle Sentinel e Llanowar Elves desvirados em campo; Dwynen's Elite na mão. Principal própria, pilha vazia e prioridade. Nenhuma mana inicial necessária. Llanowar Elves pode ter acabado de entrar, pois não usará seu próprio símbolo de virar.",
+          "execucao": "Vire os três pelo custo coletivo de Heritage Druid para gerar {G}{G}{G} sem usar a pilha. Conjure Elite por dois verdes; deixe o gatilho de Sentinel desvirá-lo. Deixe Elite entrar e resolver seu gatilho com outro Elfo presente. Com prioridade, vire Sentinel, Elite e a ficha pela habilidade de Druid. Não há alvos nessa sequência.",
+          "resultado": "Com tudo resolvido, sobram quatro verdes na mesma fase, cinco Elfos virados e três corpos já disponíveis além dos dois que entraram. Gaste a reserva em desenvolvimento na mesma fase; não há loop nem atacantes desvirados entre esses cinco.",
+          "interrupcao": "Se anularem Elite, Sentinel ainda pode desvirar, mas sem Elite e ficha não há a segunda ativação com esses recursos; sobra um verde. Se removerem Heritage Druid depois da primeira produção, a mana já feita permanece, mas os corpos não geram os três verdes previstos."
+        },
+        {
+          "pecas": [
+            "Ezuri, Renegade Leader",
+            "Priest of Titania",
+            "Wirewood Lodge",
+            "Forest"
+          ],
+          "preparo": "Ezuri e Priest desvirados em campo com três outros Elfos seus; nenhum Elfo adversário necessário. Priest está apta a usar {T}; os quatro outros Elfos podem atacar. Lodge e Forest desvirados, sem manto na Priest. Nenhuma reserva inicial.",
+          "execucao": "Antes de declarar atacantes, vire Priest para cinco verdes. Use Forest para pagar {G} e vire Lodge, mirando Priest. Após a resolução, vire Priest de novo para mais cinco verdes. Declare os quatro atacantes ainda na mesma etapa se a mana foi gerada após a declaração; caso a produção tenha sido feita antes de declarar, use os dez verdes nas duas ativações de Ezuri antes de avançar. Alternativamente, ataque primeiro sem Priest e faça toda a produção e as duas ativações após bloqueios, na mesma etapa e antes do dano.",
+          "resultado": "As duas ativações custam dez verdes e dão +6/+6 e atropelar aos seus Elfos afetados; se atacar com Ezuri e três 1/1, são 29 de força atacante antes de bloqueios. Não sobra mana dessas fontes, e Priest, Lodge e Forest ficam virados. A linha termina após o segundo bônus.",
+          "interrupcao": "Se removerem Priest em resposta ao Lodge, conserve os cinco verdes já gerados e faça uma ativação se Ezuri estiver disponível. Se removerem Ezuri depois de uma ativação, ela permanece na pilha; com mana e prioridade, você ainda pode ativá-lo em resposta antes que a remoção resolva."
+        },
+        {
+          "pecas": [
+            "Craterhoof Behemoth",
+            "Castle Garenbrig",
+            "Forest"
+          ],
+          "preparo": "Craterhoof na mão, cinco criaturas 1/1 aptas a atacar, Castle e seis Forest desvirados em campo. Principal pré-combate com pilha vazia. Pressupõe que não são necessários outros pagamentos nem manter mana para proteção.",
+          "execucao": "Pague {2}{G}{G} com quatro Forest, vire Castle para seis verdes restritos e some dois verdes das Forest restantes. Conjure Craterhoof. Passe prioridade para a mágica e, depois que entrar, para o gatilho sem alvo. Conte as criaturas na resolução; só então avance e declare os atacantes.",
+          "resultado": "Sem respostas, são seis criaturas: cinco 7/7 e Craterhoof 11/11 com ímpeto, todos com atropelar, somando 46 de poder antes dos bloqueios. As sete fontes foram gastas; calcule letal por defensor e deixe bloqueadores se atacar com todos não compensar.",
+          "interrupcao": "Se anularem Craterhoof, não há gatilho e as fontes já foram gastas. Se removerem uma criatura após a entrada, o gatilho permanece mas a contagem cai, inclusive se removerem Craterhoof. Contra bloqueios ou mana aberta que tornem a linha fraca, espere ou use um finalizador mais barato com proteção disponível."
+        },
+        {
+          "pecas": [
+            "Triumph of the Hordes",
+            "Timberwatch Elf",
+            "Forest"
+          ],
+          "preparo": "Triumph na mão; quatro Forest desviradas, Timberwatch apto a virar e quatro outros Elfos 1/1 aptos a atacar. O rival escolhido está sem veneno. Para o exemplo, há cinco Elfos no total na mesa e o rival pode bloquear dois atacantes com um 2/2 em cada.",
+          "execucao": "Na principal pré-combate, conjure Triumph por {2}{G}{G}. Após resolver, ataque com os quatro 2/2, deixando Timberwatch desvirado. Após bloqueios e com prioridade, mire um atacante não bloqueado com Timberwatch. Deixe o gatilho de mana de combate de lado: aqui a habilidade usa a pilha e conta Elfos ao resolver. Reavalie antes do dano.",
+          "resultado": "Sem respostas, o atacante ampliado é 7/7 e o outro não bloqueado é 2/2: nove venenos. Os dois bloqueados por 2/2 não dão excedente, portanto essa configuração não é letal. Com um rival já a um veneno, ou com um dos bloqueadores sendo 1/1 e o ponto de atropelar passando, chega a dez. Não resta mana das quatro Forest, e Timberwatch fica virado.",
+          "interrupcao": "Se anularem Triumph, não presuma infectar nem declare o mesmo ataque sem recalcular. Se responderem ao Timberwatch removendo seu alvo, o bônus não se transfere; se removerem outro Elfo, a contagem cai. Não gaste Triumph para nove venenos se esperar for seguro e houver uma janela melhor."
+        }
+      ],
+      "testes": [
+        "Antes das compras: troque na abertura multiplayer com mulligan grátis. Forest e Fyndhorn dão turno 1, mas sem segunda Forest a mão não chega nem a Priest no turno 2; há três cartas de quatro ou cinco manas. Se o desconto já tiver passado, pese a perda de mais uma carta contra a chance de ficar travado. Exercício com as compras informadas e compra no turno 1: A) Forest e Fyndhorn no T1; T2, entre com a segunda Forest, use as duas para Three Visits e use a Forest buscada mais Fyndhorn para Priest; T3, com a quarta Forest e sete manas potenciais, conjure Huntmaster antes de Harbinger para ganhar a ficha. B) Faça Priest no T2 sem Three Visits e, no T3, use o ramp primeiro: com a terceira Forest, Fyndhorn e Priest são seis manas antes da busca, e Three Visits custa dois e devolve um, deixando só cinco; escolha um Elfo caro em vez de ambos. A decisão de maior impacto é não tratar a segunda Forest como certa no mulligan. Em duelo começando sem compra no T1, as mesmas compras chegam em turnos diferentes.",
+        "Antes das compras: troque. Há uma Forest, nenhuma ação no T1 e a curva começa em Leaf Gilder ou Return to Nature se vier o segundo terreno; a maior parte da mão só funciona depois de várias baixas. Exercício com compra no T1: A) Forest, passe; no T2, a segunda Forest permite Leaf Gilder; no T3, a terceira Forest e Gilder pagam Lys Alana Huntmaster para começar a gerar fichas com os próximos Elfos. B) Deixe {1}{G} aberto no T2 para Return to Nature se houver um alvo que ameace decidir a partida; no T3, faça Gilder e passe, sem contar com o {T} dele ainda. Sem alvo urgente, B perde desenvolvimento e o Huntmaster do T3. A decisão de maior impacto na abertura é trocar, não presumir terreno; durante a partida, só adie Gilder por uma ameaça pública concreta.",
+        "Antes das compras: troque com o mulligan grátis. Cinco Forest garantem as baixas, mas a primeira ação é Imperious Perfect no T3 e End-Raze Forerunners está longe. Em mulligan pago, uma mão menor com curva pode ser melhor, mas a cinco não procure perfeição. Exercício com compra no T1: ambas as linhas baixam Forest e passam no T1 e T2. A) Perfect no T3, Mystic fica na mão; no T4, pode baixar Mystic e Growing Rites com quatro Forest e ainda produzir ficha com Perfect se houver um verde extra. B) Growing Rites no T3 para selecionar uma criatura; não presuma acerto nem transformação. No T4, Perfect e Mystic cabem nas quatro Forest, mas não se chega a quatro criaturas só com essas jogadas. A decisão de maior impacto é trocar a mão lenta no grátis; se mantida, priorize Perfect para presença e produção, ou Rites para seleção quando expor Perfect cedo for arriscado."
+      ]
+    }
+  },
+  "checksum": "3983b6b01ebe7014e4fc317bfd6919ff7fca60595ac505c23d4e8c88c9aad130"
+}

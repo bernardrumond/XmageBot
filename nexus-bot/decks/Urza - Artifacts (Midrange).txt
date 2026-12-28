@@ -1,0 +1,89 @@
+Commander
+1 Urza, Lord High Artificer (FCA) 5
+Deck
+1 Academy Ruins (TSP) 269
+1 Archway of Innovation (MH3) 214
+1 Buried Ruin (M12) 224
+1 Cavern of Souls (LCI) 410a
+1 Darksteel Citadel (M15) 242
+1 Fomori Vault (BIG) 29
+1 Inventors' Fair (KLD) 247
+14 Island (DMU) 278
+1 Mistrise Village (TDM) 261
+1 Mox Opal (SOM) 179
+1 Myriad Landscape (EOC) 169
+1 Mystic Sanctuary (ELD) 247
+1 Otawara, Soaring City (NEO) 271
+1 Seat of the Synod (MRD) 283
+1 The Mycosynth Gardens (ONE) 256
+1 Tolaria West (FUT) 173
+1 Urza's Cave (MH3) 234
+1 Urza's Mine (9ED) 327
+1 Urza's Power Plant (9ED) 328
+1 Urza's Saga (MB2) 114
+1 Urza's Tower (9ED) 329
+1 Urza's Workshop (BRC) 28
+1 Welding Jar (MRD) 274
+1 Aether Spellbomb (MRD) 141
+1 Drafna's Restoration (ATQ) 8
+1 Mana Vault (5ED) 388
+1 Pongify (PLC) 44
+1 Sol Ring (SUM) 274
+1 Stone of Erech (LTR) 251
+1 Arcane Signet (ELD) 331
+1 Drafna, Founder of Lat-Nam (BRO) 313
+1 Etherium Sculptor (ALA) 42
+1 Grim Monolith (ULG) 126
+1 Howling Mine (M10) 212
+1 Imposter Mech (NEC) 13
+1 Lightning Greaves (MRD) 199
+1 Mana Drain (LEG) 65
+1 Mind Stone (10E) 335
+1 Narset's Reversal (WAR) 62
+1 Spellskite (NPH) 159
+1 The Reality Chip (NEO) 374
+1 Emry, Lurker of the Loch (ELD) 342
+1 Fierce Guardianship (TLE) 307
+1 Force of Negation (TLE) 13
+1 Forensic Gadgeteer (MKM) 342
+1 Foundry Inspector (KLD) 215
+1 Liberator, Urza's Battlethopter (BRO) 237
+1 Midnight Clock (ELD) 346
+1 Mirrodin Besieged (MH1) 57
+1 Rings of Brighthearth (LRW) 259
+1 Sai, Master Thopterist (M19) 69
+1 Sculpting Steel (10E) 342
+1 Simulacrum Synthesizer (BIG) 36
+1 Stridehangar Automaton (DRC) 19
+1 Unstoppable Plan (DFT) 72
+1 Worldwalker Helm (BIG) 37
+1 Aetherize (FDN) 151
+1 Argivian Restoration (WTH) 34
+1 Desynchronization (ACR) 159
+1 Displacer Kitten (MB2) 27
+1 Efficient Construction (AER) 33
+1 Master Transmuter (CON) 31
+1 Mystic Forge (M20) 233
+1 Padeem, Consul of Innovation (KLD) 59
+1 Phyrexian Metamorph (NPH) 42
+1 Solemn Simulacrum (FDN) 257
+1 The One Ring (HOC) 44
+1 Thopter Spy Network (ORI) 79
+1 Unwinding Clock (NPH) 164
+1 Vedalken Archmage (MRD) 55
+1 Vedalken Orrery (5DN) 163
+1 Force of Will (ALL) 28
+1 Karn, Legacy Reforged (MAT) 49
+1 Tezzeret the Seeker (ALA) 60
+1 Tezzeret, Artifice Master (M19) 79
+1 The Mightstone and Weakstone (BRO) 238
+1 Chimil, the Inner Sun (LCI) 249
+1 Cyberdrive Awakener (MAR) 53
+1 Deadeye Navigator (AVR) 47
+1 Kappa Cannoneer (EOC) 74
+1 Radiant Lotus (DFT) 240
+1 Wurmcoil Engine (SOM) 223
+1 Jin-Gitaxias, Progress Tyrant (NEO) 307
+1 Cityscape Leveler (BRO) 233
+1 Darksteel Forge (M14) 206
+1 Portal to Phyrexia (BRO) 240

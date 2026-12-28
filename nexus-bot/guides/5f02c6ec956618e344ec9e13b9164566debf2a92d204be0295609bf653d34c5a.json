@@ -1,0 +1,222 @@
+{
+  "record": {
+    "format": 2,
+    "id": "5f02c6ec956618e344ec9e13b9164566debf2a92d204be0295609bf653d34c5a",
+    "model": "gpt-6.2-sol",
+    "reasoningEffort": "medium",
+    "version": "0.10.2",
+    "date": "2026-12-27T21:15:25.543Z",
+    "amostras": [
+      {
+        "mao": [
+          "Urza's Cave",
+          "Imposter Mech",
+          "Worldwalker Helm",
+          "Island",
+          "Karn, Legacy Reforged",
+          "Jin-Gitaxias, Progress Tyrant",
+          "Mystic Sanctuary"
+        ],
+        "compras": [
+          "Tezzeret, Artifice Master",
+          "Phyrexian Metamorph",
+          "Darksteel Forge"
+        ]
+      },
+      {
+        "mao": [
+          "Island",
+          "Island",
+          "Kappa Cannoneer",
+          "Etherium Sculptor",
+          "Mistrise Village",
+          "Padeem, Consul of Innovation",
+          "Island"
+        ],
+        "compras": [
+          "Portal to Phyrexia",
+          "Cavern of Souls",
+          "Cityscape Leveler"
+        ]
+      },
+      {
+        "mao": [
+          "Desynchronization",
+          "Island",
+          "Midnight Clock",
+          "Phyrexian Metamorph",
+          "Sai, Master Thopterist",
+          "Tezzeret, Artifice Master",
+          "Tezzeret the Seeker"
+        ],
+        "compras": [
+          "Mana Vault",
+          "Island",
+          "Karn, Legacy Reforged"
+        ]
+      }
+    ],
+    "guide": {
+      "plano": "Vence fazendo do volume de artefatos mana azul, cartas e pressão de combate, ou convertendo um combo em acesso à biblioteca. Precisa de duas fontes azuis para lançar Urza, artefatos baratos para aproveitar sua chegada e um destino para a mana. Perde quando compra aceleração sem motor, fica presa em incolor ou compromete toda a mesa contra uma limpeza. É ramp de artefatos com jogo de midrange e controle: Thopters pressionam, devoluções ganham tempo e os motores sustentam a corrida. Sem Urza, use redutores, pedras e Synthesizer ou Sai; quando o imposto impedir conjurar Urza com proteção ou aproveitar seus artefatos no mesmo turno, desenvolva esse plano B. Se alguém puder vencer antes do seu próximo turno, priorize interação sobre valor.",
+      "prioridades": "Busque o gargalo da mesa, não a carta mais cara: Sol Ring para mana genérica, Aether Spellbomb para ganhar tempo, The One Ring para repor a mão, ou a peça faltante de um combo já financiado. Saga busca custo impresso {0} ou {1}, incluindo Mana Vault, mas não Seat of the Synod; Tolaria West busca valor de mana 0, incluindo terrenos. Para nomes específicos, conte as cópias da lista e desconte as já localizadas fora da biblioteca sem presumir zonas ocultas. Proteja a peça que produz a vitória ou evita a derrota. Sacrifique fichas excedentes antes de motores, mas conte a perda de mana de Urza, metalcraft, tamanho dos Constructs e bloqueadores. Antes de sacrificar uma criatura, diga o ganho concreto e compare com manter o corpo.",
+      "mulligan": "Prefira mão com terreno azul, caminho para {U}{U}, ação útil até o turno 2 e desenvolvimento ou resposta no 3. Duas fontes com pedra funcional podem bastar; dois terrenos incolores com Mana Vault não resolvem {U}{U}. Mox Opal não é fonte garantida sem metalcraft. Contra corrida rápida, exija mais interação; contra mesa lenta, aceite uma mão funcional com motor. No London, compre sete e, ao manter, devolva ao fundo o número devido: o primeiro mulligan é grátis no multiplayer e em Brawl, não automaticamente no duelo de Commander; confira a configuração. Devolva primeiro o topo de curva sem acesso imediato ou a peça redundante. Aceite seis funcionais em vez de perseguir uma mão ideal até quatro.",
+      "desenvolvimento": "Planeje três turnos anotando terrenos que entram virados, {U}{U}, mana restrita e o que fica em defesa. Compre ou faça scry antes da escolha dependente quando isso não sacrificar o terreno ou a janela. Não há recompensa de landfall na lista: adie o land drop só por ganho concreto, como escolher melhor a fonte ou habilitar Sanctuary. Compare pedra primeiro com redutor primeiro conforme a mão e o risco de remoção. Baixe ameaças pós-combate por padrão; antecipe Greaves, Cyberdrive, um artefato para tornar Kappa imbloqueável ou a remoção de um bloqueador quando isso melhora o ataque. Com Liberator ou Orrery, considere manter interação e desenvolver no fim do turno rival; confirme quais mágicas a permissão cobre.",
+      "combate": "Antes de atacar, conte poder, evasão, bloqueios múltiplos, atropelar, iniciativa, toque mortífero, vínculo com a vida, truques plausíveis e o contra-ataque de cada rival. Conte separadamente, para cada jogador, o dano de combate de cada comandante: 21 do mesmo comandante elimina; Constructs de Urza não contam. Ataque com Thopters para pressionar ou comprar com Spy Network, mas não entregue a defesa ao jogador seguinte. Compare aceitar dano com trocar um bloqueador ou preservar um motor. Recalcule após atacantes, bloqueadores e respostas; criatura bloqueada continua bloqueada se o bloqueador sair, e atropelar pode mudar o dano ao defensor.",
+      "interacao": "Priorize letal e combo, depois motores que mudam a corrida. Se esperar não for seguro, aja na última janela que ainda evita o efeito: anule a mágica antes da resolução; use Aetherize só após declarar atacantes e antes do dano. Para impedir um gatilho, remova a fonte antes do evento quando possível; retirá-la depois normalmente não apaga o gatilho. Leia cores, fontes e permanentes visíveis sem presumir respostas ocultas. Reserve {U}{U} para Drain ou {U} para Pongify quando cobrem a ameaça real. Reversal devolve e copia, não anula. Force of Negation grátis só fora do seu turno; Guardianship grátis exige controlar um comandante. Reavalie alvos e prioridade após cada resolução.",
+      "recuperacao": "Contra limpeza provável, guarde uma segunda onda: um motor, uma ameaça ou a resposta que protege o que já basta para pressionar. Após destruição, restaure o artefato de maior impacto com Emry, Argivian Restoration ou Ruins; contra exílio, reconstrua com a mão, Saga ou um motor sobrevivente. Recalcule o imposto apenas para conjurações anteriores da zona de comando e preserve {U}{U}. Se precisar de azul, não sacrifique o terreno útil por valor marginal. Exponha tudo quando isso cria letal nesta janela ou quando a derrota antes do próximo turno torna guardar recursos pior.",
+      "piloto": "Antes de cada decisão, separe público (mesa, pilha, zonas reveladas), assento (sua mão e informação privada conhecida) e hipótese (compras, respostas e intenções rivais). Converta artefatos em azul com Urza, mas guarde defesa e uma saída para a mana. Pressione com Constructs e Kappa; finalize com Cyberdrive ou use Grim, Gadgeteer e Rings numa janela segura. Se o imposto travar Urza, mude para redutores e Sai/Synthesizer; se houver vitória rival iminente, deixe o motor para depois e interaja.",
+      "abertura": "Se a mão tem azul, ação até T2 e plano para T3, mantenha; senão troque se o custo compensar. Com mulligan pago, devolva Portal sem aceleração antes de uma Island ou pedra que torna a mão funcional.",
+      "mana": "Se GAME_PLAY_MANA pede azul restante, use a reserva ou uma fonte como Island, sem gastar o mesmo artefato duas vezes; senão pague com a fonte que preserva combate e interação. Se não puder completar, cancele quando permitido.",
+      "turno": "Se ninguém ameaça vencer e você pode avançar, planeje terreno e cores, depois baixe Sai ou Synthesizer, em geral pós-combate; senão deixe mana aberta ou passe. Em GAME_SELECT escolha a ação útil antes de virar fontes.",
+      "resposta": "Se destruição ou dano letal ameaça outra criatura que vale salvar, use a proteção coletiva disponível antes do efeito; senão preserve-a. Jar regenera só o alvo: se não houver ganho imediato, passe. Não gaste contra exílio, devolução, sacrifício ou resistência zero.",
+      "batalha": "Se Kappa pode abrir letal, faça um artefato entrar antes dos bloqueios e confira o contra-ataque; senão preserve bloqueadores. Use apenas os IDs oferecidos para atacante, defensor ou bloqueador e termine a seleção legal.",
+      "retomada": "Se Portal está no cemitério e Argivian Restoration resolve a mesa, recupere-o; senão reconstrua com Saga, Sai ou um motor em mão. Conte {U}{U} e imposto antes de tentar Urza de novo.",
+      "revisao": "Antes de cada turno: quem vence se nada mudar, quem pode vencer antes de eu voltar e qual é meu objetivo imediato? Em duelo, compare a corrida direta; em multiplayer, avalie o custo de beneficiar outros e o próximo contra-ataque. Mesmo nas vitórias, registre cores desperdiçadas, janelas perdidas, compras dadas por Mine, bloqueadores virados, recursos expostos à limpeza e alternativas legais. Para cada ativada, leia antes dos dois pontos o custo, depois o efeito; confira restrições, alvo, zona, controlador e prioridade. Ao conjurar, confira modos, X, custos alternativos, adicionais e reduções antes de pagar. Não vire fontes por disponibilidade: mana normalmente some no fim da etapa ou fase. Virar artefato para Urza ou improvise permite criatura recém-chegada e não exige Urza desvirado; {T} na própria criatura exige controle desde o início do turno mais recente ou ímpeto. No GAME_TARGET use só os IDs atuais, distinga habilidade de permanente e confirme a seleção quando completa. Não repita sem mudança útil em recursos, alvo ou zona. Hipótese a testar: sem uma linha de combo pronta, manter uma fonte azul aberta após Urza evita mais derrotas do que gastá-la numa peça de valor marginal.",
+      "papeis": {
+        "c1": "Motor principal e ameaça: gera um Construct ao entrar. Vire qualquer artefato desvirado, inclusive recém-chegado, para {U} sem usar a pilha. Com mana sobrando, {5} dá acesso a uma carta aleatória até o fim do turno; respeite timing, terreno do turno e custos adicionais. Redutores e pedras substituem parte do ramp.",
+        "c2": "Recursão e fonte {C}. Pague {1}{U} e vire para pôr um artefato do seu cemitério no topo, de preferência antes de comprar ou com Forge. Emry dá acesso sem gastar a próxima compra; a ativação não devolve à mão.",
+        "c3": "Artefato barato e interação. Sacrifique por {U} para devolver criatura ou por {1} para comprar; nenhuma modalidade exige virar. Use o bounce para ganhar uma janela ou recicle com Emry; não sacrifique só para deixar de ter mana sobrando.",
+        "c4": "Defesa de combate por {3}{U}. Devolva todas as criaturas atacantes antes do dano, inclusive as que atacam outro jogador; não mira. Desynchronization é alternativa mais ampla, mas não pega atacantes históricos.",
+        "c5": "Ramp azul de turno 2 e metalcraft. Vire por {U}; faça antes de Urza quando faltar azul. Mind Stone substitui a aceleração genérica, não a cor.",
+        "c6": "Fonte azul e aceleração de uma mágica. Desce desvirado se já controla uma Island; {U} de outra fonte mais virar o terreno dá improvise à próxima mágica do turno. Improvise só paga genérico e não reutiliza artefatos virados para Urza.",
+        "c7": "Reconstrução direta: por {2}{U}{U}, devolva um artefato alvo do seu cemitério ao campo. Priorize Portal se a mesa pede estabilização. É feitiço e não conjura o artefato; Leveler não ganha o gatilho de conjuração.",
+        "c8": "Fonte {C} que vira recuperação: {2}, virar e sacrificar devolvem um artefato alvo à mão. Use quando puder perder o terreno; Academy Ruins preserva a fonte, mas cobra uma compra.",
+        "c9": "Proteção de conjuração. Nomeie Human ou Artificer para Urza conforme a mão; use o mana restrito na criatura do tipo escolhido para torná-la inanulável. O outro modo dá {C}; a cor restrita não paga Mana Drain.",
+        "c10": "Motor de fim de turno e proteção contra anulação. Use com seis manas e perspectiva de aproveitar discover 5; pode pôr a carta elegível na mão. Não protege permanentes nem habilidades e não impede devolver mágicas da pilha.",
+        "c11": "Finalizador e remoção de não terreno ao conjurar e atacar; o controlador do alvo destruído recebe Powerstone conforme o efeito. Unearth {8} em timing de feitiço dá ímpeto e ataque, não gatilho de conjuração, e tem exílio posterior.",
+        "c12": "Finalizador de mesa larga. Antes do combate, anima os artefatos não criatura que você controla na resolução como 4/4 e dá voo às outras criaturas artefato enquanto estiver presente. Conte só atacantes elegíveis, inclusive terrenos artefato antigos e desvirados.",
+        "c13": "Terreno artefato {C} para metalcraft, Constructs e Urza. Indestrutível resiste a destruir, não a exílio ou sacrifício; Seat dá azul, mas não tem essa defesa. Seus dois modos de gerar mana com Urza disputam a mesma virada.",
+        "c14": "Proteção coletiva estática contra destruição e dano letal de artefatos. Prefira colocá-la via Transmuter ou Restoration quando compensa protegê-los; não dá defesa contra exílio, devolução, sacrifício ou resistência zero.",
+        "c15": "Motor de blink por {1}{U} enquanto emparelhado. Emparelhe com Urza para mais Constructs ou com Transmuter apenas se reiniciar o corpo for útil; não desvira Transmuter de modo a ignorar enjoo. Não pisque ficha esperando que volte; Kitten cobre permanentes não criatura.",
+        "c16": "Reset instantâneo de não terrenos não históricos por {2}{U}{U}. Favorece artefatos, lendários e Sagas, mas devolve seus não históricos, como Kitten e Efficient Construction. Aetherize é mais seletiva contra ataque; terrenos ficam de qualquer forma.",
+        "c17": "Motor de blink quando você conjura não criatura. Mire Portal para repetir sacrifícios, Mightstone para valor ou Ring para zerar marcadores. Não mira terreno; ficha não volta. Blink de Ring não dá a proteção de quando foi conjurado.",
+        "c18": "Reciclagem e cópia. {1}{U} devolve artefato seu, inclusive para salvá-lo; {3} e virar copiam a mágica de artefato sua ainda na pilha, exigindo Drafna apto a virar. Use com Mox e Kitten; cópia de mágica não foi conjurada.",
+        "c19": "Recuperação de topo por {U}. Escolha um jogador e os artefatos alvo daquele cemitério, ordene-os e siga com compra ou Forge. Pode recompor várias compras, mas não dá carta imediata nem sobrevive a um embaralhamento como plano de topo.",
+        "c20": "Motor de Thopters por conjuração. Baixe antes de encadear artefatos; Sai é redundância mais barata e Helm amplia as fichas. Pôr artefato diretamente no campo não dispara; o encantamento volta com Desynchronization.",
+        "c21": "Recursão de baixo custo em mesa povoada; afinidade reduz só o genérico. Mói quatro ao entrar; vire quando apta para autorizar conjurar um artefato alvo do cemitério neste turno, pagando custos e respeitando timing. Não recupera terreno artefato por essa permissão.",
+        "c22": "Redutor de {1} genérico de mágicas de artefato e corpo para Urza. Faça cedo com sequência na mão; Inspector é redundância. Não reduz ativações nem o azul de Kappa.",
+        "c23": "Anulação de não criatura; proteja combo ou mesa. Grátis se controla um comandante, senão {2}{U}. Não protege contra habilidades nem mágicas de criatura; Force of Will cobre estas últimas.",
+        "c24": "Fonte {C} e seleção. Com vários artefatos e descarte aproveitável, pague {3}, vire e descarte para selecionar entre as X do topo. Emry aproveita artefato descartado; com poucos artefatos, preserve o terreno e a carta.",
+        "c25": "Anulação de não criatura que exila o que anulou. Fora do seu turno, pode exilar uma carta azul da mão em vez de {1}{U}{U}; no seu turno, reserve o custo normal. Use para impedir vitória ou recursão, não por economia aparente de mana.",
+        "c26": "Anulação ampla a {3}{U}{U} ou 1 vida e exílio de carta azul da mão. Use o custo alternativo para proteger a janela decisiva mesmo no próprio turno; a troca de cartas pesa se o alvo não importa.",
+        "c27": "Motor de Clues e peça da linha de Grim/Rings: reduz em {1} ativações de artefatos, sem levar o custo de mana abaixo de um. Não reduz a habilidade de Urza nem o pagamento do gatilho de Rings.",
+        "c28": "Redundância de Sculptor sem exigência azul; reduz só genérico de mágicas de artefato. Desenvolva antes da cadeia; como artefato de valor 3, dispara Synthesizer ao entrar.",
+        "c29": "Explosão de {C}{C}{C} e peça de combo. Não desvira no seu passo normalmente; pagar {4} põe a ativação na pilha. Tezzeret ou Clock reciclam a pedra; com Gadgeteer e Rings gera saldo positivo, não com Rings sozinho.",
+        "c30": "Compra simétrica que Urza pode tornar assimétrica. Deixe Mine desvirada no início e na resolução do seu gatilho; vire-a antes da etapa de compra rival, geralmente na manutenção. Com Unwinding Clock ela desvira no turno rival, então confira de novo.",
+        "c31": "Cópia barata de criatura de oponente em forma de Vehicle. Use para aproveitar texto ou entrada relevante; Metamorph tem alvos de cópia mais amplos. Tripular 3 só é necessário para fazê-la criatura, e não dá ímpeto.",
+        "c32": "Fonte {C} e tutor de artefatos para a mão. Com três artefatos, pague {4}, vire e sacrifique quando o alvo justifica perder a fonte. A vida na manutenção também exige três artefatos; Saga é alternativa para os baratos.",
+        "c33": "Quatorze fontes básicas de {U}. Priorize-as para Urza, Mana Drain, Archway e Sanctuary; Myriad Landscape e Solemn buscam essas Islands. Não entregue a segunda fonte azul por perseguir Tron.",
+        "c34": "Topo de curva de valor e proteção parcial. Em cada turno copia sua primeira mágica elegível e tenta anular a primeira elegível de um oponente, não uma por oponente. Rivais podem gastar o gatilho com isca; não cobre todo tipo de mágica ou habilidade.",
+        "c35": "Ameaça de pressão com ward {4} e improvise para o genérico. Faça outro artefato entrar antes dos bloqueios para ganhar marcador e não poder ser bloqueada naquele turno. Greaves dá ímpeto, mas shroud interfere em alvos próprios.",
+        "c36": "Ramp de manutenção e corpo baseado no maior valor de mana dos seus artefatos. Guarde o {C} durante o turno para artefatos ou para ativações como a de Urza; não o gaste conjurando não artefatos. Se precisar de {U}, use outras fontes.",
+        "c37": "Permissão de timing para artefatos e mágicas incolores. Desenvolva no fim do turno rival se a interação não foi necessária; Orrery também cobre não artefatos coloridos. O bônus considera mana efetivamente gasto, não valor de mana.",
+        "c38": "Ímpeto e shroud por equipar {0} em timing de feitiço. Equipe para atacar com Kappa ou ativar Transmuter recém-chegada. O alvo pode ser removido em resposta; depois, mova Greaves para outro corpo se precisar mirar a criatura protegida.",
+        "c39": "Anulação ampla por {U}{U}; use o {C} na próxima fase principal para motor ou finalizador. Não conte esse mana para pagar azul; avalie se vale gastar a resposta agora ou guardá-la para a ameaça determinante.",
+        "c40": "Aceleração de {1} para {C}{C}{C}, sem fixar azul. Não desvira normalmente no seu desvirar; há opção de {4} na manutenção e dano na compra se estiver virada. Blink ou Clock reaproveita sem esse pagamento.",
+        "c41": "Atalho de custo: {U}, virar e devolver artefato seu são custos; põe um artefato da mão no campo sem conjurar. Pode devolver e recolocar o próprio Portal. Exige aptidão para {T}; use Greaves ou espere um turno.",
+        "c42": "Pedra azul e reposição de mão. Avança em toda manutenção; {2}{U} acelera se sete cartas justificarem. No 12º marcador, embaralha mão e cemitério, compra sete e se exila; não conte com Emry nos artefatos que serão embaralhados.",
+        "c43": "Ramp genérico cedo e compra tarde. {1}, virar e sacrificar são custos da compra; não conte com o {C} da própria Stone na mesma ativação. Signet é melhor quando o gargalo é azul.",
+        "c44": "Escolha na entrada: Mirran para Myr por conjuração de artefato; Phyrexian para filtrar e eliminar um oponente alvo com 15 cartas de artefato no seu cemitério na resolução. Fichas não são cartas, e Clock ou Stone podem esvaziar o cemitério relevante.",
+        "c45": "Fonte azul que nesta base normalmente entra virada. {U} de outra fonte e virar protege a próxima mágica do turno contra anulação; reserve também seu custo. Cavern faz isso com menos desembolso, mas só para um tipo de criatura.",
+        "c46": "Artefato grátis que fixa {U} com metalcraft; conta a si mesmo entre os três. Sem metalcraft pode ser virado por Urza. Saga o busca; não conte com a própria habilidade numa abertura sem densidade.",
+        "c47": "Ramp de terrenos: entra virado, dá {C} e, por {2}, virar e sacrificar, busca até duas Islands básicas viradas. Ative com tempo para recuperar o investimento; Solemn acelera sem perder a fonte atual.",
+        "c48": "Motor de topo para artefatos e outras mágicas incolores. Vire e pague 1 vida para exilar a carta que trava, mas use a informação do topo antes; não joga terrenos. Reality Chip dá acesso mais amplo se anexado.",
+        "c49": "Island azul que entra virada sem três outras Islands. Se entrar desvirada, recupere instantâneo ou feitiço do seu cemitério para o topo. Use cedo virada quando necessário para curva; Academy Ruins cobre artefatos.",
+        "c50": "Resposta por {U}{U} a instantâneo ou feitiço: copia e devolve o original, sem anular. Escolha novos alvos legais para o efeito copiado. Pode ganhar tempo contra mágica inanulável, mas o rival pode reconjurá-la.",
+        "c51": "Fonte azul ou bounce por channel da mão. Descarte e pague {3}{U}, com redução por criaturas lendárias suas, para devolver artefato, criatura, encantamento ou planeswalker. Não mira terreno apenas por ser terreno; preservá-la na mão tem custo se faltar land drop.",
+        "c52": "Hexproof para artefatos e compra na manutenção se você tem um artefato empatado ou vencedor em valor de mana. Use com ameaça de remoção alvo e topo de curva; não protege Urza não artefato nem contra limpeza sem alvo.",
+        "c53": "Clona artefato ou criatura em qualquer lado e permanece artefato. Pague {U} ou 2 vidas no símbolo phyrexiano; escolha o que copiar ao entrar, sem mirar. Verifique a regra de lendas se copiar uma lendária sua.",
+        "c54": "Remoção de criatura por {U}, com ficha 3/3 para seu controlador. Remova peça de combo ou bloqueador antes da janela decisiva; não conte com a destruição contra indestrutível. Spellbomb troca remoção definitiva por tempo.",
+        "c55": "Estabiliza forçando três sacrifícios de criatura por oponente, escolhidos por eles. Transmuter, Kitten e Restoration repetem ou barateiam a entrada; a reanimação de criatura alvo só vem na sua manutenção, mas pode usar qualquer cemitério.",
+        "c56": "Conversão explosiva: virar e sacrificar um ou mais artefatos são custos; o jogador alvo recebe três manas da cor escolhida por artefato. Por mirar, usa a pilha. Sacrifique excedentes só para uma saída concreta; anular a habilidade não devolve os custos.",
+        "c57": "Copia ativadas que não são de mana quando você paga {2} na resolução do gatilho. Use com Grim e Gadgeteer, ou duplique a ativação {5} de Urza. Não copia a habilidade azul de Urza nem repete custos de lealdade.",
+        "c58": "Motor barato de Thopters que funciona sem Urza e dispara ao conjurar. {1}{U} e dois artefatos são custos para comprar; use fichas que não precisa para combate, metalcraft ou mana. Efficient Construction é redundância.",
+        "c59": "Cópia de qualquer artefato ao entrar, sem mirar. Use para duplicar peça não lendária ou repetir entrada de impacto; Metamorph também copia criaturas. Copiar não muda o que foi conjurado nem evita a regra de lendas.",
+        "c60": "Terreno artefato {U} que também alimenta Constructs e metalcraft. Use para acertar a curva azul, mas respeite remoção de artefato. Não tem subtipo Island e Saga não o busca.",
+        "c61": "Motor de Constructs e seleção: scry 2 na sua entrada; depois recompensa outro artefato de valor de mana 3+ entrando, mesmo sem conjurar. Baixe antes das peças caras ou de blink; redutores não diminuem o valor de mana.",
+        "c62": "Aceleração genérica de turno 1; Saga pode pôr em campo. Priorize quando já tem caminho para {U}{U}; não conte sua virada por {C}{C} também como {U} via Urza.",
+        "c63": "Ramp resiliente: busca Island básica virada ao entrar e compra ao morrer. Blink repete a busca; Sai pode converter o corpo em valor se a perda do bloqueador compensa. Exílio ou bounce não disparam morte.",
+        "c64": "Bloqueador e proteção repetível. Por {U} ou 2 vidas, mire a mágica ou habilidade e só redirecione se Spellskite for alvo legal. Espere ameaça real; não protege contra limpeza sem alvo ou sacrifício não direcionado.",
+        "c65": "Ódio de cemitério e artefato de valor 1 para Saga. O efeito estático substitui a morte de criaturas adversárias por exílio. Por {2}, virar e sacrificar, exile o cemitério de um jogador alvo e compre; use em resposta à recursão ou antes que o alvo seja perdido.",
+        "c66": "Multiplica eventos de criação de fichas de artefato com um Thopter adicional e fortalece seus Thopters. Use com Sai, Helm ou Synthesizer. É um por evento de criação, não um por ficha; cada efeito de substituição só se aplica uma vez ao evento.",
+        "c67": "Tutor, ramp e finalização. +1 mira até dois artefatos para desvirar pedras; -X busca artefato de valor até X e põe em campo; -5 anima para ataque se houver corpos aptos. Respeite lealdade, timing e limite de ativações; Rings pode copiar.",
+        "c68": "Motor de valor sem Urza. +1 produz defesa ou pressão; 0 compra duas com três artefatos, senão uma. Use -9 se houver tempo para o emblema converter o tutor recorrente; não acumule lealdade se precisa de cartas agora.",
+        "c69": "Entrada escolhe duas cartas ou -5/-5 em criatura alvo; Kitten repete. O {C}{C} não conjura não artefatos, mas paga ativações. O meld citado requer Urza, Lord Protector, não o comandante desta lista.",
+        "c70": "Fonte {C}, filtro por {1} mais virar ou cópia de artefato seu não ficha com valor X. Copiar não faz entrar no campo; pode perder a função de terreno e já estará virado. Evite duplicar lendária própria sem querer aplicar a regra de lendas.",
+        "c71": "Motor de compra e proteção temporária do jogador se entrou após ser conjurado. Vire para colocar marcador e comprar; planeje a perda de vida acumulada. Blink zera os marcadores, mas não renova a proteção de conjuração.",
+        "c72": "Seleção de topo e motor de acesso quando anexado. Reconfigure por {2}{U} em timing de feitiço e respeite timing e limite de terrenos ao jogar do topo. Forge é alternativa sem exigir um corpo, mas com acesso mais estreito.",
+        "c73": "Motor de fichas e compra por dano de combate de criaturas artefato. Preserve um artefato para a manutenção e envie evasivos contra defensores seguros. Um gatilho por jogador atingido no evento, não por atacante; Sai gera fichas sem precisar esperar a manutenção.",
+        "c74": "Fonte azul virada ou tutor em mão. Transmute por {1}{U}{U} e descarte em timing de feitiço para valor de mana 0, como Saga ou Mox. Não conte simultaneamente com ela como terreno jogado e como carta a transmutar.",
+        "c75": "Desvira seus não terrenos no início da sua etapa final. Gaste pedras para avançar no próprio turno e recupere-as na resolução; não desvira terrenos artefato. Clock é redundância para turnos rivais e inclui terrenos artefato.",
+        "c76": "Desvira artefatos em cada desvirar rival, inclusive Monolith, Vault e terrenos artefato se não houver outra restrição aplicável. Abuse com Urza e Ring, mas reavalie Mine antes de cada compra rival. Não desvira Urza por si só.",
+        "c77": "Fonte {C} e tutor de terreno ao campo virado por {3}, virar e sacrificar. Busque azul, Saga ou peça de Tron conforme a necessidade e as cópias restantes. Sem urgência, preserve a fonte ou ative no fim do turno rival.",
+        "c78": "Fonte {C} que vira {C}{C} com Power Plant e Tower. Use como terreno genérico até reunir o trio; Cave pode completar. Não produz azul e não ganha bônus só por ter Workshop.",
+        "c79": "Fonte {C} que vira {C}{C} com Mine e Tower. Preserve a curva azul antes de comprometer slots com Tron; Workshop aproveita seu subtipo Urza's mesmo sem o trio.",
+        "c80": "Ameaça e tutor no terreno: {C} após I, Construct por {2} e virar após II, artefato de custo {0} ou {1} no III. Se desvirada e com mana, faça o último Construct em resposta ao III antes do sacrifício. Sol Ring, Spellbomb e Jar competem pela busca.",
+        "c81": "Fonte {C} que vira {C}{C}{C} com Mine e Power Plant. Complete Tron quando já tiver as outras peças e uso para o mana; não sacrifique acesso a {U}{U} por potencial distante.",
+        "c82": "Fonte {C} com modo de escala em metalcraft. Com três artefatos, conte terrenos Urza's, inclusive a própria Workshop e Saga, para o modo maior. Ambos os modos exigem virar, e nenhum dá azul.",
+        "c83": "Motor de compra ao conjurar artefatos. Baixe antes da cadeia quando tiver {U}{U} e combustível; Ring é alternativa com menos dependência de mágicas subsequentes. Cópias e entradas sem conjuração não disparam.",
+        "c84": "Permissão de conjurar mágicas como se tivessem flash. Segure interação e invista no fim do turno rival se sobrar janela; Liberator cobre só artefatos e incolores. Não permite jogar terrenos fora do timing normal nem remove restrições expressas.",
+        "c85": "Proteção consumível de custo zero e alvo artefato. Sacrifique com destruição ou dano letal iminente, antes do evento, para criar o escudo de regeneração; Forge é proteção coletiva contínua. Não salva de exílio, devolução, sacrifício, resistência zero ou destruição que proíbe regenerar.",
+        "c86": "Motor de Maps e cópia de ficha. Acrescenta um Map ao evento de criação de fichas de artefato; por {1}{U} e virar, copie ficha de artefato sua alvo. Priorize Construct se quer pressão; não pode copiar artefato não ficha, e perder o alvo impede a cópia.",
+        "c87": "Estabilizador de corrida com vínculo com a vida e toque mortífero. Bloqueie ou ataque conforme a necessidade de vida; ao morrer deixa dois corpos para Urza e Cyberdrive. Transmuter e Restoration contornam o custo; exílio e bounce não dão as fichas."
+      },
+      "linhas": [
+        {
+          "pecas": [
+            "Forensic Gadgeteer",
+            "Grim Monolith",
+            "Rings of Brighthearth",
+            "Urza, Lord High Artificer"
+          ],
+          "preparo": "Gadgeteer, Rings e Monolith no campo sob seu controle; Monolith desvirado e mais {2} genéricos disponíveis, sem exigência de azul para o ciclo. Para a saída proposta, Urza no campo ou acesso a conjurá-lo com {U}{U} além do genérico e imposto.",
+          "execucao": "Vire Monolith para {C}{C}{C}; use {3} para ativar seu desvirar, reduzido de {4}. Com o gatilho de Rings acima da ativação, pague {2} na resolução para copiá-la. Deixe a cópia desvirar Monolith. Antes de resolver a original, vire-o para {C}{C}{C}; resolva a original e vire-o novamente para {C}{C}{C}. Se não for o jogador ativo, obtenha prioridade antes de agir entre as resoluções.",
+          "resultado": "Termina com Monolith virado e {6} na reserva, contra {5} gastos na iteração. A partir daí repita um número finito de vezes para obter o total desejado e pare. Gaste em ativações de {5} de Urza e jogue as cartas elegíveis no timing; não presuma a ordem, nem que o acesso sozinho vence. No Nexus, confirme as etapas e o saldo em vez de presumir atalho automático.",
+          "interrupcao": "Remover Monolith ou anular uma das ativações de desvirar impede o saldo planejado. Remover Gadgeteer ou Rings não desfaz custos já pagos ou gatilhos já na pilha, mas corta o ganho das próximas iterações. Use o mana já obtido para interação ou valor. Sem Gadgeteer, a linha com Rings não tem saldo positivo."
+        },
+        {
+          "pecas": [
+            "Master Transmuter",
+            "Portal to Phyrexia",
+            "Lightning Greaves"
+          ],
+          "preparo": "Transmuter desvirada e apta a usar {T}, ou Greaves já equipada, Portal na mão, outro artefato no campo para devolver e {U} disponível. Alternativamente, Portal no próprio campo pode ser o artefato devolvido.",
+          "execucao": "Com prioridade, pague {U}, vire Transmuter e devolva o artefato como custo, sem alvo. Na resolução, coloque Portal da mão no campo. O gatilho de entrada vai à pilha e os oponentes podem responder antes dos sacrifícios. Se devolver e recolocar o próprio Portal, ele entra como novo objeto e dispara de novo.",
+          "resultado": "Cada oponente sacrifica até três criaturas, conforme o que controla. Você gastou {U}, ficou com Transmuter virada e, se devolveu outro artefato, tem essa carta na mão. Na sua manutenção, Portal pode trazer uma criatura alvo de um cemitério; não há repetição automática.",
+          "interrupcao": "A habilidade pode ser anulada, mas não por uma resposta que só anula mágicas. Remover Transmuter depois da ativação não impede a resolução; remover Portal depois que o gatilho entrou na pilha não impede os sacrifícios. Se o atalho falhar e Portal for ao cemitério, tente Argivian Restoration em uma fase principal futura."
+        },
+        {
+          "pecas": [
+            "Cyberdrive Awakener",
+            "Simulacrum Synthesizer",
+            "Seat of the Synod",
+            "Kappa Cannoneer"
+          ],
+          "preparo": "Na sua fase principal pré-combate, tenha {5}{U} e uma mesa de artefatos não criatura sob seu controle desde o início do turno, de preferência desvirados. Kappa, se for atacar, também precisa estar apta. Conte dano, bloqueadores com voo ou alcance e interação visível.",
+          "execucao": "Conjure Cyberdrive sem virar atacantes essenciais para pagar. Ao entrar, coloque seus gatilhos na pilha: o de animação do Awakener, o de Construct de Synthesizer e, se Kappa estiver presente, seu gatilho de entrada de artefato. Deixe resolver e recalcule. Declare os 4/4 elegíveis com voo e Kappa imbloqueável se seu gatilho resolveu. Construct criado agora fortalece a mesa, mas não ataca sem ímpeto.",
+          "resultado": "Cada artefato não criatura elegível e desvirado que foi animado contribui 4 de poder base, inclusive Seat se você não o virou. Some os atacantes anteriores e desconte bloqueios ou respostas. A animação termina no fim do turno; preserve bloqueadores onde não houver letal seguro.",
+          "interrupcao": "Se Cyberdrive for anulado, não há gatilho de entrada. Se for removido com a animação na pilha, a animação ainda pode resolver, mas você perde o voo concedido pela estática. Recalcule e ataque só onde for favorável; Kappa continua sendo uma rota independente se seu gatilho resolveu."
+        },
+        {
+          "pecas": [
+            "Displacer Kitten",
+            "Drafna, Founder of Lat-Nam",
+            "Mox Opal",
+            "Sol Ring",
+            "Sai, Master Thopterist"
+          ],
+          "preparo": "Kitten, Drafna, Sai, Opal e Ring no campo, Opal e Ring desvirados e metalcraft ativo com pelo menos um terceiro artefato. Sem mana inicial adicional se ambos os artefatos puderem virar. Faça na sua fase principal com a pilha vazia, pois é preciso reconjurar Opal.",
+          "execucao": "Vire Opal por {U} e Ring por {C}{C}. Pague {1}{U} para Drafna mirar e devolver Opal à mão, deixando {C}. Após resolver, conjure Opal por {0}; mire Ring com o gatilho de Kitten e crie um Thopter com Sai. Resolva os gatilhos e Opal: Ring volta desvirado e Opal entra desvirado.",
+          "resultado": "A cada repetição completa, acrescente {C} e um Thopter, restaurando as duas fontes e metalcraft. Escolha um número finito de repetições. Use a mana com uma saída disponível ou planeje ataque posterior: os Thopters novos não têm ímpeto.",
+          "interrupcao": "Se Ring sair antes do blink, não há novo Ring; se Opal for anulado, não volta para produzir azul; se perder metalcraft, confirme se ainda pode iniciar. Remover Sai corta os Thopters das próximas conjurações, mas, se a estrutura e metalcraft persistirem, o ganho de mana pode continuar. Use os recursos já adquiridos em vez de repetir sem progresso."
+        }
+      ],
+      "testes": [
+        "Amostra 1 — Trocar antes de olhar as compras se o primeiro mulligan for grátis: há três terrenos, mas Sanctuary é lento, Mech depende da mesa e não há aceleração para Karn ou Jin. Em duelo com mulligan pago e rival lento, manter é defensável. Na simulação de manter, Sanctuary T1, Island T2 para Mech se houver boa cópia, Cave T3 para Helm é melhor para a curva que Island T1, Cave T2 para Mech, Sanctuary virada T3, que adia Helm. Tezzeret, Metamorph e Forge nas compras dadas não corrigem a falta de aceleração. A decisão de maior impacto é se vale pagar uma carta para sair de uma mão lenta, não antecipar as compras.",
+        "Amostra 2 — Manter antes de olhar as compras: quatro terrenos, azul firme e Sculptor T2, com Urza, Padeem ou Kappa como destino. Village virada T1, Island e Sculptor T2, Island T3 prepara o quarto terreno desvirado. Island T1, Island e Sculptor T2, Island T3 também funciona, mas deixa Village virada como possível quarto terreno e pode atrasar a jogada de quatro manas. Nas compras dadas, Cavern corrige essa segunda sequência se estiver na mão a tempo; Portal e Leveler não são ações iniciais. A decisão de maior impacto é aproveitar T1 para Village, sem presumir Cavern; três terrenos e Sculptor ainda não bastam para Kappa no T3.",
+        "Amostra 3 — Trocar antes de olhar as compras: só uma Island, sem ação de primeiro turno e quase tudo depende de compras específicas. Num exercício contrafactual de manter, se Mana Vault e a segunda Island chegarem a tempo, Vault T1 e gastar seus {C} com a Island disponível no T2 permite Sai ou Clock; em vez disso, preserve Vault e faça Urza assim que tiver duas Islands, usando as duas para {U}{U} e Vault para o genérico. Se a segunda Island só chega no T3 por causa da ordem de compra do formato, ajuste as janelas. Karn não corrige a cor. A decisão de maior impacto é trocar essa mão com base nos recursos iniciais, não mantê-la apostando nas duas primeiras compras dadas."
+      ]
+    }
+  },
+  "checksum": "fa7b1162a6bcbd7fca40621d8a9b730b009b99eb7dfd1453c7c5af436c180170"
+}

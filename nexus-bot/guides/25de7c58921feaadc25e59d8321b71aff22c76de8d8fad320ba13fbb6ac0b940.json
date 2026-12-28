@@ -1,0 +1,251 @@
+{
+  "record": {
+    "format": 2,
+    "id": "25de7c58921feaadc25e59d8321b71aff22c76de8d8fad320ba13fbb6ac0b940",
+    "model": "gpt-6.2-sol",
+    "reasoningEffort": "high",
+    "version": "0.10.2",
+    "date": "2026-12-27T19:16:28.748Z",
+    "amostras": [
+      {
+        "mao": [
+          "Moonblade Shinobi",
+          "Merfolk Windrobber",
+          "Submerge",
+          "Kaito, Bane of Nightmares",
+          "Trailblazer's Boots",
+          "Gemstone Caverns",
+          "Cover of Darkness"
+        ],
+        "compras": [
+          "Walker of Secret Ways",
+          "Creeping Tar Pit",
+          "Reconnaissance Mission"
+        ]
+      },
+      {
+        "mao": [
+          "Moonsnare Specialist",
+          "Swamp",
+          "Shadow of Mortality",
+          "Darkslick Shores",
+          "Prosperous Thief",
+          "Snow-Covered Island",
+          "Brainstorm"
+        ],
+        "compras": [
+          "Gudul Lurker",
+          "Submerge",
+          "Baleful Strix"
+        ]
+      },
+      {
+        "mao": [
+          "Slither Blade",
+          "Reliquary Tower",
+          "Dimir Signet",
+          "Distortion Strike",
+          "Mothdust Changeling",
+          "Unearth",
+          "Snuff Out"
+        ],
+        "compras": [
+          "Baleful Strix",
+          "Sunken Ruins",
+          "Gudul Lurker"
+        ]
+      }
+    ],
+    "guide": {
+      "plano": "Vence fazendo Ninjas conectarem cedo, convertendo cada acerto em carta e perda de vida para todos os oponentes com Yuriko. Precisa de um atacante barato que passe, {U}{B} disponível depois dos bloqueios e ataques que continuem rentáveis sem expor todo o campo. Perde quando a base não entrega as duas cores, quando os atacantes são contidos ou quando disputa valor enquanto outro jogador prepara a vitória. É tempo com abertura agressiva e transição para controle: atrase ameaças sem parar de atacar. Sem Yuriko, Ingenious Infiltrator, Kaito e Reconnaissance Mission sustentam o jogo; Naga cria pressão e Cyclonic Rift abre o ataque decisivo. Se não houver conexão lucrativa neste turno, mas um rival puder vencer antes da sua volta, pare de investir em evasão e reserve interação. Se ninguém ameaçar vencer e houver um caminho livre, volte à pressão.",
+      "prioridades": "Priorize fonte desvirada, evasor de turno 1 e {U}{B} no turno 2 antes de valor de topo ou equipamento. Yuriko é o motor principal; seus carregadores são redundantes. Proteja a primeira conexão quando ela repõe recursos, ou a interação que impede uma vitória adversária; não gaste Force of Will e outra carta azul só para salvar um corpo substituível. Com Higure, busque Ingenious Infiltrator para repor cartas, Mistblade Shinobi para ganhar tempo, ou Mist-Syndicate Naga se houver passagem e tempo para multiplicá-la. Em busca por nome, conte uma cópia na lista e desconte a que já estiver localizada fora da biblioteca; em busca por tipo, confira Arcane Adaptation e os changelings. Se o topo estiver preparado e o dano for decisivo, resolva os gatilhos de Yuriko antes de compras, buscas ou exílios que o consumam. Aceite devolver um evasor se puder reutilizá-lo; sacrifique Merfolk Windrobber só quando a carta valer mais que o próximo ataque ou bloqueio.",
+      "mulligan": "Use o London mulligan da configuração: compre sete a cada tentativa; o primeiro em multiplayer não conta para devolver cartas. Em duelo de Commander, sem regra adicional, o primeiro já deixa seis. A mão ideal tem atacante no turno 1, {U}{B} desvirados no turno 2, terceiro terreno ou ação útil no turno 3. Uma mão funcional pode começar um turno depois se tiver cores, desenvolvimento e resposta relevante. Simule terreno, mágica e mana restante para cada um dos três primeiros turnos sem presumir compras. Contra mesa rápida, valorize interação utilizável; contra bloqueadores baratos, prefira evasão incondicional. Ao ficar com menos cartas, devolva primeiro bombas sem uso próximo, equipamento lento ou terreno utilitário redundante; preserve as cores e a primeira jogada. Fique com seis ou cinco funcionais em vez de perseguir sete ideais até chegar a quatro.",
+      "desenvolvimento": "Antes de baixar o terreno, compare a sequência inteira: qual fonte conjura o evasor, quais duas pagam Yuriko e o que sobra para responder? Darkslick Shores e Morphic Pool favorecem cedo; Shipwreck Marsh melhora a partir do terceiro terreno. Não gaste a face de terreno de Sea Gate Restoration por dano futuro se ela for a única fonte azul que cumpre a curva. Resolva compra ou seleção primeiro quando o resultado definir o terreno ou a ameaça; se já preparou o topo para Yuriko, não o consuma sem motivo. Faça pré-combate o que altera ataque, bloqueio ou gatilhos, como Aqueous Form, Tetsuko ou uma remoção que abre passagem. Baixe motores, rochas e corpos no pós-combate quando não ajudarem no ataque atual. Não transforme um turno de Yuriko em um turno de rocha sem saber o que a mana extra comprará depois.",
+      "combate": "Antes de atacar, calcule por defensor o dano que passa, os gatilhos que ele gera e o contra-ataque que ficará aberto. Compare manter Strix ou outro bloqueador com ampliar o ataque. Refaça a conta após atacantes, bloqueadores e cada resposta: em bloqueios múltiplos, considere a distribuição de dano; com atropelar, verifique o dano letal a atribuir aos bloqueadores antes do excedente; iniciativa pode matar antes do dano normal, toque mortífero muda o limiar de dano letal e vínculo com a vida muda a corrida. Evasão e remoção para abrir passagem precisam agir antes de declarar bloqueadores: tirar o bloqueador depois não torna o atacante desbloqueado. Depois dos bloqueios, com prioridade, pague ninjutsu devolvendo um atacante desbloqueado como custo. O Ninja entra virado e atacando o mesmo defensor; aguarde a resolução e reavalie antes de passar ao dano. Depois do dano, ainda é possível trocar um atacante desbloqueado enquanto ele estiver atacando, mas isso não repete o dano já causado. Só acerto em jogador gera Yuriko. Conte a perda de vida das revelações separadamente do dano de combate de cada comandante a cada jogador; 21 de um mesmo comandante eliminam aquele jogador.",
+      "interacao": "Responda primeiro a letal e combo, depois a motores ou ameaças que mudam a corrida. Se esperar não piora o resultado, mantenha a fonte aberta e aja na última janela útil: anule Rewind ou Mana Drain enquanto a mágica-alvo estiver na pilha, remova um bloqueador antes dos bloqueios e use Maze of Ith antes do dano que quer evitar. Em multiplayer, não gaste a única resposta em algo que outro jogador pode deter sem primeiro ponderar quem ganha se ambos passarem. Estime respostas pelas cores, fontes e permanentes públicas, sem atribuir cartas ocultas. Remover Yuriko antes do dano pode impedir novos gatilhos; removê-la depois não retira gatilhos já empilhados. Anulações de mágicas não anulam ninjutsu ou channel. Use Force pelo custo alternativo só se a janela justificar uma vida e uma carta azul além da própria Force. Se usar Familiar's Ruse, a criatura volta como custo mesmo que a anulação falhe. Contra destruição ou dano letal, a regeneração de Ink-Eyes precisa ser preparada antes; não salva de exílio, devolução, sacrifício ou resistência zero.",
+      "recuperacao": "Contra limpeza provável, reserve um evasor barato, um motor ou interação; não adicione o terceiro corpo se o segundo já faz o trabalho. Em resposta a uma limpeza na pilha, salve a peça com Crystal Shard, Snap ou Walker quando a habilidade for utilizável; Familiar's Ruse pode devolver uma criatura e tentar anular a mágica. Depois, reconstrua com evasor + ninjutsu, Unearth em alvo de valor até 3 ou Haunting Voyage se houver massa crítica. Ao mover Yuriko para a zona de comando quando permitido, preserve o acesso por {U}{B}; deixá-la no cemitério para Unearth é possível, mas expõe a comandante a exílio. A taxa de {2} por conjuração anterior da zona de comando não se aplica ao ninjutsu. Exponha a reserva se ela produzir letal plausível agora ou se esperar der a vitória a outro jogador.",
+      "piloto": "Abra com evasor barato e duas fontes que entreguem {U}{B} depois dos bloqueios. Yuriko transforma cada Ninja que acerta em carta e perda de vida para a mesa. Use Brainstorm ou Top quando houver conexão concreta; preserve o topo até os gatilhos resolverem. Sem Yuriko, conecte Infiltrator ou Kaito e pressione com Naga. Se alguém puder vencer antes da sua volta, suspenda o desenvolvimento e guarde a resposta; se a mesa estabilizar, prepare evasão ou Rift para converter vantagem em letal.",
+      "abertura": "Se a mão entrega evasor cedo e {U}{B} desvirados sem depender de compra, mantenha; senão use o mulligan grátis se oferecido. Em mão menor, preserve cores e curva antes de Shadow of Mortality.",
+      "mana": "Se o custo restante de Yuriko é {U}{B}, use a reserva e fontes distintas para as cores que faltam; senão confira filtros e custos. Sol Ring não paga cor. Se for impagável, cancele quando permitido.",
+      "turno": "Se Aqueous Form abre passagem ou melhora a revelação, conjure antes de atacar; senão deixe o desenvolvimento para depois do combate e mantenha as cores de interação se alguém puder vencer.",
+      "resposta": "Se uma mágica na pilha ameaça decidir a partida, anule-a com Mana Drain ou Force se puder pagar; senão espere a última janela útil. Remover a fonte não apaga um gatilho já empilhado.",
+      "batalha": "Se o atacante ficou desbloqueado e você tem {U}{B}, use Yuriko antes do dano se ganhar com a troca; senão preserve o corpo ou a mana. Tirar um bloqueador declarado não libera o atacante.",
+      "retomada": "Se a limpeza está na pilha e Snap salva seu motor, devolva-o; senão guarde um evasor para remontar o ataque. Após a limpeza, use Unearth se houver alvo de valor até 3 e o cemitério estiver seguro.",
+      "revisao": "Avalie a decisão pelo que era conhecido antes de agir, mesmo quando venceu: o terreno escolhido entregava as cores? O mulligan exigia uma compra ou a compra apenas melhorou a mão? Havia uma janela mais barata de interação? O ataque abriu um contra-ataque evitável? A ordenação dos gatilhos preservou o topo? Registre também tentativas repetidas sem mudança de estado e mana perdida entre etapas. Hipótese para testar mantendo a lista: priorizar {U}{B} desvirados no turno 2 sobre rochas e terrenos utilitários aumenta conexões até o turno 3 sem reduzir as respostas às ameaças decisivas.",
+      "papeis": {
+        "c1": "Motor indispensável ao plano A. Da mão ou zona de comando, {U}{B} + devolver atacante desbloqueado põe Yuriko virada e atacando; não é conjuração e não paga taxa. Cada Ninja que acerta jogador gera uma revelação. Sem passagem, use Infiltrator ou Kaito como motor alternativo.",
+        "c2": "Evasão e seleção. Anexe antes do combate a um Ninja que possa atacar para ganhar passagem e scry 1 ao atacar. Se devolver o portador para ninjutsu, perde a Aura; Distortion Strike evita esse investimento permanente.",
+        "c3": "Motor tribal. Escolha Ninja para habilitar revelações com evasores comuns e ampliar Haunting Voyage. Não cria evasão e só afeta criaturas que você controla, suas mágicas de criatura e suas cartas de criatura nas zonas indicadas.",
+        "c4": "Terreno utilitário: {T} gera {C}. {1} e {T} retiram hexproof e shroud das criaturas adversárias até o fim do turno, antes de tentar mirar com Murderous Cut. Não retira proteção nem produz cor.",
+        "c5": "Desenvolvimento e defesa. Compre ao entrar, troque com toque mortífero ou use o voo para ninjutsu. Rebaixá-la à mão rende outra compra ao reconjurar por {U}{B}; Faerie Seer custa menos para preparar o ataque inicial.",
+        "c6": "Interação com a mão. Ninjutsu {2}{B} para acertar o jogador cuja mão importa; pode gastar o marcador de ameaçar para exilar uma não terreno e perder a evasão. Reentrar repõe o marcador; Okiba descarta mais, mas não escolhe.",
+        "c7": "Resposta flexível a permanente não terreno, própria ou rival. Use {1}{U} para ganhar tempo ou salvar peça; por {2}{U}{U} no total compra se resolver. Redundante com Into the Roil; não mira terrenos.",
+        "c8": "Fonte preta virada e interação com cemitério. Programe a entrada quando exilar o cemitério-alvo alterar a partida, mas não perca a janela esperando valor máximo. Exilar o cemitério que Ink-Eyes pretende explorar tem custo.",
+        "c9": "Seleção e finalização. Com {U}, após bloqueios ou em resposta aos gatilhos, coloque cartas caras da mão no topo. Não é vantagem líquida; deixe compras e embaralhamentos para depois das revelações planejadas.",
+        "c10": "Fixação restrita. Escolha Ninja para conjurar os motores tribais, ou outro tipo por uma necessidade concreta. {T} gera {C}, ou mana de qualquer cor só para conjurar criatura do tipo escolhido, tornando a mágica inanulável. Essa cor não paga ninjutsu.",
+        "c11": "Evasor de turno 1 e Ninja natural. Conjure por {B}, conecte com Yuriko ou devolva para ninjutsu. Não pode bloquear; Slither Blade é redundância de ataque em azul, mas não é Ninja sem Adaptation.",
+        "c12": "Fixação desvirada. Escolha azul ou preto pela sequência dos próximos turnos; uma vez jogado, só fornece a cor da face escolhida. Não conte como duas cores disponíveis simultaneamente.",
+        "c13": "Desenvolvimento com voo. Ao resolver, desvira até dois terrenos e pode reabrir {U}{B}; repetir a entrada após ninjutsu repõe recursos. Cycling {2} troca o corpo por carta quando não houver caminho; se a mágica não resolver, não há desvirar.",
+        "c14": "Melhor fixação da abertura: {T} gera {U} ou {B}. Priorize a cor menos redundante no turno; não use as duas na mesma ativação. Morphic Pool cumpre papel parecido quando entra desvirado.",
+        "c15": "Evasão coletiva. Nomeie Ninja, especialmente com Adaptation, quando o adversário não tiver bloqueadores pretos ou artefatos. Fear não é passagem garantida e a escolha também beneficia criaturas adversárias do tipo.",
+        "c16": "Fonte dupla virada e atacante de retomada. {1}{U}{B} anima um 3/2 imbloqueável até o fim do turno; deixe mana adicional para ninjutsu e aceite devolver o terreno. Precisa estar sob seu controle desde o início do turno para atacar animado.",
+        "c17": "Proteção repetível e tempo. Pague {U} ou {3}, mais {T}, mirando uma criatura; o controlador pode impedir a devolução pagando {1}. Mire peça sua e não pague, ou pressione rival sem mana. Snap é pontual, mas não oferece esse pagamento ao rival.",
+        "c18": "Interação e finalização. Por {1}{U}, devolve uma permanente não terreno que você não controla; por sobrecarga {6}{U}, devolve todas as não terrenos adversárias sem mirar. Use antes dos bloqueios para liberar ataques; terrenos animados ainda são terrenos.",
+        "c19": "Fixação inicial. Jogue cedo para entrar desvirado se controlar no máximo dois outros terrenos. Ao contrário de Shipwreck Marsh, piora depois do terceiro terreno.",
+        "c20": "Filtro: {1} de outra fonte e {T} geram {U}{B}. Use com uma fonte incolor para pagar Yuriko; sozinho não gera mana. Dimir Signet tem o mesmo padrão, mas exige implantação.",
+        "c21": "Evasão repetível. Pague {B}{B} antes dos bloqueios para dar shadow ao Ninja, ou a um bloqueador rival que então não poderá bloquear criaturas sem shadow. Não passa por outros bloqueadores com shadow nem cabe em mana só incolor.",
+        "c22": "Rampa e fixação: conjure por {2}; {1} de outra fonte e {T} rendem {U}{B}. Converte Sol Ring em cores; não o trate como fonte independente nem atrase Yuriko cedo sem razão.",
+        "c23": "Evasão de baixo custo. Use {U} pré-combate para +1/+0 e passagem; se conjurada da mão e resolvida, rebound oferece outra conjuração na próxima manutenção. Reavalie o alvo e o limiar de Tetsuko; a segunda conjuração é opcional.",
+        "c24": "Fonte azul virada e evasor de recuperação. Pague {1}{U} para animar 2/1 voador; use outras fontes para animá-la sem virá-la se for atacar. Não pode atacar animada se acabou de entrar; ninjutsu pode devolver o terreno.",
+        "c25": "Evasor inicial e scry 2. Priorize achar a segunda cor na abertura e só depois preparar dano. Retorne para ninjutsu se puder reconjurar e selecionar de novo; Cloud of Faeries faz o papel por mais mana e desvira terrenos.",
+        "c26": "Ameaça de impacto. Ninjutsu {2}{U}{B} contra oponente acessível; acertar libera jogar as duas cartas exiladas dele até o fim do turno, sem pagar custos de mana das mágicas. Respeite timing, custos adicionais e limite de terrenos; não conte com um acerto específico.",
+        "c27": "Anulação e resgate. {U}{U} e devolver uma criatura que você controla são custos para anular uma mágica-alvo. Salve Baleful Strix ou um motor diante de limpeza; o retorno não se desfaz se Ruse for anulada. Mana Drain dispensa o corpo.",
+        "c28": "Proteção de emergência. Pague {3}{U}{U} ou uma vida e exile outra carta azul da mão; preserve a alternativa para letal, combo ou disputa decisiva. Não anula habilidades e custa vantagem de cartas pelo modo alternativo.",
+        "c29": "Filtragem e reabertura de mana. Pague {2}{U}, compre duas, descarte duas e desvira até três terrenos se resolver. Use com fontes boas ou para abastecer reanimação; não aumenta a mão nem preserva automaticamente o topo preparado.",
+        "c30": "Aceleração condicional. Na mão inicial e fora do assento inicial, pode começar em campo com marcador de sorte exilando uma carta da mão. Com marcador, {T} gera uma cor; sem ele, só {C}. Não é por si só uma mão de duas fontes.",
+        "c31": "Evasor de turno 1. {U} compra passagem garantida para ninjutsu; não é Ninja sem Adaptation. A opção alternativa de conjurar face oculta por {3} e virar por megamorph {U} é situacional e não melhora a abertura normal.",
+        "c32": "Recuperação tribal. Por {4}{B}{B}, traz até duas do tipo escolhido do seu cemitério; por foretell, primeiro pague {2} e exile da mão no seu turno, depois conjure por {5}{B}{B} em turno posterior para trazer todas do tipo. Adaptation amplia o conjunto se continuar em campo.",
+        "c33": "Tutor e evasão. Ninjutsu {2}{U}{U} e acerto em jogador habilitam busca opcional de Ninja com embaralhamento. {2} dá passagem a um Ninja-alvo antes dos bloqueios. Se o topo já estiver preparado, resolva as revelações antes da busca.",
+        "c34": "Terreno utilitário: {T} gera {C}, ou a outra habilidade com {T} devolve a cada jogador o controle das criaturas que possui. Use contra roubo ou para recuperar seus corpos; também desfaz seus ganhos com Ink-Eyes.",
+        "c35": "Motor alternativo: ninjutsu {U}{B}; cada Ninja que acerta jogador compra uma carta. Com Yuriko, empilhe a revelação para resolver primeiro se o topo for valioso; não depende do valor de mana revelado para gerar cartas.",
+        "c36": "Ameaça de retomada. Ninjutsu {3}{B}{B}; ao acertar, mire criatura no cemitério do jogador atingido para reanimá-la. {1}{B} prepara regeneração antes de destruição; não impede exílio, sacrifício, devolução ou resistência zero.",
+        "c37": "Redundância de Blink of an Eye. {1}{U} devolve permanente não terreno própria ou rival; {2}{U}{U} no total acrescenta compra se resolver. Escolha cedo por tempo, tarde por valor; não retira habilidade já na pilha.",
+        "c38": "Carregador resiliente por {1}{U}. Hexproof impede alvos adversários e a criatura não pode ser bloqueada; use quando um evasor de turno 1 não bastar. Ainda perde para limpeza sem alvo e só é Ninja com Adaptation.",
+        "c39": "Fonte azul básica desvirada. Habilita Submerge se rival tiver Forest; substitui Snow-Covered Island neste plano. Não produz o preto de Yuriko.",
+        "c40": "Motor ou defesa. Ninjutsu {1}{U}{B}; no seu turno, com lealdade positiva, é Ninja 3/4 com hexproof. Na fase principal com pilha vazia, uma lealdade por turno: +1 para emblema, 0 para surveil e compras após perda de vida rival, −2 para virar uma criatura e pôr dois marcadores de stun.",
+        "c41": "Interação e rampa adiada. Reserve {U}{U} para anular a ameaça decisiva; na sua próxima fase principal, converta o valor de mana da mágica em {C} para custos genéricos. Esse mana não paga as cores de Yuriko.",
+        "c42": "Defesa sem produzir mana. {T} desvira o atacante-alvo e previne o dano de combate recebido e causado por ele nesse turno. Não o tira do combate nem libera um atacante bloqueado; não anula dano que já ocorreu.",
+        "c43": "Evasor azul e compra eventual. O voo carrega ninjutsu; o acerto mói uma carta, o que pode ajudar o cemitério rival. Sacrificar para comprar só com um oponente em oito ou mais cartas no cemitério e se o corpo valer menos que a compra.",
+        "c44": "Pressão que se multiplica. Ninjutsu {2}{U}; mire estrategicamente o jogador com passagem para fazer cópias a cada acerto. As cópias deste gatilho não entram atacando; Thousand-Faced Shadow fornece a cópia que entra atacando.",
+        "c45": "Ninja de tempo barato: ninjutsu {U}. Ao acertar, pode devolver uma criatura controlada pelo jogador atingido. Não abre a passagem desse mesmo acerto; Moonsnare Specialist age na entrada e pode mirar outras criaturas.",
+        "c46": "Fonte azul quase sempre virada nesta lista: entra desvirada só se você controlar Mountain ou Forest. {U} de outra fonte e {T} tornam a próxima mágica do turno inanulável; não protege uma habilidade de ninjutsu.",
+        "c47": "Motor eficiente. Ninjutsu {U} e acerto no turno da entrada dão compra opcional sem descarte; em acerto posterior, se comprar, descarte. Devolver e reinserir renova o melhor modo; Deep Hours custa mais para entrar, mas não exige descarte.",
+        "c48": "Produção de carregadores. Ninjutsu {2}{U}; ao acertar cria Ilusão 1/1 voadora que prepara ninjutsu futuro. A ficha não entra atacando e só é Ninja com Adaptation.",
+        "c49": "Tempo na entrada. Ninjutsu {2}{U} põe o Ninja em combate e devolve até uma criatura própria ou rival, mesmo sem acertar. Reuse Strix ou atrase um bloqueador futuro; devolver bloqueador já declarado não muda o estado de bloqueio.",
+        "c50": "Fonte {U}/{B} de abertura em multiplayer. Entra virada com menos de dois oponentes; em duelo, não conte com ela desvirada. Command Tower é a alternativa independente da mesa.",
+        "c51": "Ninja de turno 1. Antes dos bloqueios, vire uma criatura desvirada sua para dar voo ao Changeling; pode usar um corpo recém-chegado, pois o custo não usa o símbolo {T} da criatura escolhida. Não conte o corpo virado para atacar, bloquear ou pagar novamente.",
+        "c52": "Remoção de criatura e revelação de valor 5. Use delve para pagar só o genérico, preservando {B}; não exile alvos de Unearth ou Haunting Voyage sem necessidade. Snuff Out poupa mana sob condição, mas só mira criatura não preta.",
+        "c53": "Vantagem de acerto. Ninjutsu {3}{B}; exila o topo de cada jogador e permite jogar apenas uma das cartas até o fim do turno. Mágica paga vida igual ao valor de mana; terreno respeita a jogada disponível. Com Yuriko, ordene os gatilhos para não exilar a sua revelação planejada.",
+        "c54": "Pressão e corrida. Ninjutsu {1}{B}; ao entrar, dê toque mortífero e vínculo com a vida a uma criatura sua, normalmente ao atacante que vai conectar ou trocar. Só dura até o fim do turno e o alvo pode ser removido em resposta.",
+        "c55": "Compra de reserva. Ninjutsu {1}{U}; o acerto pode comprar mesmo em turnos posteriores, sem descarte. Com Yuriko, revele antes se o topo estiver montado; Infiltrator escala com todos os Ninjas.",
+        "c56": "Pressão sobre a mão. Ninjutsu {3}{B}; acerte quem tem pelo menos duas cartas e ameaça uma jogada relevante. O jogador escolhe o descarte, que pode ajudá-lo a abastecer o cemitério; Biting-Palm é mais seletivo.",
+        "c57": "Carregador voador de custo zero e bloqueador de emergência. Poder zero não impede ninjutsu após passar pelos bloqueios. Sem bônus, não causa dano de combate, mesmo se Adaptation o tornar Ninja.",
+        "c58": "Motor de pressão e rampa. Ninjutsu {3}{B}; uma ou mais criaturas acertando o mesmo jogador no mesmo evento rendem um Tesouro e uma carta dele manifestada. A manifestação não entra atacando; Adaptation pode torná-la Ninja.",
+        "c59": "Fonte azul ou interação a partir da mão. Channel por {3}{U}, menos {1} por criatura lendária sua, e descarte devolve artefato, criatura, encantamento ou planeswalker-alvo. Escolha manter na mão só se não faltar terreno; anulação comum de mágica não pega channel.",
+        "c60": "Fonte dupla virada. Gere {U} ou {B}; scry 1 só ao gastar esse mana para conjurar criatura que compartilha tipo com Yuriko. Bom com changelings ou Ninjas, não concede seleção ao pagar ninjutsu.",
+        "c61": "Rampa de combate. Ninjutsu {1}{U}; se um ou mais Ninjas ou Rogues causarem dano de combate a um jogador no mesmo evento, crie um Tesouro, não um por criatura. Dividir ataques pode render mais Tesouros, mas não ao custo de perder conexões.",
+        "c62": "Motor sem comandante. Com muitos evasores, compre opcionalmente por criatura que acerta jogador; em mão lenta ou sem campo, cycling {2}. Com Yuriko, controle a ordem das compras e revelações.",
+        "c63": "Fixação dependente: {T} gera um tipo que outro terreno seu poderia produzir. Pode copiar cores de Cavern of Souls sem herdar a restrição de gasto, mas não cria cor se não houver terreno capaz de produzi-la. Evite como única fonte.",
+        "c64": "Fonte de {C} e retenção de mão grande. Vale depois que Yuriko ou Mission enchem a mão; cedo compete com fontes coloridas. Thought Vessel oferece o mesmo benefício em slot de rocha.",
+        "c65": "Anulação de turno mais tardio. Reserve {2}{U}{U}; se resolver, desvira até quatro terrenos para a próxima ação. Não conte com o desvirar se Rewind não resolver; Mana Drain cobre a janela mais cedo.",
+        "c66": "Fonte de {C} ou pressão sobre terreno: {1} e {T} viram terreno-alvo. Na manutenção rival, pode restringir aquela fase ou forçar gasto imediato, mas o rival pode gerar mana em resposta. Não troque duas fontes efetivas por atraso sem impacto.",
+        "c67": "Fonte azul condicionalmente desvirada. Com criatura lendária sua, entra desvirada e {1}{U} mais {T} permite scry 2. Use antes das revelações quando sobrar mana; sem lendária, entra virada e não seleciona.",
+        "c68": "Fonte de {C} e finalização individual. Pague {4} e {T} antes dos bloqueios para um atacante não poder ser bloqueado. Higure é mais barato para Ninjas; use Passage quando a conexão compensar ocupar cinco fontes.",
+        "c69": "Ameaça adaptável: ninjutsu {1}{U}. Copia na entrada uma criatura do campo sem mirar e ainda é Ninja. Escolha um corpo que sobreviva e gere impacto; sem cópia normalmente morre como 0/0, e copiar uma lendária sua pode acionar a regra de lendas.",
+        "c70": "Motor de seleção: a primeira ativação de ninjutsu de cada turno com Satoru em campo escolhe uma entre as três do topo antes de o ninjutsu resolver. Dá ninjutsu {2}{U}{B} às cartas de criatura na sua mão, mas não as torna Ninjas; Adaptation resolve isso.",
+        "c71": "Duas funções: jogue Sea Gate, Reborn como fonte azul, pagando 3 vidas para entrar desvirada quando a curva exigir; ou guarde a frente, que custa {4}{U}{U}{U} e recompõe a mão. Na biblioteca, a frente revela valor de mana 7.",
+        "c72": "Fonte de {C}; {4} e {T} dão passagem a duas criaturas-alvo suas que compartilhem tipo, antes dos bloqueios. Dois Ninjas satisfazem a condição. O texto sobre bloqueio não anima o terreno.",
+        "c73": "Seleção repetível. {1} reordena até três do topo; faça antes dos gatilhos resolverem. {T} compra e põe o Top no topo, o que pode alimentar uma revelação de apenas 1; se puder, reorganize com a habilidade de {1} em resposta à de compra, não depois que o Top saiu do campo.",
+        "c74": "Finalizador de revelação: valor 15 mesmo com redução de custo ao conjurar. Brainstorm a devolve da mão ao topo; Satoru a põe em combate por ninjutsu concedido, mas ela só gera Yuriko se também for Ninja. Sem desconto ou rota de entrada, pesa na mão.",
+        "c75": "Ninja por changeling e cópia temporária. {2}{U} mira um Shapeshifter e a criatura a copiar, até seu próximo turno. Copiar pode apagar changeling e o tipo Ninja; Adaptation ajuda a preservar o tipo desejado. Não use na própria lendária sem conferir a regra de lendas.",
+        "c76": "Fixação de meio de jogo. Entra desvirado com dois outros terrenos; prefira jogá-lo na terceira baixa se Darkslick Shores ou Command Tower já cobrirem a abertura.",
+        "c77": "Fonte preta ou evasão seletiva. {B} de outra fonte e {T} dão fear à lendária-alvo antes dos bloqueios. Bom para Yuriko ou Higure contra mesa sem bloqueadores pretos ou artefatos; não é passagem garantida.",
+        "c78": "Ameaça tardia e revelação de valor 7. Ninjutsu {4}{U}{B}; ao acertar, pode conjurar uma mágica da mão do atingido sem pagar o custo de mana, durante a resolução. Custos adicionais obrigatórios ainda se aplicam; não conta terreno como mágica.",
+        "c79": "Apoio tribal: ninjutsu {U}{B}; reduz em {1} genérico os ninjutsus ativados enquanto está em campo e fortalece outros Ninjas e Rogues. Não reduz {U}{B} de Yuriko e pode elevar ambas as características acima do limite de Tetsuko.",
+        "c80": "Evasor azul de turno 1, 1/2, que não pode ser bloqueado. Priorize como carregador sem depender do campo rival; é Rogue para Thief, mas precisa de Adaptation para gerar Yuriko por conta própria.",
+        "c81": "Tempo e resgate. {1}{U} devolve criatura-alvo e desvira até dois terrenos se resolver. Pode salvar um motor ou liberar caminho antes dos bloqueios; se o único alvo for ilegal na resolução, não desvira.",
+        "c82": "Fonte azul básica desvirada com subtipo Island, habilitando Submerge sob a condição rival. Redundante com Island; ser nevado não muda a curva desta lista.",
+        "c83": "Fonte preta básica desvirada com subtipo Swamp. Habilita Snuff Out por vida; substitui Swamp e não oferece azul.",
+        "c84": "Remoção de emergência. Pague {3}{B} ou 4 vidas se controlar um Swamp; destrói só criatura não preta e impede regeneração. Preserve a mana do ninjutsu quando a vida e a corrida permitirem; se o alvo for preto, use Cut ou bounce.",
+        "c85": "Rampa de genérico: por {1}, fonte que vira para {C}{C}. Acelera Signet, ameaças e equipamento; não paga {U}{B} sozinho e nem sempre vale adiar o evasor inicial.",
+        "c86": "Evasor com flash. Segure {U} e baixe no fim do turno anterior ao seu se não precisar interagir. {3}{U} compra carta quando falta ação; não gaste a janela de ninjutsu ou defesa só para comprar.",
+        "c87": "Tempo e revelação de valor 5. Põe criatura-alvo no topo do dono; pode conjurar sem pagar se você controlar Island e um oponente controlar Forest, senão custa {4}{U}. Pode atrasar a recompra se houver embaralhamento posterior; não é remoção definitiva por si só.",
+        "c88": "Filtro flexível. {T} gera {C}; ou {U/B} de outra fonte mais {T} gera {U}{U}, {U}{B} ou {B}{B}. Escolha a saída pelo custo restante. Não filtre usando o próprio {C} desse terreno.",
+        "c89": "Fonte preta básica desvirada; tem subtipo Swamp para o custo alternativo de Snuff Out. Redundante com Snow-Covered Swamp; duais que só produzem preto nem sempre contam como Swamp.",
+        "c90": "Evasão de equipe. Use pré-combate quando poder ou resistência atuais forem 1 ou menos, incluindo a própria Tetsuko. Silver-Fur e os emblemas de Kaito podem desligar essa passagem se ambas as características subirem acima de 1.",
+        "c91": "Fonte preta com opção de pagar 3 vidas para entrar desvirada. {1}{B} e {T} dão a uma criatura passagem só contra bloqueadores do jogador escolhido com mais vida ou empatado no topo. Confira quem lidera antes de pagar; não serve contra qualquer defensor.",
+        "c92": "Rampa genérica e mão sem limite. Custa {2} e vira para {C}; ajuda Rift ou Haunting Voyage, mas não corrige {U}{B}. Dimir Signet é melhor quando faltam cores; Reliquary Tower cobre o limite da mão.",
+        "c93": "Evasor Ninja de turno 1 ou multiplicador. Ninjutsu {2}{U}{U}; vindo da mão e atacando, copia outra criatura atacante-alvo em ficha virada e atacando. Precisa de outro atacante legal; evite copiar uma lendária sua sem planejar a regra de lendas.",
+        "c94": "Remoção no acerto. Ninjutsu {2}{B}; depois do dano, destrói criatura não preta do jogador atingido. Não abre a passagem deste combate e o gatilho exige alvo legal se houver; Mistblade devolve criaturas de qualquer cor.",
+        "c95": "Evasão persistente. Pague {2} para conjurar e equipar por {2} na sua fase principal com pilha vazia; nonbasic landwalk só funciona contra defensor que controle terreno não básico. Priorize um Ninja que deve permanecer em campo.",
+        "c96": "Recuperação barata. {B}, em timing de feitiço, devolve do seu cemitério criatura-alvo de valor até 3, como Strix, Thief ou Yuriko se ela estiver lá. Cycling {2} se não houver alvo útil; não alcança a zona de comando.",
+        "c97": "Tempo na pilha ou no campo. {1}{U} devolve mágica-alvo ou criatura-alvo; pode devolver uma mágica que não pode ser anulada, pois não a anula. Não mira habilidades e o rival geralmente pode rejogar a carta.",
+        "c98": "Interação e topo. {1}{U} devolve criatura-alvo e dá scry 1 se resolver. Use antes dos bloqueios para abrir caminho ou antes da revelação para melhorar o topo; não mira outras permanentes.",
+        "c99": "Informação e proteção. Ninjutsu {1}{U}; no acerto, veja a mão do jogador atingido, informação do seu assento. Só no seu turno, {1}{U} devolve Ninja-alvo que você controla; preserve para remoção ou para reutilizar uma entrada.",
+        "c100": "Evasão e proteção persistentes. Conjure por {3} e equipe por {2} em timing normal de equipar. Shroud bloqueia também seus alvos, mas não impede limpeza sem alvo nem devolver o portador como custo de ninjutsu."
+      },
+      "linhas": [
+        {
+          "pecas": [
+            "Faerie Seer",
+            "Darkslick Shores",
+            "Swamp",
+            "Yuriko, the Tiger's Shadow"
+          ],
+          "preparo": "Seer e os dois terrenos na mão, Yuriko na zona de comando. Darkslick Shores deve entrar desvirado no turno 1; no turno 2, as duas fontes devem estar desviradas e o Seer apto a atacar.",
+          "execucao": "No turno 1, use {U} de Shores no Seer e resolva scry 2 com foco na curva. No turno 2, jogue Swamp antes do combate e ataque um jogador. Depois de ele declarar bloqueadores, se Seer estiver desbloqueado, com prioridade pague {U}{B} e devolva-o como custo de commander ninjutsu. Deixe a habilidade resolver e reavalie antes de passar ao dano.",
+          "resultado": "Se Yuriko acertar, revele uma carta, ponha-a na mão e cada oponente perde vida igual ao valor revelado. Seer fica na mão para nova seleção; as duas fontes estão gastas. A troca é finita e não conta como conjurar a comandante.",
+          "interrupcao": "Se bloquearem ou removerem Seer antes de pagar, não há essa troca: guarde as cores e procure outra conexão. Depois de pagar já não podem remover Seer do combate; podem responder à habilidade com efeito apropriado ou remover Yuriko depois de ela entrar, antes do dano."
+        },
+        {
+          "pecas": [
+            "Yuriko, the Tiger's Shadow",
+            "Changeling Outcast",
+            "Brainstorm",
+            "Shadow of Mortality",
+            "Sea Gate Restoration // Sea Gate, Reborn"
+          ],
+          "preparo": "Yuriko e Outcast no campo, aptos a atacar jogadores; dois acertos prováveis. Brainstorm e as duas cartas caras na mão, ao menos três cartas na biblioteca e {U} disponível.",
+          "execucao": "Ataque, confira bloqueios e preserve {U}. Se ambos causarem dano de combate a jogadores com Yuriko presente, empilhe os dois gatilhos. Com prioridade, conjure Brainstorm acima deles; após comprar três, ponha Shadow no topo e Sea Gate logo abaixo. A cada resolução, reavalie antes de passar prioridade novamente.",
+          "resultado": "Cada oponente ainda na partida perde até 22 vidas nas duas revelações, além do dano de combate já causado onde aplicável. As duas cartas voltam à mão se ambos os gatilhos resolverem com o topo intacto; não há repetição automática.",
+          "interrupcao": "Se houver só um gatilho, use Shadow para ameaçar 15 ou preserve Brainstorm. Se Brainstorm for anulada, não presuma os valores do topo: deixe os gatilhos restantes resolverem com a informação real. Remover Yuriko depois do dano não apaga os gatilhos."
+        },
+        {
+          "pecas": [
+            "Yuriko, the Tiger's Shadow",
+            "Mist-Syndicate Naga",
+            "Ornithopter",
+            "Thousand-Faced Shadow"
+          ],
+          "preparo": "Yuriko em campo; Naga e Ornithopter aptos a atacar. Shadow na mão, {2}{U}{U} desvirados, passagem para os dois atacantes e espaço para manter Yuriko fora de um ataque ruim.",
+          "execucao": "Ataque jogadores com Naga e Ornithopter. Após bloqueios, com Ornithopter desbloqueado, pague ninjutsu de Shadow e devolva Ornithopter. Resolva a habilidade; a entrada de Shadow mira a outra criatura atacante, Naga. Se o alvo continuar legal, ponha a cópia em combate atacando um jogador, então reavalie antes do dano.",
+          "resultado": "Se Shadow, Naga e a cópia acertarem, Yuriko revela três vezes e os dois Nagas que acertaram criam mais duas cópias fora do combate, totalizando quatro Nagas se todos sobreviverem. Ornithopter volta à mão e pode ser reconjurado no pós-combate por {0}; a linha não se repete sem novo ataque e recursos.",
+          "interrupcao": "Se Naga sair de combate antes de a cópia resolver, o alvo deixa de ser válido. Use outro atacante útil se ainda estiver escolhendo o alvo, ou aceite só o acerto de Shadow. Se a mesa puder limpar no turno seguinte, considere não investir quatro manas nessa expansão."
+        },
+        {
+          "pecas": [
+            "Arcane Adaptation",
+            "Haunting Voyage",
+            "Baleful Strix",
+            "Ingenious Infiltrator",
+            "Changeling Outcast",
+            "Yuriko, the Tiger's Shadow"
+          ],
+          "preparo": "Após perder criaturas, mantenha Adaptation no campo nomeando Ninja. Strix, Infiltrator e Outcast no seu cemitério; Yuriko na zona de comando. Voyage foi profetizada em turno anterior por {2}; agora tenha {5}{B}{B}.",
+          "execucao": "Na sua fase principal, com prioridade e pilha vazia, conjure Voyage da zona de exílio por foretell. Ao resolver, escolha Ninja; a mágica não mira. Com Adaptation presente, traga as criaturas do tipo, inclusive Strix, e depois resolva sua compra. Planeje o próximo combate; as criaturas não ganharam ímpeto.",
+          "resultado": "Você recompõe evasão, defesa e compra. No turno seguinte, se houver passagem e {U}{B}, um atacante desbloqueado pode trazer Yuriko ou ficar para gerar compras com Infiltrator. A reanimação gasta a mágica e não forma loop.",
+          "interrupcao": "Se Adaptation sair em resposta, Infiltrator e Outcast continuam sendo Ninjas e ainda voltam se estiverem no cemitério, mas Strix não. Se exilarem o cemitério ou anularem Voyage, retome com um evasor da mão; não conte com recursos já removidos."
+        },
+        {
+          "pecas": [
+            "Cyclonic Rift",
+            "Yuriko, the Tiger's Shadow",
+            "Arcane Adaptation",
+            "Slither Blade",
+            "Prosperous Thief"
+          ],
+          "preparo": "Rift na mão e {6}{U} no fim do turno imediatamente anterior ao seu. Em campo, Adaptation nomeando Ninja, Yuriko e atacantes aptos para o próximo turno, como Blade e Thief. Compare as vidas rivais, as mãos públicas conhecidas e os terrenos que ficarão de pé.",
+          "execucao": "Com prioridade no fim daquele turno, conjure Rift por sobrecarga se a abertura justificar gastar a resposta. Não escolha alvos. No seu turno, após desvirar e comprar, recalcule terrenos animáveis, respostas visíveis e defensores. Distribua ataques para garantir conexões; se houver acertos, organize revelações e gatilhos de Tesouro.",
+          "resultado": "O Rift limpa as permanentes não terreno que você não controla sem perder seus atacantes. Cada Ninja que acertar alimenta Yuriko; Thief pode dar um Tesouro por jogador acertado no mesmo evento pelos tipos relevantes. Determine letal só com dano e revelações confirmados; se restarem rivais, guarde recursos para a remontagem deles.",
+          "interrupcao": "Se Rift for anulado, não comprometa o ataque previsto contra o campo intacto. Se um terreno defensivo sobreviver ou entrar um bloqueador com flash, recalcule a passagem; ataque apenas com os evasores confiáveis ou mantenha defesa."
+        }
+      ],
+      "testes": [
+        "Amostra 1 — Troque antes de olhar as compras: só há Gemstone Caverns, sem segunda fonte nem {U}{B} garantidos. Fora do assento inicial, o marcador torna a mão tentadora, mas ainda exige exilar uma carta e comprar terreno. Se mantida para o exercício com as compras dadas, em multiplayer fora do assento inicial: Caverns com sorte gera {U} para Windrobber no T1; Creeping Tar Pit entra virado no T2; no T3, ataque para Yuriko se houver passagem. Sem sorte, Caverns é incolor: Tar Pit só dá azul no T3, quando Windrobber pode finalmente entrar; Boots não corrige as cores nem produz o ataque. A decisão de maior impacto era rejeitar a dependência do segundo terreno, não antecipar a compra de Tar Pit. Submerge também não está grátis sem Island própria.",
+        "Amostra 2 — Mantenha antes das compras: três terrenos, ambas as cores, Brainstorm e ações até o T3, embora falte evasor na mão inicial. Com a primeira compra disponível no T1 em multiplayer, jogue Darkslick Shores e Gudul Lurker; no T2, Snow-Covered Island e ataque, usando Yuriko por {U}{B} se passar. No T3, Swamp permite Brainstorm em janela de acerto para colocar Shadow no topo; se não houver passagem, Strix é desenvolvimento alternativo. Outra linha é usar Thief por {1}{U} no T2, ganhar Tesouro e escolher entre preservar esse motor ou trocá-lo por Yuriko no T3. A decisão de maior impacto é Yuriko imediata versus o Tesouro: sem ameaça que exija aceleração, prefira o motor global e não gaste Brainstorm procurando o evasor que já comprou.",
+        "Amostra 3 — Troque antes das compras: Reliquary Tower é a única fonte, incolor, e não conjura os evasores nem implanta Signet sozinha. Se mantida para o exercício com compra no T1, Strix fica na mão; T1 Tower, T2 Sunken Ruins e as duas fontes incolores para Signet. No T3, alimente Signet com Tower, e use o {B} resultante para Ruins gerar {U}{U}; com o {U} restante, pode baixar os três evasores. Outra linha no T3 é montar {U}{U}{B} e baixar Strix mais um evasor para preservar defesa e comprar. Nenhuma linha ataca até o T4; Ruins não é Swamp para Snuff Out. A decisão de maior impacto é trocar a mão em vez de contar com a compra específica que por acaso a destrava."
+      ]
+    }
+  },
+  "checksum": "12ef60770f3639d2941e882e9a519f461e7f7671c3b11a54d91f95362c87fc97"
+}

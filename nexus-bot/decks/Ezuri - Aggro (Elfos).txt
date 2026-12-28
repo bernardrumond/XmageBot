@@ -1,0 +1,64 @@
+1 Ezuri, Renegade Leader
+37 Forest
+1 Llanowar Elves
+1 Leaf Gilder
+1 Elvish Pioneer
+1 Fyndhorn Elder
+1 Llanowar Tribe
+1 Elvish Harbinger
+1 Elvish Vanguard
+1 Wellwisher
+1 Timberwatch Elf
+1 Lys Alana Huntmaster
+1 Elvish Branchbender
+1 Elvish Rejuvenator
+1 Elvish Visionary
+1 Reclamation Sage
+1 Elvish Guidance
+1 Beast Whisperer
+1 Guardian Project
+1 Vanquisher's Banner
+1 Beast Within
+1 Return to Nature
+1 Nature's Claim
+1 Cultivate
+1 Kodama's Reach
+1 Rampant Growth
+1 Nature's Lore
+1 Three Visits
+1 Sol Ring
+1 Arcane Signet
+1 Swiftfoot Boots
+1 Lightning Greaves
+1 Harmonize
+1 Shamanic Revelation
+1 Return of the Wildspeaker
+1 Rishkar's Expertise
+1 Overrun
+1 Triumph of the Hordes
+1 Craterhoof Behemoth
+1 End-Raze Forerunners
+1 Kamahl, Fist of Krosa
+1 Beastmaster Ascension
+1 Heroic Intervention
+1 Growing Rites of Itlimoc
+1 Wirewood Lodge
+1 Castle Garenbrig
+1 Fyndhorn Elves
+1 Arbor Elf
+1 Boreal Druid
+1 Joraga Treespeaker
+1 Heritage Druid
+1 Nettle Sentinel
+1 Birchlore Rangers
+1 Elvish Archdruid
+1 Priest of Titania
+1 Marwyn, the Nurturer
+1 Wirewood Channeler
+1 Elvish Champion
+1 Imperious Perfect
+1 Elvish Clancaller
+1 Elvish Warmaster
+1 Elvish Promenade
+1 Dwynen's Elite
+1 Elvish Mystic

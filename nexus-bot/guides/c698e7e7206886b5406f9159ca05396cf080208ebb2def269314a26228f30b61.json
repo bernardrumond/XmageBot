@@ -1,0 +1,226 @@
+{
+  "record": {
+    "format": 2,
+    "id": "c698e7e7206886b5406f9159ca05396cf080208ebb2def269314a26228f30b61",
+    "model": "gpt-6.2-sol",
+    "reasoningEffort": "high",
+    "version": "0.10.2",
+    "date": "2026-12-27T19:10:04.751Z",
+    "amostras": [
+      {
+        "mao": [
+          "Viscera Seer",
+          "Deathrite Shaman",
+          "Homeward Path",
+          "Wight of the Reliquary",
+          "Swamp",
+          "Forest",
+          "Grave Titan"
+        ],
+        "compras": [
+          "Mimic Vat",
+          "Sol Ring",
+          "Arcane Signet"
+        ]
+      },
+      {
+        "mao": [
+          "Sol Ring",
+          "Haywire Mite",
+          "Swamp",
+          "Ghoulish Procession",
+          "Tendershoot Dryad",
+          "Bayou",
+          "Rise of the Witch-king"
+        ],
+        "compras": [
+          "Golgari Rot Farm",
+          "Myriad Landscape",
+          "Force of Vigor"
+        ]
+      },
+      {
+        "mao": [
+          "Arcane Signet",
+          "Dictate of Erebos",
+          "Zulaport Cutthroat",
+          "Wight of the Reliquary",
+          "Swamp",
+          "Spymaster's Vault",
+          "Viscera Seer"
+        ],
+        "compras": [
+          "Forest",
+          "Force of Vigor",
+          "Deathcap Glade"
+        ]
+      }
+    ],
+    "guide": {
+      "plano": "Vence fazendo criaturas renderem mais de uma vez: troca corpos por cartas, mana e remoção, depois converte as mortes em drenagem ou os corpos restantes em dano de combate. Precisa de mana preta e verde, material para sacrificar e um motor que pague por essas mortes. Perde quando abre com mana sem cor, investe em valor sem uma forma de fechar ou depende do cemitério diante de exílio. É midrange de sacrifício e reanimação: acelera para desenvolver, controla com éditos e muda para agressão quando os bloqueios cedem. Protean Hulk oferece uma linha de montagem, mas ainda exige uma forma de fazê-lo morrer e uma saída para os corpos buscados. Sem Meren, use fichas, Skullclamp e reanimações independentes. Se o cemitério estiver travado ou recastar Meren consumir o turno inteiro sem retorno imediato, pare de investir nessa linha: preserve corpos, remova a trava se puder e pressione com Tendershoot Dryad ou Eldrazi Monument.",
+      "prioridades": "Busque o que falta, não a carta mais forte: mana funcional se não puder desenvolver; resposta se alguém puder vencer; Viscera Seer se houver material sem saída; compra se faltarem recursos; Zulaport Cutthroat ou Eldrazi Monument se já houver como fechar. Demonic Tutor pega qualquer peça; Jarad's Orders prepara mão e cemitério; Wight busca terreno; Hulk busca por valor de mana total. Antes de buscar por nome, parta da quantidade da lista e desconte as cópias comprovadamente fora da biblioteca. Preserve o único motor ou bloqueador que impede letal. Sacrifique primeiro fichas dispensáveis, criaturas que já renderam na entrada ou um corpo prestes a ser perdido, mas só por ganho concreto. Não gaste o único sacrifício livre em vidência se ele for necessário para proteger uma reanimação ou converter a mesa em letal.",
+      "mulligan": "Avalie as sete antes de olhar qualquer compra: fontes desviradas, acesso real a B e G e ações nos turnos 1–3. A mão ideal tem três terrenos, aceleração e uma peça de valor ou interação; uma mão de dois terrenos com as cores certas e Sol Ring, ou com Signet que realmente pode ser pago, já pode funcionar. Não conte Deathrite Shaman como mana sem terreno em cemitério nem Rot Farm ou Viridescent Bog como fonte inicial autônoma. Contra mesa rápida, prefira ação barata a duas ameaças de seis manas. No London, compre sete a cada tentativa e, ao manter, ponha no fundo uma carta por mulligan contado; o primeiro é grátis em multiplayer (e Brawl), não no duelo Commander padrão. Confirme o desconto oferecido pelo Nexus. Devolva primeiro a peça cara redundante ou sem suporte, não a fonte que habilita a mão. Aceite seis funcionais, ou cinco se a alternativa não joga; não procure a mão ideal até quatro.",
+      "desenvolvimento": "Antes de baixar terreno, conte mana líquida por cor e por etapa, incluindo entradas viradas, filtros e o terreno devolvido por Rot Farm. Compare comprar ou selecionar antes da decisão com desenvolver antes: se a compra pode mudar o terreno ou alvo, obtenha a informação primeiro quando possível. Antecipe landfall ou condições de quantidade de terrenos somente se estiverem presentes no estado atual. Jogue Meren quando puder aproveitar a etapa final ou acumular experiência sem perder a defesa. Se não houver bônus, ímpeto, gatilho ou remoção de bloqueador que altere o ataque, desenvolva pós-combate. Para cada habilidade oferecida, leia o que vem antes dos dois-pontos como custo, confira zona, controle, prioridade, alvo e restrição, e só pague se o efeito entregar algo útil. Sem pagamento integral, escolha outra fonte ou ação, passe ou cancele quando permitido. O símbolo {T} da própria criatura obedece à doença de enjoo; um custo coletivo que manda virar criaturas desviradas pode incluir recém-chegadas e ser pago com a fonte já virada se o texto permitir. Conte quantidade e tipo, não reutilize corpos virados e preserve defesa.",
+      "combate": "Antes de declarar, calcule dano e contra-ataque por rival: criaturas aptas, evasão, bloqueios múltiplos, iniciativa, toque mortífero, atropelar, vínculo com a vida, gatilhos e truques sustentados pela mana aberta. Após cada declaração, recalcule. Compare tomar dano, trocar ou preservar o motor; não sacrifique um bloqueador cedo se o corpo ainda pode melhorar o combate. Depois de bloquear, sacrificar Sakura-Tribe Elder pode negar dano ao bloqueador sem abrir passagem a um atacante sem atropelar; com atropelar, recalcule o dano ao defensor. Use Spore Frog antes do dano que quer prevenir, não depois. Grave Titan cria fichas ao atacar, mas elas não entram atacando. Conte 21 de dano de combate separadamente para cada par comandante–jogador; drenagem, fichas e Ormendahl não somam ao dano de Meren.",
+      "interacao": "Priorize letal e combos em andamento, depois motores que mudem a corrida. Se esperar por mais informação, identifique o custo: uma compra extra pode ser aceitável, mas um gatilho de entrada decisivo exige agir antes de a criatura resolver se a resposta só puder lidar com a fonte. Uma habilidade na pilha normalmente independe da fonte. Para impedir reanimação direcionada, a última janela é antes de ela resolver: exile o alvo legal, anule a habilidade se houver opção ou responda à mágica conforme o caso. Mantenha fontes desviradas para Tear Asunder ou proteção quando a ameaça plausível justificar o custo de não desenvolver. Use Heroic Intervention antes de destruição ou dano letal a outra criatura que vale salvar, ou em resposta a um alvo adversário que resistência a magia invalide; use o modo regenerar de Golgari Charm antes de destruição regenerável, lembrando que regenerar tira a criatura do combate. Nenhum dos dois impede sacrifício, exílio, devolução ou resistência zero. Revitalizing Repast protege um corpo antes do dano ou da destruição e pode dar resistência suficiente contra uma redução pequena; o marcador pode desligar undying. Malakir Rebirth precisa resolver antes da morte e não protege contra exílio ou devolução; Journey to Eternity também precisa ver a criatura morrer. Sem ganho imediato, passe.",
+      "recuperacao": "Contra limpeza, reserve um motor, uma reanimação ou uma ameaça que reconstrua sozinha; não revele todos só para aumentar a mesa. Se a limpeza já estiver na pilha, compare salvar a mesa com converter corpos em cartas, fichas ou drenagem; contra exílio, sacrifique antes de resolver apenas se a morte realmente pagar. A experiência fica com você, mas Meren precisa estar presente quando as outras criaturas morrem para dar novos marcadores. Ao decidir a zona da comandante, compare deixá-la no cemitério para uma reanimação disponível com o risco de exílio; Command Beacon tira a próxima conjuração da zona de comando sem apagar a contagem anterior. Reconstrua com um corpo que gere vários, Victimize ou Agadeem's Awakening se o cemitério estiver acessível; sob trava, use mana, compra e ameaças da mão. Exponha tudo só quando puder fechar antes da limpeza ou quando esperar der a vitória a um rival.",
+      "piloto": "Transforme mortes em cartas, experiência e pressão. Meren, uma saída de sacrifício e um efeito que pague pela morte formam o motor; Skullclamp e reanimações avulsas sustentam o jogo sem a comandante. Se alguém puder vencer antes da sua volta, mantenha interação. Se a mesa já puder matar, pare de comprar valor e conte drenagem e dano. Se o cemitério estiver travado, faça fichas e feche pelo ar com Eldrazi Monument.",
+      "abertura": "Se a mão tem B, G e ação até o terceiro turno, mantenha, como Bayou, Swamp e Sol Ring; senão use o mulligan oferecido. Ao manter uma mão menor, devolva a ameaça cara antes da fonte que faz a mão funcionar.",
+      "mana": "Se GAME_PLAY_MANA pede uma cor, confira o custo restante e use a reserva ou a fonte simples que a paga; senão preserve as fontes de interação. Em GAME_SELECT, escolha a ação pagável ou passe. Se uma tentativa falhar, só repita após mudar os recursos.",
+      "turno": "Se alguém vence antes da sua volta, contenha a ameaça; senão escolha entre pressionar e preparar a vitória. Compre antes de decidir o terreno se isso mudar a linha. Baixe Eldrazi Monument pré-combate só se o bônus ou o voo tiverem impacto agora.",
+      "resposta": "Se destruição ou dano letal ameaçar outra criatura que vale salvar, use Heroic Intervention antes da resolução ou do dano; senão, sem ganho imediato, passe. Indestrutível não impede exílio, devolução, sacrifício nem resistência zero.",
+      "batalha": "Se o dano de combate ameaça letal, bloqueie ou use Spore Frog antes do dano; senão compare a troca com preservar o motor. Recalcule após os bloqueios: com atropelar, sacrificar Sakura-Tribe Elder pode aumentar o dano recebido.",
+      "retomada": "Se o cemitério estiver acessível, reconstrua com Victimize e corpos que rendem ao entrar; senão reserve a reanimação e desenvolva fichas da mão. Se só o imposto travar Meren, considere Command Beacon.",
+      "revisao": "Mesmo na vitória, revise o primeiro erro evitável: cor ou terreno mal sequenciado, ameaça julgada tarde, mana aberta desperdiçada, alvo mal escolhido, sacrifício sem ganho, proteção prematura ou turno extra dado ao rival por buscar valor em vez de letal. Compare alternativas apenas com o que se sabia no momento. Separe informação pública (mesa, pilha, zonas visíveis, mana, contagens), informação do assento (mão e cartas conhecidas legitimamente) e hipóteses sobre respostas, compras ou acordos. Em cada pergunta do Nexus, use apenas IDs oferecidos agora: diferencie habilidade e permanente, ataque, defensor, bloqueio e alvo; confira modos, X e custos antes de confirmar. Após cada resposta, resolução ou mudança de zona, revalide; se a seleção legal terminou, conclua, sem repetir. Antes do turno, pergunte quem vence se nada mudar, quem pode vencer antes da volta e qual o objetivo imediato; em multiplayer, desconte o benefício concedido a terceiros. Hipótese a testar: adiar Meren quando ela não pode recuperar nada nessa etapa final preserva interação e melhora o turno seguinte mais do que antecipar experiência.",
+      "papeis": {
+        "c1": "Motor central. Outras criaturas suas, inclusive fichas, dão experiência ao morrer. Escolha o alvo no seu cemitério no início da sua etapa final; na resolução, volta ao campo se couber na experiência, senão vai à mão. Animate Dead e Victimize são alternativas sem a comandante; recaste da zona de comando por {2} a mais por conjuração anterior de lá.",
+        "c2": "Reconstrução em massa por {X}{B}{B}{B}: escolha alvos de valores de mana distintos, cada um até X. Prefira Victimize para dois alvos se for mais barato. Como terreno, dá B e entra virado salvo pagamento de 3 vidas; use essa face se a curva exigir.",
+        "c3": "Reanimação barata de qualquer cemitério. Prefira algo que já renda ao entrar; a criatura tem -1/-0 e seu controlador a sacrifica se a Aura sair. Necromancy cobre papel semelhante com timing diferente.",
+        "c4": "Terreno incolor de interação. Pague {1} e vire para retirar resistência a magia e manto das criaturas adversárias pelo turno; deixe resolver antes de escolher o alvo de Chupacabra. Não remove proteção ou salvaguarda nem afeta outras categorias de permanente.",
+        "c5": "Aceleração e correção por {2}; vire para B ou G. Pode usar no turno em que entra se não for criatura. É a ponte de uma mão só preta para Wight; Golgari Signet é redundância com custo de ativação.",
+        "c6": "Fonte B/G desvirada, com tipos Swamp e Forest. Habilita Birds cedo e a entrada desvirada de Spymaster's Vault. Não é básico: Cultivate não o busca, Wight pode buscá-lo virado.",
+        "c7": "Acelera por {G}; vire para qualquer cor depois de superar o enjoo. Prefira mantê-lo se faltar cor; em emergência, bloqueia no ar ou alimenta Skullclamp. Arcane Signet é correção menos vulnerável a limpeza de criaturas.",
+        "c8": "Motor de mana preta: registra mortes de qualquer criatura e paga no início da primeira fase principal. Planeje um destino como Agadeem's Awakening; o excedente não passa para o combate. Não resolve falta de verde.",
+        "c9": "Terreno incolor que vira dois básicos virados por {3}{G}, virar e sacrificar. Use quando sobrar mana no fim do rival ou precisar das duas cores; Myriad Landscape é mais barato de ativar, mas não mistura Forest e Swamp.",
+        "c10": "Finalizador por drenagem: cada morte, sua ou alheia, dá um gatilho com um jogador alvo. Concentre em quem pode vencer ou sair primeiro; Zulaport atinge todos sem alvo. Não conte como dano de combate.",
+        "c11": "Por {1}{G} e sacrificar a própria lagarta, destrói artefato ou encantamento alvo. Boa remoção recorrente com Meren; use Haywire Mite se precisar exilar um alvo não criatura. Não sacrifique sem alvo legal.",
+        "c12": "Terreno incolor; vire e sacrifique para pôr sua comandante da zona de comando na mão. Use se o imposto inviabilizar a linha e houver como conjurar da mão. Não reduz nem apaga o imposto futuro.",
+        "c13": "Aceleração estável por {2}{G}: um básico virado no campo e outro na mão, se houver dois. Escolha as cores para os próximos turnos, em especial BBB. Redundante com Kodama's Reach; não encontra Bayou.",
+        "c14": "Terreno modal desvirado que fica na cor escolhida: preto na frente, verde no verso. Escolha pela sequência inteira, não só pela primeira mágica. Wight só encontra a face da frente na biblioteca.",
+        "c15": "Compra instantânea por {1}{B} mais sacrificar um artefato ou criatura: duas cartas e Tesouro na resolução. Use com um corpo ameaçado ou ficha dispensável. O sacrifício já foi pago se a mágica for anulada; não use o mesmo Tesouro para mana e para o custo adicional.",
+        "c16": "Fixação B/G; entra desvirada se já controlar dois outros terrenos. Programe-a como terceiro terreno quando precisar usar a mana na hora; Bayou cumpre a mesma função sem essa espera.",
+        "c17": "Aceleração condicional e interação de cemitério. Virar e mirar um terreno rende mana só na resolução; {B} e virar exila instantânea ou feitiço para drenar todos os rivais; {G} e virar exila criatura e ganha vida. As três precisam de alvo legal e respeitam enjoo; não conte a primeira como habilidade de mana.",
+        "c18": "Busca universal para a mão por {1}{B}, em velocidade de feitiço. Pegue a resposta que impede a derrota ou a peça que falta para fechar. Jarad's Orders custa mais, mas prepara duas zonas quando o plano é de criaturas.",
+        "c19": "Reanimação reutilizável do seu cemitério. Se o corpo morrer, a habilidade tenta exilá-lo e devolve Servitude à mão; se o encantamento sair antes, exila o corpo ainda em campo. Prefira Animate Dead para uma criatura que quer voltar a reanimar pelo cemitério.",
+        "c20": "Controle por sacrifício com lampejo. Faça-o resolver antes de sacrificar e converta fichas em éditos para cada oponente. Custar {3}{B}{B} permite surpresa, mas exige reservar cinco manas; Grave Pact é a redundância mais barata.",
+        "c21": "Finalização aérea e proteção contra destruição para suas criaturas. Baixe antes do ataque se voo ou +1/+1 mudar a corrida. Exige sacrificar um corpo por manutenção ou perde o Monumento; combine com Tendershoot Dryad. Não protege de exílio.",
+        "c22": "Motor de fichas ao conjurar criaturas, pelo valor de mana delas. Use Seer para gastar Thrulls antes de chegar a sete; se a habilidade de autossacrifício já disparou, baixar a contagem não evita o sacrifício. Reanimar outras criaturas não produz Thrulls.",
+        "c23": "Recupera qualquer carta alvo do seu cemitério ao entrar. Recicle resposta, terreno ou Victimize em vez de buscar só criaturas. Meren recicla a Witness, mas conjurá-la diretamente exige {1}{G}{G}.",
+        "c24": "Édito de entrada que não mira as criaturas. Pode sacrificar o próprio Marauder e recuperá-lo com Meren; contra fichas, pode tirar só o pior corpo do rival. Merciless Executioner é redundância direta.",
+        "c25": "Destrói até dois artefatos e/ou encantamentos em velocidade instantânea. Fora do seu turno, pode exilar uma carta verde da mão no lugar de pagar {2}{G}{G}; Forest não é carta verde. Use o custo alternativo se a urgência compensar perder outra carta.",
+        "c26": "Nove básicos verdes para abrir Birds e sustentar {G}{G}{G} de Hornet Queen. São alvos de Cultivate, Sakura e Landscape; conte os já localizados antes de depender de uma busca. Não substituem as fontes pretas de Grave Pact.",
+        "c27": "Motor redundante de fichas: a primeira ocorrência em cada turno de morte de uma ou mais criaturas não ficha, suas ou alheias, dá um Zumbi. Ele não bloqueia e, se atacar, é sacrificado no fim do combate; prefira convertê-lo com Seer ou Skullclamp quando o ataque não render.",
+        "c28": "Resposta modal por {B}{G}: -1/-1 em todas as criaturas, destruir um encantamento alvo ou regenerar suas criaturas. Escolha antes de conjurar. O primeiro modo pode matar suas fichas; regeneração precisa anteceder destruição e não evita exílio, sacrifício ou resistência zero.",
+        "c29": "Terreno que rende {B}{G} ao virar, mas entra virado e obriga a devolver um terreno seu. Se for o único, devolve a si próprio. Use para garantir a próxima jogada de terreno ou cinco manas com Ring; evite a perda de tempo se precisar interagir já ou se houver risco de perder o terreno.",
+        "c30": "Filtro e aceleração: custa {2} para baixar e {1} mais virar para produzir {B}{G}. Sol Ring paga sua entrada ou alimenta a ativação. Confirme a fonte de entrada do filtro; não o conte como fonte autônoma.",
+        "c31": "Controle repetido de criaturas: a morte de cada criatura sua força cada outro jogador a sacrificar uma que escolher. Exige {1}{B}{B}{B}; Dictate usa menos preto e tem lampejo. Não mira nem escolhe pelos rivais.",
+        "c32": "Ameaça e estoque de sacrifícios: dois Zumbis ao entrar e a cada ataque. Reanime depois de limpeza ou use a força 6 para baratear Henge. Toque mortífero ajuda nas trocas; não dá ímpeto às fichas.",
+        "c33": "Compra por morte de outra criatura sua que não seja ficha. Use em campo antes de sacrificar corpos reais; Moldervine cobre fichas e a própria morte das outras peças. Pode conjurar voltado para baixo por {3} e virar para cima pelo custo de metamorfose {B} quando tiver prioridade.",
+        "c34": "Por {G} e sacrificar o próprio Mite, exila artefato ou encantamento alvo que não seja criatura; sua morte ainda dá 2 vidas. Recorrente com Meren. Caterpillar cobre artefatos que sejam criaturas, mas destrói em vez de exilar.",
+        "c35": "Proteção coletiva por {1}{G}. Espere a última janela útil contra destruição ou dano letal a uma criatura que vale salvar, ou invalide alvos adversários com resistência a magia. Não impede exílio global, devolução global, sacrifício ou resistência zero.",
+        "c36": "Terreno incolor; a outra habilidade custa virar e devolve o controle de todas as criaturas a seus donos. Use contra roubo decisivo; também entrega criaturas adversárias que você reanimou. Não recupera permanentes que não sejam criaturas.",
+        "c37": "Defesa e enxame aéreo: a Queen e quatro fichas voadoras com toque mortífero travam ataques e alimentam sacrifícios. Reanime para evitar {4}{G}{G}{G}; Grave Titan é alternativa se o objetivo for pressão terrestre.",
+        "c38": "Motor de compra: {2} e sacrificar outra criatura ou ficha, inclusive ficha não criatura, só como feitiço. A habilidade separada de Comida custa {2}, virar e sacrificar o próprio Kitty para ganhar 3 vidas. Não substitui Seer como saída grátis em resposta.",
+        "c39": "Motor de mana e pressão: fichas de criatura ganham {T} para qualquer cor, sujeito a enjoo. Uma ou mais cartas de criatura saindo juntas do seu cemitério dão uma Planta e um marcador para cada Planta, não uma ficha por carta. Combine com Meren ou Victimize.",
+        "c40": "Busca por {2}{B}{G} que, ao pegar duas criaturas, põe uma na mão e outra no cemitério. Prepare a reanimação antes de enterrar a ameaça; sob exílio de cemitério, prefira Demonic Tutor ou busque apenas a criatura para a mão.",
+        "c41": "Encante criatura sua que possa morrer com ganho imediato; a morte a devolve e transforma a Aura em Atzal. Atzal vira para qualquer cor ou, por {3}{B}{G} e virar, reanima criatura alvo do seu cemitério. O verso não pode ser jogado como terreno da mão.",
+        "c42": "Aceleração de básicos como Cultivate, mesmo custo e função. Garanta a cor mais urgente no campo e use a outra para a próxima jogada de terreno; funciona com um básico se não houver dois disponíveis.",
+        "c43": "Remoção como feitiço de permanente não terreno alvo e de todas as demais com o mesmo nome. Boa contra grupos de fichas iguais; confira também seus próprios nomes. Tear Asunder é instantânea e exila, mas precisa de reforço para cobrir a mesma variedade.",
+        "c44": "Por {B}, escolha a criatura antes da morte: você perde 2 vidas e, se ela morrer naquele turno, volta virada sob controle do dono. Use para preservar um motor ou repetir efeito de entrada; não salva de exílio. Como terreno preto, entra sempre virado.",
+        "c45": "Redundância do Marauder: édito para todos ao entrar, sem alvos. Sacrifique o próprio Executioner para preparar Meren se precisar preservar outro corpo; não resolve sozinho uma mesa adversária cheia de fichas.",
+        "c46": "Motor de resiliência e pressão por {3}{B}{B}{B}; outras criaturas suas não Humanas ganham +1/+1 e undying. Hulk e Wurmcoil podem morrer e voltar uma vez sem remover o marcador por outro meio; Meren e Witness são Humanas. Henge e Repast podem impedir undying ao pôr marcadores. Intimidar dá evasão; Humanos que causarem dano a você disparam destruição.",
+        "c47": "Motor de cópias: pode imprimir uma criatura não ficha recém-morta, devolvendo a anteriormente exilada ao cemitério do dono. Por {3} e virar cria cópia com ímpeto; aproveite a entrada ou sacrifique antes do exílio na próxima etapa final. Não retire seu melhor alvo de Meren sem ganho maior.",
+        "c48": "Motor de compra persistente: cada criatura sua que morre, inclusive ficha, rende uma carta e 1 vida. Prefira com volume e mana suficiente; Haruspex é mais barato, mas não cobre fichas. Não rende por exílio sem morte.",
+        "c49": "Compra eficiente por mortes de outras criaturas, inclusive rivais e fichas, no máximo uma vez por turno. Distribua sacrifícios por turnos quando puder esperar; se já disparou, não sacrifique mais um corpo só pela suposta compra.",
+        "c50": "Terreno incolor virado. Por {2}, virar e sacrificar, busque até dois básicos do mesmo tipo e coloque-os virados. Busque dois Swamps para exigências pretas ou dois Forests para verde; Blighted Woodland pode misturar tipos.",
+        "c51": "Reanimação de qualquer cemitério, com alvo escolhido no gatilho de entrada. Pode conjurar como se tivesse lampejo; fora do timing de feitiço, será sacrificada no próximo passo de limpeza e a criatura ligada também será sacrificada quando ela sair. Use a janela para um efeito de entrada, bloqueio ou sacrifício útil.",
+        "c52": "Fonte B/G com tipos Forest e Swamp; pague 2 vidas só se precisar desvirado agora. Habilita Vault e é buscável por Wight, não por Cultivate. Bayou é a alternativa sem custo de vida.",
+        "c53": "Busca direta para o campo quando a criatura encantada morre; quem pode buscar é o controlador daquela criatura. Encante um corpo seu com saída pronta e busque Hulk para montar peças ou Queen para estabilizar. Exílio ou remoção da Aura antes da morte não disparam a busca.",
+        "c54": "Converte a própria morte e mortes de outras criaturas suas não ficha em Spawn opcionais. Cada Spawn pode ser sacrificado para {C} ou para outra saída, nunca para ambas. Bom com Zulaport e Mikaeus; mortes de fichas não repõem Spawn.",
+        "c55": "Terreno com duas ativações de mana: virar para {C}, ou virar e sacrificar uma criatura para {B}{B}. A segunda paga a morte sem passar pela pilha, embora os gatilhos resultantes passem. Não conte com a mesma Tower para as duas ativações.",
+        "c56": "Busca de criaturas ao morrer, com soma de valores de mana até seis. Prepare uma saída antes de investir sete manas ou reanimá-lo. Pode montar Seer + Pawn + Zulaport; exílio sem morte evita o gatilho e Hulk não busca outro valor sete.",
+        "c57": "Remove criatura adversária alvo ao entrar. Reanime para repetir ou use Lighthouse antes de mirar uma criatura com manto ou resistência a magia. Contra indestrutível ou sem alvo elegível, prefira édito ou exílio.",
+        "c58": "Destruição opcional de artefato ou encantamento ao entrar. Reanime para remover uma trava de cemitério que permita a reanimação; se ela já impedir a linha, conjure da mão ou use Tear Asunder. Não precisa destruir seu próprio permanente.",
+        "c59": "Copia tipos de mana que outro terreno seu poderia produzir, sem exigir pagar a ativação desse outro terreno. Com apenas um terreno exclusivamente incolor, não corrige B/G; sozinho não é uma abertura. Combine com uma fonte dupla ou Viridescent Bog.",
+        "c60": "Truque por {B/G}: marcador e indestrutível para uma criatura alvo. Use antes de dano ou destruição, se o corpo valer a carta; o marcador atrapalha undying e indestrutível não evita exílio. O verso dá B/G e entra virado.",
+        "c61": "Édito como feitiço. Se sacrificar uma criatura na resolução, pode retornar outra carta de permanente do seu cemitério, inclusive terreno ou motor não criatura. Não mira o retorno; deixe um corpo em campo para pagar e não conte recuperar o próprio sacrificado.",
+        "c62": "Aceleração com sacrifício próprio sem mana nem virar; busca um básico virado. Use para corrigir cor, gerar experiência ou bloquear antes de sacrificar se o combate permitir. Diferentemente de Birds, deixa mana que sobrevive a limpeza de criaturas.",
+        "c63": "Remoção de entrada só para criatura não artefato e não preta. Por evoke {1}{B}, conjure barato e aceite a morte, ou sacrifique a outra saída antes do gatilho de evoke resolver; por reanimação não há esse sacrifício de evoke. Chupacabra cobre mais alvos.",
+        "c64": "Compra duas cartas quando o equipado morre. Equipe por {1} como feitiço; uma criatura de resistência 1 sem bônus morre pelo -1 de resistência. Com Monumento ou Mikaeus, confira a resistência e use Seer se ainda precisar sacrificar.",
+        "c65": "Aceleração por {1}; virar rende {C}{C}. Priorize pagar Signets e partes genéricas sem consumir fontes coloridas. Não transforma sozinho uma mão sem preto ou verde em mão funcional.",
+        "c66": "Controle por exílio: a cada morte sua, cada rival escolhe uma criatura sua para exilar. No início da sua etapa final, se algum jogador não tiver criaturas, inclusive você, e isso continuar verdadeiro na resolução, sacrifique Sothera e aproveite uma carta de criatura exilada com ela se houver. Fichas exiladas não são cartas para recuperar.",
+        "c67": "Previne todo o dano de combate do turno ao sacrificar a si mesmo, sem mana. Espere os bloqueios quando puder, mas aja antes da etapa de dano relevante. Meren pode reciclar; não cobre dano não combatente ou vários turnos adversários com uma única ativação.",
+        "c68": "Fonte B que entra virada sem um Swamp, inclusive Bayou ou Overgrown Tomb. Por {B} e virar, uma criatura sua alvo conspira X pelas mortes do turno: use após as mortes para filtrar e descartar alvos de reanimação. Sem alvo ou sem mortes, preserve a fonte.",
+        "c69": "Nove básicos pretos: estabilizam Grave Pact e Agadeem's Awakening e habilitam Vault. Busque-os quando a curva exigir BBB; não retire tantos básicos da biblioteca que conte indevidamente com futuras buscas.",
+        "c70": "Seleção na etapa de compra, com opção de manter cartas adicionais ao custo de 4 vidas cada. Pague por resposta, terreno ou peça que muda o turno, não automaticamente sob pressão. Skullclamp é compra que não disputa vida, mas exige corpos.",
+        "c71": "Exílio instantâneo por {1}{G} contra artefato ou encantamento; com reforço {1}{B}, total {2}{B}{G}, mira qualquer permanente não terreno. Reserve o total se precisar parar criatura ou planeswalker; sem reforço, não pode escolher esse alvo fora das categorias básicas.",
+        "c72": "Uma ficha em cada manutenção; com a bênção da cidade, seus Saprolings ganham +2/+2. Use para fechar com Monumento ou alimentar Seer em rodadas longas. As fichas novas não atacam sem ímpeto; atingir dez permanentes dá a bênção pelo resto do jogo.",
+        "c73": "Motor de compra e mana. A maior força das suas criaturas reduz a parte genérica, nunca {G}{G}; ao virar, rende {G}{G} e 2 vidas. Criaturas não ficha que entram rendem carta e marcador; esse marcador pode atrapalhar undying e a morte por Skullclamp.",
+        "c74": "Correção e abastecimento do cemitério: virar e moer uma carta são custos; o jogador alvo recebe a mana na resolução. Ative antes do pagamento da mágica, pois vai à pilha; com biblioteca vazia não pague a moagem. Com menos de oito cartas no cemitério é só artefato; como criatura, tem ímpeto, voo e atropelar.",
+        "c75": "Fonte dupla desvirada enquanto você tiver ao menos dois oponentes ao jogar o terreno. Forte na abertura multiplayer; em duelo ou no fim de uma mesa reduzida, programe a entrada virada.",
+        "c76": "Reanimação dupla por {2}{B}: escolha dois alvos distintos no seu cemitério ao conjurar e sacrifique uma criatura na resolução para devolvê-los virados. Com um alvo ainda legal pode recuperar esse um; se ambos forem invalidados, a mágica não resolve e você não sacrifica. Não pode mirar o corpo que ainda está em campo.",
+        "c77": "Filtro de terreno: pague {1} de outra fonte e vire para {B}{G}. Ajuda a distribuir as cores depois de Sol Ring ou terreno incolor, mas sozinho não produz mana e não é uma fonte de {C} no texto fornecido.",
+        "c78": "Saída prioritária: sacrificar uma criatura dá vidência 1, sem mana nem símbolo de virar, com prioridade. Pode sacrificar a si próprio, mas perde a saída. Tower, Wight e Kitty são redundâncias condicionais, não substituem a repetição grátis.",
+        "c79": "Drenagem de todos os rivais na primeira ocorrência de morte de outra criatura sua por turno. Espalhe sacrifícios se houver tempo; para letal com muitas mortes de uma vez, Zulaport é a peça mais eficiente.",
+        "c80": "Terreno incolor que por {5}, virar e pagar 1 vida cria uma ficha. A outra ativação custa {5}, virar e sacrificar cinco criaturas para transformar e desvirar como Ormendahl 9/7 com voo, vínculo com a vida, indestrutível e ímpeto. Confirme o ganho antes de comprometer cinco corpos; se a transformação for impedida, os custos já foram pagos.",
+        "c81": "Ameaça com vigilância que cresce pelo seu cemitério. Vire e sacrifique outra criatura para buscar um terreno virado, inclusive Tower ou Beacon; respeita enjoo e não busca Atzal ou versos de mágicas. Depois de atacar, pode usar a vigilância para conservar a ativação.",
+        "c82": "Estabiliza com vínculo com a vida e toque mortífero e deixa dois corpos ao morrer. Reanime para ganhar a corrida ou sacrifique com Mikaeus para obter fichas e o retorno por undying. Exílio sem morte não deixa fichas.",
+        "c83": "Reabastece a mão com até dois básicos ao morrer. Por {2} e sacrificar a si mesmo, compra uma carta além do gatilho; com Seer, ganha os básicos sem pagar {2}, trocando a compra por vidência. Ao contrário de Sakura, os terrenos não entram no campo.",
+        "c84": "Finalizador prioritário para muitas mortes: a própria morte e cada outra criatura sua que morre drenam 1 de cada oponente e dão 1 vida a você. Não mira e conta fichas. Blood Artist e Vraan são redundâncias com alcances diferentes."
+      },
+      "linhas": [
+        {
+          "pecas": [
+            "Meren of Clan Nel Toth",
+            "Sakura-Tribe Elder",
+            "Spore Frog"
+          ],
+          "preparo": "Meren e Sakura no campo, Frog no seu cemitério. Meren custa {2}{B}{G} se ainda precisar conjurá-la, mais imposto aplicável; a linha não exige mana adicional com as peças no campo. Confirme se ainda há básico na biblioteca.",
+          "execucao": "Com prioridade antes da sua etapa final, sacrifique Sakura para buscar um básico virado. Deixe resolver o gatilho de experiência e a busca. No início da etapa final, mire Frog; com pelo menos uma experiência na resolução, devolva-o ao campo. No turno adversário que importar, espere até a última janela antes do dano de combate relevante e sacrifique Frog.",
+          "resultado": "Um básico virado se havia um para buscar, experiência por Sakura e mais uma pela morte de Frog se Meren ainda a vir, e prevenção de combate naquele turno. Frog fica no cemitério para outro retorno na sua etapa final; não há prevenção automática nos demais turnos adversários.",
+          "interrupcao": "Remover Meren antes da etapa final impede o gatilho; depois de disparado, exilar Frog em resposta ainda impede o retorno. Se o alvo for previsivelmente vulnerável, recupere outro corpo legal ou preserve uma defesa da mão. Se Frog já foi sacrificado, remover Meren não para a prevenção que está na pilha."
+        },
+        {
+          "pecas": [
+            "Jarad's Orders",
+            "Hornet Queen",
+            "Wight of the Reliquary",
+            "Victimize",
+            "Eternal Witness",
+            "Necromancy"
+          ],
+          "preparo": "Orders e Victimize na mão, Queen e Wight na biblioteca, Witness no seu cemitério e um corpo dispensável no campo. Reserve {2}{B}{G} para Orders e {2}{B} para Victimize, normalmente em turnos diferentes; no mesmo turno são sete manas com pelo menos dois B e um G.",
+          "execucao": "Na sua fase principal com pilha vazia, resolva Orders para pôr Wight na mão e Queen no cemitério. Depois, conjure Victimize mirando Queen e Witness. Se resolver com os alvos legais, sacrifique o corpo e devolva as duas viradas. Ponha os gatilhos de entrada na pilha; Witness já pode mirar Victimize no cemitério, e Queen cria quatro fichas desviradas.",
+          "resultado": "Troca um corpo por Queen, Witness e quatro bloqueadores aéreos; Victimize volta à mão se o gatilho de Witness resolver. Wight fica como opção de desenvolvimento. Repetir exige outra conjuração, dois alvos e novo corpo; não é loop.",
+          "interrupcao": "Anular Victimize impede a troca, sem perder o corpo por seu custo. Exilar só um alvo permite recuperar o outro se ainda compensar sacrificar. Se a reanimação dupla não for viável, guarde o corpo e use Necromancy, se disponível, para o melhor alvo restante."
+        },
+        {
+          "pecas": [
+            "Protean Hulk",
+            "Mikaeus, the Unhallowed",
+            "Phyrexian Tower",
+            "Viscera Seer",
+            "Pawn of Ulamog",
+            "Zulaport Cutthroat",
+            "Blood Artist",
+            "Vraan, Executioner Thane",
+            "Spore Frog",
+            "Caustic Caterpillar"
+          ],
+          "preparo": "Hulk e Mikaeus sob seu controle; Hulk sem marcador +1/+1; Tower desvirada. Confirme na biblioteca os grupos Seer + Pawn + Zulaport e Artist + Vraan + Frog + Caterpillar, cada qual somando seis. Com o campo pronto, não precisa de mana para iniciar; Tower rende {B}{B}.",
+          "execucao": "Com prioridade, vire Tower e sacrifique Hulk para {B}{B}. Ponha a busca acima de undying e busque Seer, Pawn e Zulaport. Deixe undying devolver Hulk com marcador. Com prioridade, sacrifique Hulk ao Seer. A segunda morte dispara busca, Pawn e Zulaport, além da ativação de vidência já feita. Busque Artist, Vraan, Frog e Caterpillar; os recém-chegados só contam mortes futuras. Escolha a ordem dos seus gatilhos e deixe cada um resolver.",
+          "resultado": "Na segunda morte, Zulaport drena 1 de cada rival e você ganha 1 vida, Pawn pode dar um Spawn e Seer dá vidência 1. Há {B}{B} até o fim da etapa ou fase se não foram gastos. Hulk fica no cemitério; os demais corpos podem virar drenagem adicional se isso fechar, ou ser preservados para defesa. Undying só devolve cada corpo elegível sem marcador; fichas não voltam.",
+          "interrupcao": "Remover Mikaeus antes da primeira morte impede undying; exilar Hulk em resposta a undying impede seu retorno, mas não apaga a primeira busca. Se Seer for removido antes da segunda morte, conserve Hulk e use o primeiro grupo como motor de drenagem. Se uma peça não estiver mais na biblioteca, mude a busca dentro do limite em vez de repetir o mesmo pedido."
+        },
+        {
+          "pecas": [
+            "Tendershoot Dryad",
+            "Eldrazi Monument",
+            "Viscera Seer",
+            "Zulaport Cutthroat"
+          ],
+          "preparo": "Dryad em campo, bênção da cidade obtida, Saprolings aptos a atacar e {5} para Monumento na sua primeira fase principal. Para o exemplo de letal, seis Saprolings aptos, rival a 24 ou menos e nenhuma forma atual de bloquear os seis pelo ar. Conte a resposta plausível e um corpo para a próxima manutenção se o jogo continuar.",
+          "execucao": "Conjure Monumento antes do combate se o voo ou bônus mudar a corrida. Quando resolver e houver prioridade, reavalie a defesa adversária antes de declarar; cada Saproling abençoado é 4/4 com Monumento. Depois dos bloqueios, recalcule o dano; se Seer e Zulaport estiverem em campo, converta corpos que não precisam causar dano somente se a drenagem fechar ou salvar a corrida. Na sua próxima manutenção, pode pôr o gatilho da Dryad acima do do Monumento para gerar a ficha antes do sacrifício.",
+          "resultado": "Seis Saprolings desimpedidos causam 24 de dano de combate. As fichas novas ajudam a pagar a manutenção, não atacam no turno em que entram sem ímpeto. Preserve os corpos que ainda precisam acertar; a rota de drenagem consome material e não se repete sem reposição.",
+          "interrupcao": "Se Monumento for anulado ou removido antes do dano, perdem-se voo, bônus e indestrutível; um bloqueio já declarado não é refeito, mas o dano muda. Se o letal cair, reduza a exposição do ataque quando ainda puder escolher atacantes, ou use a drenagem disponível sem sacrificar defesa por dano insuficiente."
+        }
+      ],
+      "testes": [
+        "Amostra 1 — Mantenha antes das compras: Swamp e Forest dão as cores, Homeward Path é o terceiro terreno, e Seer e Wight já dão ações. Linha segura: T1 Swamp/Seer, T2 Forest/Wight, T3 Homeward Path e decisão entre preservar os corpos e usar Wight para buscar um quarto terreno virado. Linha alternativa: T1 Forest/Deathrite, T2 Swamp/Wight e Seer adicional só se Deathrite tiver um terreno alvo e a mana resolver; T3 Meren se houver quatro manas reais. Com as compras reveladas no exercício, Mimic Vat não precisa ser baixado sem morte relevante; Sol Ring, quando chegar, torna Meren no T3 possível sem depender de Deathrite, e Signet melhora as cores. Maior decisão: escolher a abertura pelo terreno em cemitério que se vê, não pelo que se espera que apareça.",
+        "Amostra 2 — Mantenha antes das compras: Bayou e Swamp mais Ring dão quatro manas nos turnos seguintes, com Mite e Procession como ações. Linha rápida: T1 Swamp/Ring/Mite, T2 Bayou/Procession usando o Ring e deixando Bayou aberto para Mite, T3 Meren ou Rise conforme a mesa. Linha alternativa: T1 Bayou/Mite, T2 Swamp/Ring/Procession; chega a desenvolvimento semelhante, mas não deixa Bayou livre naquele T2. Com as compras simuladas, Rot Farm no T2 devolvendo Swamp e Bayou no T3 podem dar cinco para Dryad, enquanto Myriad Landscape não dá mana no turno em que entra. Force of Vigor só vale a perda de uma carta verde se a ameaça justificar. Maior decisão: aceitar ou não o turno mais exposto de Rot Farm para chegar a cinco, conforme os alvos e a pressão visíveis.",
+        "Amostra 3 — Mantenha antes das compras: Swamp habilita Vault desvirado, Seer joga no primeiro turno e Signet dá verde sem exigir compra específica. Linha de desenvolvimento: T1 Swamp/Seer, T2 Vault/Signet, T3 Wight mesmo sem terceiro terreno, ou Meren com terceiro terreno utilizável. Linha de pressão: T1 Swamp/Seer, T2 Vault/Zulaport, T3 Signet ou Wight se a nova fonte der verde; essa linha atrasa Meren se a compra não ajudar. Nas compras do exercício, Forest permite Wight no T2 se já estiver disponível; Deathcap Glade pode entrar desvirada como terceiro terreno. Force pode exilar Wight como custo alternativo fora do seu turno, mas isso perde uma peça de desenvolvimento. Maior decisão: T2 Signet para garantir o acesso a verde e adiantar Meren, ou Zulaport/Wight apenas se a pressão ou a interação visível justificar; quatro manas no T3 ainda não pagam Dictate."
+      ]
+    }
+  },
+  "checksum": "6e1d8aaaf83a49c7200ddcd47cff7b2fce5b2fba9530f8143781e161ecb2a5f9"
+}
